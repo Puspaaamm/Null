@@ -1,6 +1,790 @@
 [
  {
   "source": "ANI",
+  "title": "Jharkhand CM expresses grief over deaths in Gumla tanker accident, directs officials to ensure assistance",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNV1loR0E2QkUxbzBIV0dZUFRCTGZ4UGRXRXE1MUljb002Tk53cV95ZFhTMEdhQ1NWNUtNSDNyTm40LUh5U3hTdkx0UE9mVmtWeXZTY0JadGlLR0hZdGtwXzdpNnpwM3RiMmNKN0JXYnBWWFJYUmppU01yTmxBdG5DQWJ2MEhwZ2RZelNNTEVpcU1zYVhrTFZEc0hOQUhfdXVCRHlGNXpMdWt4TjhIaXYxbWJCdjhNVE9neVJKU0Z1c3FuSjY3Zmk5bDd1M1lVc1h1NHZobGhzb080cEVNYURTam41RVZuUTNZTlZZXzZwNjBvWTBaRlY5WTJiQUs?oc=5",
+  "date": "2026-12-02T23:49:00+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Rubio warns Ukraine war risks spreading into other countries",
+  "text": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato te",
+  "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T23:41:16+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Salesforce shares slide on weaker-than-expected revenue forecast",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNWk1Qi1ybDlaQURqRWYtbTI2NWdyNGRtN09hUGtoTjVjckExR0d4VklGc0hIbEZLMTFVbTdUREptS2NNLWNZUUhJVFZLaEtzOXY5SE9jQUdZU1c0MGg2Ymk4TndpWFR5NjRKS2E0UWZ6M25ZbDJ2RHNlWkdrZ2M2Y19EZW5mbnBSQ0dGTkZrVENCM0FwUkFUdHAxMjUzQXFRUEZaTlQzRkVRUQ?oc=5",
+  "date": "2026-12-02T23:37:26+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Barcelona beat Atletico 2-1 to go six points clear, Real Madrid bounce back",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON0JyYXJ1Q0F4NU53UkpMbGZJR3dSQWJoSzRocExoU3lWZ3VpWUlGdFpldnJraFBXZHdHXzZDREZWR2lnbk9yWWhCVG9iUWI3X0V6dHFHLUpvdHV5ZG5yaUxBb1UteUFkanBmc1BQc1lXOGtjTVNzeXRSWmYxSUMzaUtJWTZOMDR0UDIzRFI2Yl9WM2JqWEM2VUJtOA?oc=5",
+  "date": "2026-12-02T23:37:07+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Honda turns to India for EV growth after scrapping US plans",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVERhbjNuSHFIQVE3X2dIV1NuU1NvY0c0RzdsX1FCZGtwV09kZnVfaUZiaTE3SG5mVnZVWjN5eG1zQkFtWi1sMzI5R0N2czBPN1NkRWlFMGdXUm9tc2Y5MDFoOTV3dkRSbkpKLTlOdVJkZGh2SWNSckxtcTFoZndFcjBUaVRPbnF3MW9KWk5rNGtqYkZ2REZMaXdiMEJmSHpISmtoSGZqWGlnSEViU0syN2twYVJ4R2wtQkE?oc=5",
+  "date": "2026-12-02T23:30:36+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHNOZ2huOU5LSDN2dkdNTG1MVmRieFhfOFNOLWtUMFlnRHFIYlE4eEpobVZ5dG9ZZkZmUGFsZXRkeUdPakJFTDFUTFZmUXBjcnN0UGdZdGxCcmp5aWt5ZGU0YXpVUldRVUFlVVlPVWp6eEdyLWlXeWZ4dG9HWWNVd0JCT0ZUbndVaWlTMlV4LVVOb0JoYllrZFJ1VEdMSEFi?oc=5",
+  "date": "2026-12-02T23:29:00+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Iranian envoy visits AMU, highlights significance of building stronger bridges of mutual understanding",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTHZQUkxPRWliZ0RCU0JKemp3Nko5ZkFlLXFOWThON1k3UlJQTVBzaGlsVTVXUWQ2MU83MXhTSFpxSmNXWWswajJIMThZbzRqTl9KbkNIR0lvVW44WWxobGFNZ3Zqemd0ck53SlhuN3IxakxGYmNYWlVHeDdOaWg1LVlVMnljdGNFSlE3c1R6NHlONmI1WVE4cnp5dkFrN0dDZ25sMF9YMnBad1NLLWxxQ2hNN2Nqa1lZQ1pkZjBLTTY0OXR0OHNuRS1GaWhlVFFxRjlnMm83SThSMHVuRDlvRHZ3ZllWWVNBU1E?oc=5",
+  "date": "2026-12-02T23:26:00+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Haaland reaches 100 home goals as Manchester City return to winning ways",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONUtmLTFCcWxiZmh1VURibUlTVHRyRHNuaUEzNV96YVRPUW5md1pmVThiWUlMLV93aENPTW45djd2OWRTSWJMRWNSdDVnLXlfMUk4M21rY05FWmhWN1M3MGFZX0lpVkhaUG5Cb3g4UjZoZ25KMFlUQUxnLXJkWG9ma1o0cjkyTUF4Zkx4X2lReUsxNE1JeFlZdWRNS0JTRUtGV0hYMVNZby1QYXNhSnZwOGE5SXBnUTg?oc=5",
+  "date": "2026-12-02T23:11:14+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Rubio warns against widening Ukraine war as Poland seeks missile shootdowns at NATO",
+  "text": "The lack of consensus means the organisation will take no collective action, although NATO commanders are weighing what more might be sent to help Pol",
+  "url": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece",
+  "date": "2026-12-02T23:03:34+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
+  "text": "The decision from the 10th U.S. Circuit Court of Appeals is likely to be appealed to the U.S. Supreme Court",
+  "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+  "date": "2026-12-02T22:58:45+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Telehealth platform LifeStance Health discloses data breach",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS054S2pZQ2M5YklGSnJCWGxWUjl5MUJRM2VGMWl4a0tvSm80cXBBS0xveFJ6QlllVXR6bnIzTmQwZ3ozYmkxSFdOMFpMODJjX0RGMFBEWWdFekZfSEdTa09pZE80Wk9FSFdXcnRscFhkemZ6SVZDc1VRbmJoVE5hdTZGOFRtTWkyVWFIV0lpUXZpeWQ1azNqZWlIc3RUYzFEdEVobDFoczZJY05KUlA0Q013?oc=5",
+  "date": "2026-12-02T22:39:23+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Need $1.5 trillion military budget to match China: Trump",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNHg2Qjh2Zm9fRFU0VXR2WXlxbkJCeVVINTRHTmV3cm8zYUZZWldMTDZBUl9DbTdrbXZUaU0zZHNwMzR1bkUyQ0ltbHFXNl9HUHpnSFJIU29NYjZwcGEwaERsYW5NYjhQVmdBZTFsYmpOMm5VQnR0aWtkcVNWWmpWbXdSS2QyOUVxeTF5anJrcXh5UkZveWs4cXRXS1pBcFpTYzBXYjNBWQ?oc=5",
+  "date": "2026-12-02T22:34:00+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Nursery CCTV pilot to begin next year as part of broader safeguarding reforms",
+  "text": "The pilot will test CCTV in up to 90 nurseries in England from September 2027.",
+  "url": "https://www.bbc.co.uk/news/articles/c6n4edw1v77do?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T22:32:59+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONUQ2WThUUG0zblZMX2ZlT0k4WWFPWHpqMWVWQUNlZXpIVWs3bXZIUW5Mb0NkMF9PYjRPcVV2aENJUGFfV2NXTGljZ0MyZ1NBTThYUnVXVFZTWHdONW1Bc1VVNUpwSGFaem1pakRHbm96TmFFd0pzYnZkczhVYjdjMFJlaGRVLW5DMzIwRkREMHRRR2FkdEw2THBEN0oxMTBL?oc=5",
+  "date": "2026-12-02T22:32:16+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Fort Hood shooter asks US Supreme Court to halt execution",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWI5SGt1QU9jdmtMT2l0dnhTUWlxN082LS1zemYweGtJY3VuRlVGRnF5Vl9pWFREdVNoWFE2VUZWcGZpbkhNb2h0dVZHOWIzUzVXeEdmS1VOV3FOYS0zVDNVbk0yYXNMeXFrTi1FeHNqbkNmUkVkX1ZpVVFqbGxEMGdnUzdPaUxfNlRUNUViQWdSc1RJcVlLdVFaRm5ndUNkYnJXZERPMkowQldBQlRjR0ZB?oc=5",
+  "date": "2026-12-02T22:29:00+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Warren Buffett’s Suits? They Were Made in China.",
+  "text": "He traded in his pricey Italian suits for ones made from Dalian Dayang Trands, even convincing Bill Gates to give the brand a try.",
+  "url": "https://www.nytimes.com/2026/12/02/style/warren-buffett-suits.html",
+  "date": "2026-12-02T22:24:15+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "US Senate unanimously passes Epstein bill, Trump signing uncertain",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRU16bzlpMGVKVTRGR1FTZDZmZFJsODdGQWxxX3RlZ3JKX3c3ODREaFNadkRFS0djTmh3MU1LU050VElIeUI4UTQ4T0pHUHYwUWN4cTg3NFY0YkZqQnVKTXNYSGlRNkkzSFk2MHB3eVhYWm5nZUw3M1ItSkNoMWNyNGNjYUpDZW9nX09SZnVJUE1MdGhQdXNLOFBHcU5mRUhRSkVrWFRpekplc2lrekdzRkNxY2dMcld2Qm5BT0tR?oc=5",
+  "date": "2026-12-02T22:17:52+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Prince Harry's bid for publicly funded security in UK rejected",
+  "text": "A spokesperson says Prince Harry \"wants what every husband and father needs - to know that his wife and children are safe\".",
+  "url": "https://www.bbc.co.uk/news/videos/cm1j6947p35lo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T22:12:36+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Ford recalls 800,000 Bronco, Escape SUVs over exhaust issue tied to two deaths",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaE1wdUxnamNxQ2o2WWt4bVB6SWQ0a2NuSl9QMzNtUlJpUlRteVdVemhkcmQtR0dlZzdCM0JxWDZod2dfWHFSMTZYRVdSZUtuVEoyRlRxbm1ObkJvMnoyMTZIZUhQTFBCZ1hGRTA2X2VxTDdYZ1AteGdOZk9EeWxId240dk04RUNLQ3cxN05LVGswMURKbTgwQXZyZy1KUF9hbkJXS0VyWWJkMFBBbk9Vd0tfcnRlVGJsZkVxMGV3TnFyZmxZRUxna0tB?oc=5",
+  "date": "2026-12-02T22:01:56+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "\"Trying to fight in every game\": Gukesh thanks fans for support despite trailing in World Chess Championship 2026",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOXNTOFNteVpKR3puSVY4U3E2SDYwNXY3Z1h0NkpIUkZTUUVBazh6MzJzNnZmVXlaZUpMajhNMy1ubGc0Vk9qU2E5cFRmZlZVSnFvcWdJdHZXVXctREcwN0czUGhtQ29mNm02Z09VS0kwdVJWYzEybFBlUHBSS05PMHJNWVgwdUFfYXRqZF9FLWktMU5aaHNWT0NUQkZvTG5oa3BYYS1zSVBlZGNVSUx5WFZJQVdDTHZDZklyX3FQRjFBZVU5Q3FhV25kWEFiNU9rQUFHcTRRZ1F0ZkxNTFQtRUtXd1pfT3hXOUl6VWpsMld3QlRtQ1JMbXl3?oc=5",
+  "date": "2026-12-02T22:01:00+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWVhkT3MzV01jQ1JYbjgxY1lCVU5RMDBvak9vS2pLRXdPNVMwcjYwWGJSMUxVa2NGVXozOVh5MVZldzJ3SlRVc0RoYUJBc0ZlZmtSSmljNXo2Snk0dVpvc01yOHhYckV2cXZtc00wbmwwSTFNZWFjeG1RaDMzYkN3S2h4UVlLZS1yVE9MMEM4MzRGRm8ydENTMTRsOG1vZUM3N2gteTVQbzVGVnQ1MUlFT3R3MWxJNGFWSmJPRjJnQzAyYmM?oc=5",
+  "date": "2026-12-02T21:43:00+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
+  "text": "American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.",
+  "url": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
+  "date": "2026-12-02T21:42:18+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "US judge rejects Trump administration's case against Maine over transgender athletes",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFl5S1dOdl9lcG9QcDhtZ3dyQl9KRlRpbzI3V0FXbF9qaUE3aWZHeFNZcnJESGU4SkUtVVViV1NNYVU3WWRnbTRNTkRfYmJIQ185MDNac0FVSWJROVBKYUp2ZHlTMXRKc21uN1liaElTV0ptQkJ6MndEa1Fzd3dnR3d3SmJlQ1A3NnNpa1JGaHV2XzdYRG5jSmZDTFpuOUw1dnpkZlJHM2cxRmI1eWFWM1ZxUFd0MUU?oc=5",
+  "date": "2026-12-02T21:41:23+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Business Insider to cut around 25% of staff as AI upends web traffic",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSll6a2dtQW1HTEExUHFyUUZVMkExM3U5ZFhaSzhOQ050NVdLUmdTM0RLLUlUWWZBeEFEaWV2VmNOLWJSS1FsUkR4OWMycnlmVWxIUHptdldFR3B1TlQ1bEN6dTZubkN4MTduMzd4WWtlR19nbE9MbWJMWVpvbVhHa0hfMXBHZU1kZDVLZm5KeXphX0RubEI0bGxiSFJ4Q2FvcGdsY2xxcGk0VmNaSkE3MXNR?oc=5",
+  "date": "2026-12-02T21:36:52+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Greg Abel on his own at Berkshire following Warren Buffett's death",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUTE1Yzl3M2VZaDdiZHQ1U1Z0YnJWVW5xbXNuNi04cENxRWpFV1dVenN0Vy1pOWpjUWtKeHpsbDhna1Q2VmZWajlGeHFmcXU5VXJtZ1FvX1hhd2ZUZTloSmVKcXVrYlVadGc4NDA4a2ZsMkZPUGFwc3ZIblFhUFk4TThVWVB4ZXhEdWhoZ2xxQk9KQl9HZUJTUERnV0c2YXg2Smt2WGdHNnNEWmZwZ1Fnb2pUTFhpZw?oc=5",
+  "date": "2026-12-02T21:32:00+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "The U.A.E. Quits Group Aiming to End Sudan’s War",
+  "text": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.",
+  "url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
+  "date": "2026-12-02T21:31:22+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "NSA says recent discoveries by AI firms pose 'significant threat' to encryption",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTdNUHdqTEFoaUxfaUc0TzdnSjB2Z0FBZU9Ma1BHOFlBdnFhSDJXYTdOOGFYempYQVA1WnUtQUlsamVYXzY4eFFya04zVVVWWFVETHlBYm51d01qMFhGdEtvWlBxRzVtUDBXX0RjVWZLdVRBLTF6SmlCZk1meTZVMUVwU1J2enZ4N0xJcEZxOXhhb3NMbU1QMU53WlNCZGNyRnJ5cDZxV0h4djhJSXdQaTdjeU9vQ2cwLU8xYnJsN2Y?oc=5",
+  "date": "2026-12-02T21:28:48+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "North Korea's Kim tours Tianjin, takes cruise before ending China state visit",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZVpnYjFXelF4WHF1UkNMTTVsaEFwVnM4dExkZkVFVE14Tm1kWHZYYV9oczRLQ2hLX3N5a05NbU52OFl0OERLd25qWlJDcnRhcDZWVlFuOFZQbEROSmdkYUtMbEZBNHRDaWlVZi0xZU9HNUFjZHBGa1VOV3gyMjVZMlgtNGRlNzByT3haNUdlOXdNZGlHeDlscHdJZGQwUU8zaWREMGRDMkI?oc=5",
+  "date": "2026-12-02T21:24:00+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+  "text": "Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.",
+  "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+  "date": "2026-12-02T21:06:36+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
+  "text": "In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential",
+  "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
+  "date": "2026-12-02T20:58:12+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+  "text": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+  "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T20:42:41+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDdOTm9uWFpiSS1hMjlhRW52LXZiLTB2SUZrcFByaks3SFNtcFNRdDZJb1RDWVJIWldCSFlQdUlnN1FEVjFDVWRkdV9wVUM3VVRyR2tPaDBlMkc1V3pkVWN0WFctQ2NYV3hYNDNURklzOTQ0RWFwSkE2TDhIUDhUQlJJTU1BT0xhUGxzdDR3dkxPN3ZETHE2b0dJZnZUQlczLWxEcWVuZ2tlQXRyYi1aUkNfbVI0MGszclE?oc=5",
+  "date": "2026-12-02T20:41:06+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Can You Kill Democracy? Spain’s Government Invites You to Try.",
+  "text": "Days after Spain voted the right into power, the outgoing leftist government released a game meant to show how fragile democracy can be. Our reporter ",
+  "url": "https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html",
+  "date": "2026-12-02T20:34:50+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "World Chess Championship: Game 7 ends in chaotic draw, Sindarov maintains 4.5-2.5 lead",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVThadV93TWlWVGJiYTVzcDRMckNMVGJyOVluZUtJQ2xidWhnQjBTWG84N0Nkc1JLS0hidkh2SmFvYnlOcDZKQV81SkZCdmRrei1UZnJFRnpPbGpSM1Q3MUdTMENXZzhreEZYMl81NmUwbVZId01QbVB5M1llNnJLbjROcnpFYURMa2xiRlZyY3I2MjN4NEdBVVlweWV4U0p2TE1sVGNKdmNFZVFuSm5Yd0tteTZZZndreng0ZTNJMno2Tmp3YU01M1MzNDM2UjhGSmtDbw?oc=5",
+  "date": "2026-12-02T20:00:00+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Twitch CEO Dan Clancy to step down after nearly four years in top role",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnpjUGF5SWNBLTM2bF9QbE5ObVpQNmJPYXBudGJZV0FsaU5IT0VERHl0NERVMkU1M1NnUFJlVEdEWlpKYUhkNVZEU1gxUVBIMlNGN0J2V0RvUG9nWldRT1hfSTEzcXd2ZUphMlRXRlA2ejU4ZGdnNDdQQXNPbGJBZXNkRmVSWnk1QS1KSXRBclJ4SUdrZEVLNTlGenZQc2R5ajNnZVB6SDNSeWVFcDNlNEUyZkFRTFg1RV9DR3NjRjc?oc=5",
+  "date": "2026-12-02T19:49:52+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "The Ferocious Backlash Over Channel 4’s Huw Edwards Documentary",
+  "text": "A film interviewing the former BBC News anchor Huw Edwards, two years after his conviction for viewing child abuse imagery, has provoked intense criti",
+  "url": "https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html",
+  "date": "2026-12-02T19:15:37+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Italy's Intesa scores antitrust win in pursuit of Monte dei Paschi",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ1l0dWhqcXRYSzRjNHFvR05zdVVwTUZGYTh2cV8tbTFaaXdGOXNXWk1NX0llNU9SSnRGRVlaYzhVU1V5UEtmZFNaeFZtYU5RczhRZlBxSFRiZ0RWMC1kN3RXVXVpbURGTGdCenZpUzA5ZVF1bk5lOUtCbzBJTUd0VEUzMlhJbWsxcDFPQjRad0xaZzU2SGgxbHpBbVhiMFR4dG9pcEhIcFQ0UFhMaEFMckJNa19IazZLYVZn?oc=5",
+  "date": "2026-12-02T19:13:55+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+  "text": "The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.",
+  "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+  "date": "2026-12-02T19:12:16+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Epstein files Bill heads to Trump's desk after U.S. Senate passage",
+  "text": "Two Democratic senators had called on the chamber to take the rare step, ‌called unanimous consent, to approve the legislation",
+  "url": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece",
+  "date": "2026-12-02T19:06:41+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeUswaU10bzFLcVFiUXB4MEtidi1ZOWs0Wk03c0xvYVIzd3V1U1NLMEVvQVpDcUlXYzAwUmkweDQzSy1JX24xLWpBUG00LVE5OWZMWE5HaG5NVzZVQ3pYRDZWYlRFTWV1eEtkQThldGNEWnktOTRxYUZ6WE1iWDJXakVMZWpxaGFsRGthNWxNWjh6aXRPN1lxNHVxSy15MERJZVR6czZmSjRkZHVucmZORWJBaEJuLXhMUlNETjJyV281ZXh2YURmRC1uY1V6QQ?oc=5",
+  "date": "2026-12-02T19:03:44+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Baby and two adults die in three-vehicle New Forest crash",
+  "text": "Two men were arrested on suspicion of drug driving and causing death by dangerous driving.",
+  "url": "https://www.bbc.co.uk/news/articles/cw1md8321d73o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T18:57:59+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
+  "text": "Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.",
+  "url": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
+  "date": "2026-12-02T18:56:34+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Warren Buffett and Bill Gates: Mismatched Billionaires, Fast Friends",
+  "text": "Their bond, forged at a party in 1991, endured for decades although it was tested in recent years amid revelations of Mr. Gates’s ties to Jeffrey Epst",
+  "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html",
+  "date": "2026-12-02T18:55:47+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "UPS CEO says early holiday package shipment volume at or above retailer forecasts",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY2dheVIwejhrR1RsdnNHUG1nc0stQTlHNTZyWTlPZnNTOFhwMGNlSGl6ZHNGRmxlN29tYlFDbGNEOGI2WFZ6Z1dBRnRnNWZHcThIY0xYbG9nSlVHTHNIT2lJMHptZmt2YmZNTERwTWlzeHc2YVdadUZhbkhEUXVTYVRILXhWUlpFMjRHX1NESlhMY0FMZlBqRFZpRlFMYkpWYVdIR3FwcHVVaDZzUlZaVjlUbUN0RXFnNmJYdDdHQQ?oc=5",
+  "date": "2026-12-02T18:48:45+00:00"
+ },
+ {
+  "source": "National Geographic",
+  "title": "World's Largest Wildlife Crossing Opens in Los Angeles",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbHFNMFZHX09UTUI3RVpfSE9pVDBVcWg3dlRNY1NuVlZub1k4a00tWlZyYnZSdlhiMDhtYmtGWmt6ZnF3YTVwbHhwRWN5Q2dYbXl6b09XWF9vWnpfRUdSSktMMzlOQW1jeEtEYlJiekxEdnItREFjWTFUNDBiRmNnVE1kblZBN0RyQTdLbmNzVnRoYlFoVy1NY0NWNWc5M19lY2Yta1lOeUpxUUt4eXJEQWRaeTk1Y2wxT2E2di0wSlA?oc=5",
+  "date": "2026-12-02T18:48:19+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+  "text": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
+  "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+  "date": "2026-12-02T18:23:29+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Coca-Cola wins deal with cinema owner Regal in PepsiCo setback",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlVJTm16LS0zMFVNaWFPQW1wU3phazJCM1AtSmloa24xVjlRUDhmd0pPLTVnN3FEZWU2SkM5QVJjcmlWSTA4bzRzWG9QY3RPNXgyMDFfWVRudUtHQVN1bG4ybHo1dGdqMDZTa3BVYURrdEczUXNmS2w3YUNvU3I1SFI4cVJTUzhDQU8tVENRY01ENVBVdlUtR05mV3AwNElIQU1GbEt5M2tkYklaTHNZUmZOVGhvXzUyLWc?oc=5",
+  "date": "2026-12-02T18:01:31+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "All 21 Yashar MKs must back any govt formed by Eisenkot or resign: Reports",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSDF2eVR2am52SG9VNWhFUnBtWGc2Z3VOc1FrZHJMMmFlcDdYUFh4T24tai02TlpQVC1nNE90MXB5ejRjVE9OOW1mdWpwYWpjTE1BX3BwSlJZem42NVpuSmh6UXZySFNLNnhBUFJfblRVSnNxYVhJbDlDSVBKZ2VqSlpHNXJmR1BtTlFwbDBtMFNwTlNReGdQZGRlME9sWWlTcUl6NnRuUzRqb2pGemJRZ2VFU1h4cGo1OVpNRDlRS2dCcGc3Zjg5T3NWR3hYZw?oc=5",
+  "date": "2026-12-02T17:41:00+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Russian attack on bus station in Kharkiv kills 6 people, Ukrainian officials say",
+  "text": "Russia has increasingly struck railways, bridges and energy facilities as the country heads into another winter in the nearly 5-year-old war",
+  "url": "https://www.thehindu.com/news/international/russian-attack-on-bus-station-in-kharkiv/article71770554.ece",
+  "date": "2026-12-02T17:33:48+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "DHL Supply Chain launches EV, battery logistics CoE",
+  "text": "",
+  "url": "https://www.thehindu.com/business/dhl-supply-chain-launches-ev-battery-logistics-coe/article71770547.ece",
+  "date": "2026-12-02T17:26:20+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "₹500-crore critical mineral parks: Andhra Pradesh land acquisition nears completion, Odisha next",
+  "text": "The National Critical Mineral Mission proposes to establish four critical mineral processing parks, each in Andhra Pradesh, Gujarat, Odisha and Mahara",
+  "url": "https://www.thehindu.com/business/Industry/500-crore-critical-mineral-parks-andhra-pradesh-land-acquisition-nears-completion-odisha-next/article71770302.ece",
+  "date": "2026-12-02T17:25:22+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
+  "text": "The Hamas-run Gaza government media office said more than 20,000 ‌tents had been flooded or damaged by the rain and strong winds",
+  "url": "https://www.thehindu.com/news/international/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/article71770524.ece",
+  "date": "2026-12-02T17:22:19+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+  "text": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
+  "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T17:17:36+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Axis Bank targets 1,200 deep-tech startups in three years",
+  "text": "Artificial intelligence, space-tech, defence-tech, semiconductors, climate-tech, and advanced manufacturing will be key focus areas for growth for the",
+  "url": "https://www.thehindu.com/business/Industry/axis-bank-targets-1200-deep-tech-startups-in-three-years/article71770229.ece",
+  "date": "2026-12-02T17:12:45+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Brazil's Lula set to name Costa as mines and energy minister, sources say",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOck9CNi10MUJlMHdXcDItY1hYUEgyVzR2cXhmcDVtbk5OOXYxMlh6SkR2RmFkcXJOSGtaTW5LZXc2MjJHX2RjaFpOS2VDaHIteWZ3akgwYXpGTlZlRkRTZnhHQ1JtcWhLcTdjVjNJSlVSUzhxYnFWdnNobjZHejZwdTJ4ZTNtOFhRMFlPakUwZzdVM2RERmd3MFI3Q3dtd0JvYW45dWJGSE9XaDM5bnYzbVYwdw?oc=5",
+  "date": "2026-12-02T17:11:43+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Bayer CEO Anderson says AI will not revolutionize medicine overnight",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU1NEMWRQMTRNMUo0R0xkT0RHa0VUUGtpR1VSTHA1TWdSYVUxVEZsWHhMcjZ1UUxNSV85cDJKY1F2Q2dMTENRRVBTM1ZiTEJpRHZnTHF1bGpockRFTEVfOTMydURHWmJEbHQ0VXlpYWxsZjdBeXVIMjkwRTExSlVUbG1PbmJtQXJLZUZfZDdpa0RYYmppZFo1N3g4bS1Vbl9aYjFWMVE0ZDFvRFIzQjhr?oc=5",
+  "date": "2026-12-02T17:06:00+00:00"
+ },
+ {
+  "source": "National Geographic",
+  "title": "A New Star Map Reveals Bizarre Black Holes and a Tatooine-Like Planet",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS3ZNTXdKdkk0a00tZkpYakZGdURNOVM5eVhhNkdsNjJaU1A4YkkwcWhoUFU3SU9OX0QwWXpxaGdTbXBVbnRwUzNmY1dzWlNEUl9udHpadU5wQzVkc3k4cnhvcERSSW1JcVUwRGZMS0FBdC1FdE5UWUx5eUJPTXBwX29TZTVUS0h4SVZ0UGZNalJGQmhXTVE?oc=5",
+  "date": "2026-12-02T17:04:37+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Nigeria's Dangote refinery shares close 10% lower on second trading day after record IPO",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDF3S2c3dmR2c05xOWxWa3JJNEtrR1Q1aTdLamstRkFpWmY3Y1JDUHBITUE2ZFVucm10SzBPSGl5bVp3TUNsYUhObDliVUpwanVVSHdvU1N4U1ljUWwyMExVLUVVakxHTHQ5Y2dDV29yUDZMdF9mX3hKbTRqdXA3VWMzOTAySWxsZ0o2d0Q5VGNzWTdpdkt5SEI0bHdVUF9HeHdJYVYwQi1uNC04clJCdlZZTXZfZGpuVUFwWm43Q2RpcUFvSWg4?oc=5",
+  "date": "2026-12-02T17:02:09+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Amal Clooney joins law firm Foley Hoag to launch disputes practice",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3VxdVN2Z3hLV1ZoS01GaUtTQUxZY0NjMl9ha3lvWm9VODhoOGxfMlI5azNycDMxVUZ2aTItQTFrQnVzWWdSTlZOdHduMkJMdFJNSTlRamNJZHNhUU1kMzJHTmd2a0V3VThvTXpfYU45b2tpaEtVdkRDMzFGYndBQ2FseEpDbUZlWHNNYnR6RzJjdGZjeWpfWjJXOVNGOFFXM2RsOXllQWhITmxVM2NnbGRkX3QtU00?oc=5",
+  "date": "2026-12-02T17:00:08+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+  "text": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
+  "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T16:57:18+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Legendary musician who performed with Prince, James Brown dies at 83",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdnUyMzJoS0hPaXk4dXBodWZ3RkcwR1EtSjlQQ29ta1NkQ21sY2Z4QWd2NnhEaVFob2NPUUplRGVhekxSU19CZFhleV9GNVhsUnZFbEZYMTl5SEhYLVBWNWoyU2xWZ3BWaTVsbldTelBDcFg5QlFrX2xmSG1YNEtBYnpMaWEyU3pWUDItT0FlaHlUWGxUT1BJVDEtbVNWTkxSby1CRnd5M05oUDBoTkZmYTVpTFBjSEl0WEdPblVNZWNGQ2lDeW1CcXVhQkxQQQ?oc=5",
+  "date": "2026-12-02T16:53:00+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "India’s coal production rises 4.2% to 96.6 MT in November; offtake jumps 9.3%",
+  "text": "Dispatches to the power sector increased about 9.5% and non-regulated sector 8.9%.",
+  "url": "https://www.thehindu.com/business/Economy/indias-coal-production-rises-42-to-966-mt-in-november-offtake-jumps-93/article71769853.ece",
+  "date": "2026-12-02T16:46:04+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Safran in talks to buy night vision firm Theon International",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWTNUOVhQVjR1U3ZkX2NjMVFmTENsd3QxcnJsMkRpMlNxeU9WSTN3N25uTUl1WXdMOUE5OS1BMDVkc3QzbTZrZ1puT2EwektHRFFXWnFEQUVpbDU2OFdLeWQ0c1o2QkJrQW1HU1N4d2gxUjQwWDU4aGpLMWlCX3ludVV1SDlCbEU3Y2s3aUdFSGdqWktoaTBSRExzS1hOWFNzeXNOZnFoVmU4V3ZpckVPMnpfZ2w4V0pBRVNxNXNxdG8yS0NQc0R6TUtZa2FNeXAwTEI4WXNxaw?oc=5",
+  "date": "2026-12-02T16:43:19+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "L3Harris refuses to turn over logs from November ground stop issue, US says",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFI5alFFcUl0eWE4dXZReXRtUHBueVRxakVIN25jVVZXOW5LV0lKRmJIZU05RFRCUTAtM0VSQ2kwTWFBNi13RnhIMXNTVVdkTThyNmRYd3JGaHUyZDRraWNyaE9jX2xCNy1SRFc4NHhXbnA3a09KbVlraTJnRHgwRHJ4SnJPOGVLblRZZmNUeUR6dGpaY3pERlRyY1BGOVlJbUNRY19YU0Z1Zmg5SWgzbjdUQUpULVJDdTVfakl4TG9YamZ0S0szYlJQRVg?oc=5",
+  "date": "2026-12-02T16:40:00+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "\"Step towards creating stronger democratic framework\": Sunetra Pawar hails passage of Delimitation Bill in LS",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNa3ZyWDBoUTFHcENhQ3pqaXNLV2pMMVBSSG13OXM5dHloRUdNai1fbzlIeWVLZFZ4Yl9XZE1JdnNzQ2ZfdmtaTGctaU9yYTBvbTFnM3FtX2FETHN1NzZuVi01OFF0ZUZLSGV2NHVub25nZU9BMDNIY1JPbkFEXzExbzEzVlg0UV9oZWxNSnptTXVXN196NUlEQ2kyQkdGWlhuOWdZWlJSeHpSOUlGeGVVZmUwOTBtLVpXbEhhdnhCOFJNX2kxNHNjSGh5MUpmVWNrTllFRFFOanVxa2lrRmtpUTBiQTRvX2NhQ3lFTVV1RzA2Xy1oZTRSUHRTaDFwN2xNZE5n?oc=5",
+  "date": "2026-12-02T16:38:00+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Google to invest $17 billion in new Georgia data center campus",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEpVNE40SnAxRFRNX2wteUR1S2ozQVp6aFBzSXd3d2d4ckdleWlrVFRQZ3Z6NVhwaTFFd2I1QTE0UDJOa2l6SW5DTElZdmdZeVc0MmowMERxNk9PUmtfM01Za2JDVTFJaXBaamdCZ1ZLRGJsbEZQOEI3ZXdXWVZaLVpkcmlnUElza2lBY0RvaHI4dE5oMDBZYWRJUVVWclU3RFU1QQ?oc=5",
+  "date": "2026-12-02T16:34:02+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Atiqa Mir wins FIA 2026 'Girls on Track Rising Star' award, first Asian to do so",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNlpzd3FZNk5GbjNnRlVxbjZxcGZtbzN5Q0Y1OGl2UVVUbDJaWnY5VHcxTklSaDVzN2ZibVpQZnVtWUVpakJVdURPVzM3d3dXOGJEU0N3aG5uV0xaNm9UVWc0YTdQbXBiLTJ0RzlyTHcxQnJ6TU01ODhJUjNEeDhRRWtDel9tOHBPVkZsMUkwNUtGZUJjblNvY0tRb1BwWWk0SGhtbFRGTlRLQ0piZlBYalVYQnZDa0hqME1KTmlfVnZDVExqakpHNmJ1dlNqYXBZSXc?oc=5",
+  "date": "2026-12-02T16:33:00+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "PM Modi urges consensus on women's quota, says BJP's intentions are 'pure as 24-karat gold'; targets Congress over opposition to bills",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNbVNpdTdFTVFkZm5TdGtILUYtOFU5WjJydkdWVkQyQXB2MTB5bWVGQTlZcGV4LTgtQThmRUdGN1NyY2dlNkdYa0JVQnBXUU9menJob3ktdU13ME9WY2FvYUhpT0I0Y0ctZWFBZWFLeDZoWmFJRUJPVXZHTmsxY3dUZXNYeFVrQlkyWGo0VkExRURfQjlzbkFUalc3QVNHSmNBa2F2eUw4UHA1VGRrLV9NeF92aTNlc3g3SElUVDFJSGVmaXRsQTFIcE1iT0NvQ0c0MGx6OXY4ajFtX0NRQjk3ekVXN0VKcmpCRUdLaER0blBpOWRCT1l1eWRWZW52ZHJoNVJiVVpVZXBNNzVlT2xQVE4taDRGZkVKdmlsWQ?oc=5",
+  "date": "2026-12-02T16:30:00+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
+  "text": "Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production.",
+  "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
+  "date": "2026-12-02T16:28:19+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Putin launches new Arctic platinum group metals project after sanctions delays",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVW1yczFBT1AwUzRQaEkzTkVQOUREeW8tZnJlamhEaG14RkVDVkVvSTIwSGRab2lfdThiaFFBS0hhbzl6cnpoMXBJMXM4c21KNXZyVzhKMTFZYzA0bTlCdVJOdTRfYmRhM056cWstZDB2dUFpdmNnNzhSWWFWaFdTTFlDWHllVkFKMW90alNRS1JKaHVYa19NZzJNdEZhRGxjTWtNRDJjQ1Z6UTJkZnNkNm1RV1gzM292MWc5ZmhMVmRxTlUzaS03VnRlaE4tUjA?oc=5",
+  "date": "2026-12-02T16:22:37+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "NIA arrests two accused from Kerala in Bangladeshi Nationals’ Human Trafficking case",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV3BXSnFraUNrTnBWNnE1cUpFSThEYWdTS1hFelp3RmZtTXMyN2NLV1VhQXVmM2wzSC1JallYcS1heG9EVGk1SE5BVF9XYnoxaWJmZkxXbUE3V0g1WDBlZmFLQUlDY2hoQ2tYRENzVnF1LVBNSE95enp2aFdnZmFhRTRDM0ZxWFZBdkJSX3BDUVcwcmhDLUdaSUY2cVFMdm10VXo0cHNSZFEtcUxOZ05EaVN5TkNRNkFQWjhfYXV2MUM3MXA3NXgybjEyRjlPTWtjUUY0WDdYMGtDeURIM0xpX0xDSWNxUQ?oc=5",
+  "date": "2026-12-02T16:17:00+00:00"
+ },
+ {
+  "source": "National Geographic",
+  "title": "Love Mangoes? You Should Visit This Little-Known Corner of India",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdGpQSXBSUlVsak02VVYtR2dIU1gzMk9MNkFhaGRPZEJJMVlLdDZEdHZtSlEycHZWeE9hMTI2UXdkM0tVLVJLRGV4NVRXTGU3d2hKenFRVTk4TjNPaHBidzQxS3lSMmhneUQzNEZWTHRibjhDWndZOHRDdkVxWDRXRzRvTElQd2Q2Q1l5WWc5RmFTU2luVU9QQUhIRERnTGs?oc=5",
+  "date": "2026-12-02T16:11:57+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Two children and police officer killed by man in New Jersey",
+  "text": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
+  "url": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T16:11:27+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Britain bans smart glasses from parliament",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHRZbjlqdktZTVZ0cjl5Tk11MWV6OHlCRHZiYmM1NWRxQnJrM0VnenR3VVgzTVk1NzJHVUg5YXgtTUROc041aFRRcUlNcVRGbXJXRmNMRjFFWTk5WW1melo1cDlWdTRfMUdFNHNhUUlkTzdFeDBuRU9rTjUwMXBTVTFfSl9jSGxvRjRBNjdLU3g4TmMwNEk4cTJpa20?oc=5",
+  "date": "2026-12-02T16:11:04+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "US House to vote next week on landmark Chinese car ban",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOFdwRzczbWtncmRVc3hFZVJuenJ2VTJMV25jTWI3M0loekVfSF85OHE4bTc5Z2tkUklIaXRaZ2dyV1lqeXM1YVRPYmlDZmJQM0lRdXh3UXlzT1lHb0U3dWhNaTZQQzBJWU9GU2dFZGROWmtadVFqVkwzTXY3XzZlVUxnZUpqQmV4RHlVeC11MGJVdw?oc=5",
+  "date": "2026-12-02T16:02:00+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "\"Victory for women's empowerment\": Ashwini Vaishnaw hails passage of women's quota in LS",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcGd6Y3V3NWczUkRiZGs0UnFQQ1FZUTAteFJCbGJRc0k4QVR2NDdQUDVmdjhFT0NEeHlLb25kaHFJVklDbXdoNlpTWWdOV0hjWDBzajJaS25tY0dxNzVkNl9jV3Fnd0d5NVgtRDVTZ3ZRdE9xZWJHRWlSTHlBdTFRNWJMeVdVMk8zNzZuVGVnUFpzV2hkTFhmOWJjYlJ3V19yS0NUZ09LX19haFJlcHNET0ROVGU1OXI5dTNUM3gySF9jbFNlVmpUTlhVbjBuTC16RnJsZWhabFJiR0wyYWpBX0w5dXk?oc=5",
+  "date": "2026-12-02T15:41:00+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Bihar Congress chief Rajesh Ram questions 30-year-old ties with RJD after cross-voting on Delimitation Bill",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLTcyemlsRlFaQzlfOVpYLUp0MV9rd0lKY2s1TUJnb2EwSEREZ19jMDlaRVpIQWdVbWN1S1gyMkJKWmk0NzhsQjJGLUROeVYyTVlwMl8wT0pITUUxYWp6b1JXSjJ4WGFRbDVOdTE0TlJaeGMyM1hIRVU3XzhmZUQxMFE2d1JEbGVIa1ZjeHFTSXRHZ2ItcmFla1VtaGlqYjY0OGhHN2ZYbWRYdzh2djh0Mnc0V3ZBdTRLSEtrN013amtNTURGWUNiZzJXUUJzU050d1ZzZmdKcmY1SE1VT0oyNUY1TmVlaWNHeVJETWZXdXBTU3c3RHI0WktZdw?oc=5",
+  "date": "2026-12-02T15:34:00+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Markets tumble ahead of RBI policy; crude surge and rupee weakness add to pressure",
+  "text": "Foreign Institutional Investors (FIIs) bought equities worth ₹604.06 crore on December 1, according to exchange data",
+  "url": "https://www.thehindu.com/business/markets/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/article71769065.ece",
+  "date": "2026-12-02T15:24:25+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Honda launches first India-made electric SUV, says a variety of powertrains on anvil",
+  "text": "Honda is also developing a sub-four-metre car for launch in 2028, signalling its intention to return to the mass-market segment after years of a relat",
+  "url": "https://www.thehindu.com/business/Industry/honda-launches-first-india-made-electric-suv-says-a-variety-of-powertrains-on-anvil/article71769519.ece",
+  "date": "2026-12-02T15:12:31+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+  "text": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+  "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T14:53:53+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Toda Embroidery Cluster inaugurated in Tamil Nadu to boost tribal artisans' livelihoods",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd2hJejJYRVZadWY1ek13VW9xUUlDdlAxVmdVRGhFbnZjR25YY0dnYW5JZThUbndyTHBuNWd6aWpIY3F1UVhJUi1QTXpVQUhYM3p4eTB3QkVrSVJnUzhQT2FFNGdYb2xKMXljZHljTzh6YWN3SDRENUdUVEVLWDd5UEd6elluV2lpY0JXdFVVN2VUMDFveUJGZ0VuRy15U21vN05xa2hiZFpUcGJYQ2xiQTVwN3hwdk5VZ2NCNmdObWppWDJCVDJ4WmZmc3padzJObkR5WTZvekcwckhVU1hkaW1tR00?oc=5",
+  "date": "2026-12-02T14:42:00+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
+  "text": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now be",
+  "url": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+  "date": "2026-12-02T14:37:06+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
+  "text": "Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.",
+  "url": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
+  "date": "2026-12-02T14:28:58+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Another Liberia-flagged vessel carrying 2 Indian seafarers attacked in Hormuz, all crew safe: Shipping Minister",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTm90SlhZUlVYN25ISEg5UktfV0ozaVJiZHZtLU93dnFTWXZDNDAwUXp1bW5DaDVOdGdtU2NxUzF1ZzBuQnlNMDMteUMxc0pwNGVrNGpGNXhNazYxd21xVTB1QlBxaFdGTTRMaGFsMUhJYnZYRFhyRzhrOGpCWG9QSzVEbDY2SnBSZ0RSSmxWT192QmNTUWhvTnhoWGRjQ2RBSFZ1eURXcUhyUkp5bXliaDhudUNvek16ZGQ3VThMcktGOFIwMS13QS1hZDQ2REhJanBpOVNpQUE1QjhfOTJQT25nd3dBN3dPMjFSN2FGZjhfQXF1?oc=5",
+  "date": "2026-12-02T14:17:00+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Three children killed in blast in Pakistan, authorities say",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnEyRERjWUJWNkZTUWY0N3NvQ0UyUXlyUkRSdE5uS01iM093NU9YU2N6NnExTkxHOXVYTkNXdTJwN0dGU2ROeDZPT0RIQ1FKdC03UDYwRUtVSEhPdGZQRFRFTjhCRFVKZHBvZFNjdjdNZGhVWjZfNnA0YnFCVVVubmZWbS02Vm5iclJmRnRUc2ZnWUt0ZVM2S3pzUHhwRXdIdmVQUDJ5eGgtUXc?oc=5",
+  "date": "2026-12-02T14:03:43+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+  "text": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+  "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T13:50:57+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Fed to raise interest rates this month and again early next year",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5",
+  "date": "2026-12-02T13:49:09+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "L&T bags contract for construction of Terminal 2 Phase II of Bengaluru airport",
+  "text": "The Public Spaces, Airports & Health (PAH), the business vertical of L&T has secured this order, which is worth between ₹5,000 to ₹10,000 crore",
+  "url": "https://www.thehindu.com/news/cities/bangalore/lt-bagscontractfor-construction-of-terminal-2phase-iiof-bengaluru-airport/article71768404.ece",
+  "date": "2026-12-02T13:38:07+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Paper industry seeks 5% GST, higher import duty as margins come under pressure",
+  "text": "Imports of paper and paperboard rose to 1.96 million tonnes in 2025-26 from 1.15 million tonnes in 2021-22; manufacturers seek higher duties on finish",
+  "url": "https://www.thehindu.com/business/Industry/paper-industry-seeks-5-gst-higher-import-duty-as-margins-come-under-pressure/article71769207.ece",
+  "date": "2026-12-02T13:28:59+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Where will Warren Buffett's billions go?",
+  "text": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+  "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T13:11:25+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3NpU0hsajl2VXJtVkY4YVdPbGg0S0Q5azlXa0FPdXl5Q3llZ3JiNTZmUkdyaHp3b0pObi1XVmVZYjlfSGxtaWtSX2ZLSm0tQmhEdlhhVTNsZkxET2dwOUFDN0dTMllqWVdBSlVTUTlQMTlKano0ajZ0TTI5cHEwVzh3QXdyc1dBV08tTHU5eG0wVEZTWWktdW9QZHpwbm9PalZmdDMwc2tITWMyUDRoamQ0MHdYdw?oc=5",
+  "date": "2026-12-02T13:05:15+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "French PM takes step towards passing budget without a vote",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTC1nUGJpMEZIZ29WLXVaWFVOTDI4cmd1TThWTEFWcFU1UTdySjVLelhKS0NES0FJbDZwMHRhSnZyMWhrSXZVLVVFbTVyREpmTm1LYUVTaElLR3hTbnV4dmFPMFdMNzlsa3hMeko3VFdtVkpHdVdDNHZ4cVlOdE1YNUNGMVIybUl6TjZUVVJiYWhRTG9RRTcwUWluUGNXeHM?oc=5",
+  "date": "2026-12-02T12:49:43+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "\"Amit Shah with all his money and threats could not break a single Congress MP\": Rahul Gandhi hails party unity, accuses PM Modi of coercing votes on Delimitation Bill",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPRm1Jb05wRGhMZHkwRkhtY3g1UTB3WXR5eWpZdW8zQm1DWGZoVWV1TmhiUUNzRURpVWdrZm5OaURMZHpkazl6UTNJdE55V0hZQ0h1Q0tYMktLT0cxMTNlaWF5RjFqOUpMSHJjS3ZVekRfY3hGQVR1MFNkMDNueDJ4dDIxMjJxQzlUOXhsallrX1hGY3pEVllwdzdOVVl3eEo3VnRocld1Q0xZSF9vdHhURE5pY0FaMUdXSXhSQTZqWExNWlZoSFV5TnVwTGVZWTYzcWxiVHcyN1JvWmx2N2UzeV9qZHlfdzNRRzNkU2xqeTlyWWhSMGFEM2tLaTFwOGo2bDRXaUZRZ1BQdnEyYXEyQVMtaTlBYUQ2ZzZzT05xaHZMa1NqN2ZxR2pRYWZUNkdHNHJXbVkxRDJEdktOZHpjRmdDUWhnQQ?oc=5",
+  "date": "2026-12-02T12:47:00+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Need dedicated development financial institution for industrial finance: FICCI President Vijay Sankar lists key Budget demand",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZTREWWJ3VFdpZzdWRktwUHlsc3o4NWJvY1dYZzhCcV9JNW5aZHFBcFdHN2pMY2V5MUpwTHhsWnh4QnZFWnY1Wmx2Qjk2QUdBZlNaeWlwc2dvdkY2d0pkOVpSVEQtZjJta3V0NHZRWTI5WGNtN1U4LWRYQzNqUXkzQ29yME1IQ094X1lWQktZeVl2bHlKWW1qMkwwa29pRkc2RjNnV2VfS0J3b05HbmwwZXJDRkJqSkdjaHRLN1hxREt0WGk5NlRIdWdMYVRScDE0NE1scjNSUVFGenhMWUtfVFFfd2pfaHdjVDdYQXhQUmpMWGxKT253RnN0MjY5cWd6ZWtYbXdR?oc=5",
+  "date": "2026-12-02T12:46:00+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Serve Robotics launches AI model for faster robots, fewer human interventions",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVlZGNGNDUzdmeTlncUxtaGE0TGRhdkxDUjFnTGgxZDM2R0FTSDZfZkJVQklldGFNNDNyRndSRHBzSldMb0ZsRldiSjMxWlF1aUJVUVlvalVrNkRuOVRDUXNSQy1UMkVuXzVpQmVra1o1UGhZUTVpTndtckpOZzVpdGtSSmNndWF4S2VMZjRsbUwtVjhCM0hxQmpRcGNLeXVTMDVyb0tBTEVWYmJTcE1DOXp5dlp4Ym5sMzg0?oc=5",
+  "date": "2026-12-02T12:37:00+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Govt making false investment claims: YSRCP's Konda Rajiv Gandhi slams CM Naidu",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOOFpKT0pZRTBBSHB1dHpMX1dnMWYzTkgya3h4N2lrTHp3a0pSbkxNTmFmWHF4azR2N3d1cXdqMW55WU1wX3RLaUcxRy1leFZiQWo1OVB4bmRDV0lpYUJDS2t3eWVhSVYwZVd4OGJlY2JQZjVPeDlCdkg4bFI4VDl4OXNvUFJEdEQ0NmhvWmJtRkJxdHpsQ0hyclFyUEQzbnB3WmFOdU1DRVpGMTRNMzVaYW16bmxMRFJDcUZRT05sQW95UnM0MW1VQzJYZXNmWmN2bmxaMlNHam9CZDdnamtSTU5oTTNkMnVvLTRxWUNrbHVDUTVubjVyVERJY2pOY2VrcUxF?oc=5",
+  "date": "2026-12-02T12:33:00+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Modi charts path to 2029 vote with sweeping electoral overhaul in India",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd1FDdnVsZVpCM3U1MHBMX3ZiN0dYRk1YU1J1cFVlTkV2OW9mN2pRN0FBSXJBdWJ2U2dlVGo5U1dtcFY1Zi1BQ1h2UkhpOHZoVE9hTGhKbnM5Rm1VWXVpSzRldU5uMHBuZDFoamRCMkFzc3Z1MXlXd2hVTlJWTzhISlM2NnNmVFJnWExneFJRUERKZDN0X0hDbzFKVlRETmJWV0ZiZ2Jwdm9iMUU2dmkyWWFlQQ?oc=5",
+  "date": "2026-12-02T12:30:06+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Graeme Smith expresses interest in having MS Dhoni in SA20",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT21NeGRXSXp1VFdNZ0xwb3M4eFItQ05rbkNPUWVqQ0pNbU12eW5kSjhjUEtOUk5ZNmdjTS1WYi1aNnlOcWRFSm8yZy1YZHhHdHFSdmg5d1Z2SjBTUHVXclNtaWFxUnUxTS0yaWh1TXJDNmRFWG5FV0hMOUNhbmpFU2tGamtrOWhqWk5uQ3FXVjZCMDFCUnJWUWdkZl9ORG1xNjhtLUFxRFg1RllYajRxS3dVRktRQQ?oc=5",
+  "date": "2026-12-02T12:15:00+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "West Bengal LoP row: State Assembly Speaker calls both TMC factions for meeting on December 3",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWXJYTkh2dXVva0RiemQ0bzFaSEQwb0kwcGUyaWRaWDRyVWtKUG9wV2pjNEh5T3RxZ0ROQ1dYY1F5V2R4RWVXVlB0a1dhX2tFa3ZaMGFpdTNoelRJelFmelZTR0NWbWlTcjdYVkM5azBmbVJSZEFYeTVvVmt6OFM3YlBlRVFnaGNPWFlNVXk2RkM2aTNPWHVaX1diS3otcnhnVDg5YnVXR3dnaUExaVc5WjFzUDFNTUFyTDRRWVVEZGFBM1llZm9IUTRBeGdTSEJ4bUQzeUt1dkwtUXBtcHJ3OHFDMzRuVmc?oc=5",
+  "date": "2026-12-02T12:02:00+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Accenture, Jio to invest $480 million in 50:50 AI joint venture",
+  "text": "The proposed company, with each partner committing $240 million, is expected to become operational by mid-to-late 2027. It will initially target custo",
+  "url": "https://www.thehindu.com/business/Industry/accenture-jio-to-invest-480-million-in-5050-ai-joint-venture/article71768926.ece",
+  "date": "2026-12-02T11:56:56+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Rupee drops 55 paise to settle at 92.97 against U.S. dollar",
+  "text": "A fresh spurt in crude oil prices and the RBI’s easing of forex curbs on State-owned oil refiners weighed on the rupee, as the Monetary Policy Committ",
+  "url": "https://www.thehindu.com/business/rupee-drops-55-paise-to-settle-at-9297-against-us-dollar/article71768820.ece",
+  "date": "2026-12-02T11:22:53+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "India's Jio to form $480 million enterprise AI venture with Accenture",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbmY4ZkZiMm5RTEFMbVprekFuWUxvcEFaTklGU1VRWU5WQUlwY3h1RlZCN1Rqa1R3TENmYmhSbUJvR2JWeWZ2YjdtOEZON1BzMWw3RE1VeHpETHpNR2Q2dHczaHJwMjFmcWtTMlB0M1JsUmhENloyRDV1MFRiQjVRNUdDV2hYQ1ZqWUVTOXc3X1VfS3AtbVcyODJqMC1jMzJxejVFV0p0akhIMTBTX0ExMUNzQ1BOUmlEQVE?oc=5",
+  "date": "2026-12-02T11:21:07+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5",
+  "date": "2026-12-02T11:14:00+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "US Supreme Court conservatives skeptical of bans on assault rifles",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmVaejZwYVViZGlvN1hvNjZEMFNyLUh4Q3l4LU1ySE9taE9XT3FmeFRuMHhmVWd1NXF4cXNpTG5PcnhTeEhaQ2FmdlpSNG5tb0U3UG1wNE90cC1WOXcxT0VCaWpCR2dPOWZZWWdldFJPVk4tUUlzTTRTaUVZRlBqYndmcEdzZklvXzFvOGtyaTFGa1FOX2Zyc3gzODJNeXZ4eDNKYWZVZw?oc=5",
+  "date": "2026-12-02T11:01:00+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Wall Street ends mixed; Nvidia weighs on Nasdaq",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5",
+  "date": "2026-12-02T10:54:00+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Pope slams ‘racist’ attacks on churches in West Bank",
+  "text": "Israel said it had dismantled six settler outposts in the West Bank, a day after the attacks on two churches and a monastery",
+  "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
+  "date": "2026-12-02T10:33:12+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+  "text": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+  "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T10:18:44+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "WhatsApp resists India's SIM card rule for messaging apps in latest regulatory spat",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYkRtZlphc1EzVlFXaWNMTXUwRDRSdF95UjI0WGliMTdLX0NDTzdlZzNsd1UwbFRublhaWUxWVWprdzdZVVdsbGZVQzNpTkdBeWF0dFhiQlJKNVZuUnZLZVpudWt6LUwzRi1IMW1FSTQzMi1jVHZkTWxCMHZPN2xCX3JJVlZfSEtRdTZOSllJdmNmQndPWWZKTWJXUnkwQ1hNcEJlWG1rMy1tcnJBR3BoN3QzTzVyTG1kbTZ4RU5GY05IblNoQ0Yw?oc=5",
+  "date": "2026-12-02T10:02:31+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "The World Has a Fertilizer Crisis. These Farmers Have a Solution.",
+  "text": "A large-scale program in southern India has spared farmers from shortages of fertilizer by using locally available, natural ingredients.",
+  "url": "https://www.nytimes.com/2026/12/02/business/iran-war-fertilizer-india-farming.html",
+  "date": "2026-12-02T10:01:12+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "EXCLUSIVE: Pernod takes India to court over bulk Scotch imports amid India-UK standoff",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzBsaFBoTXhGVlhQNktLYlFKUURhTzRUVUlXa2VNQUdLcWJHUGlDdkE1dHVwMUdua0FoY3Q3dmdsQXo3YmttTlFvOFpYMm94eWx6dmJScTBHUHhPbnpWRHctQ2taSXZaLVFwUmxfRzJzUU1QM0xOLUtsUVd3R0xRZjZlYXlXMmY3dXVsbXNMLTlTSjlOWlNOeVlVM0lxVzY5NEJEVUJTcTFFbENFLTRlR0tkdzNXNkhseVppSQ?oc=5",
+  "date": "2026-12-02T09:40:04+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+  "text": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+  "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-02T09:37:40+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "\"Always stood by our side\": Zelenskyy pays tribute to Warren Buffett, thanks Buffett family for supporting Ukraine",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOX3paLU5MRzJrMXBVQlVkNTRGcVhvNmlJSjR1QzlaMEVYeVFHeF9jYWhKdjhfa2ZxY1oyTF9aUHdXcE81QWNwNFE4TE9jNHJFRWU4ZTJrOXpveVpJcVhRbE0zYUFXWENwdEhUWmN4WHFVOHNTQTJxdXhILURPQkg3aTVaN1lMdmdRVGRqQ3hRWnZBSlVlRlZ6WTlNT000QjdaNk12MVl1MHpWRmE2aW9fTGsxYndoU1hfaXgwUFJEZ0syQmhsVjByOEZTb0ZERnd1VUk2SUtDODl4THphMHZiUVpUa3RUR1lnOWxHZzNGS005cm1FY0plYw?oc=5",
+  "date": "2026-12-02T09:23:00+00:00"
+ },
+ {
+  "source": "ANI",
   "title": "Agra Court dismisses complaint against Kangana Ranaut over alleged defamation, sovereignty offences",
   "text": "",
   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbmF5Q1VRTjRZbzdyUEllMGF3U2lXdTlha0Zpc1R3bzBmODRpbEFUYXF2LWtoTzcxS3pvUHR6aWFTOXFISXlvdkxuQW5sOWxLRUVyX3BGemtiUWVfZUQwaTRYYzZtanV1RVlmbVhpeXJmTEtJZ2c0ZHdkWmpVdUdfR1YxeFQtLTlFQm92M1plUEM3X0d0Y3BxQzlRUG5sM1VwUUpwSWxPNkVjQU5IcmlGaUgwdFA3Y2pnVHdmazVXOEUyU3RqOFJYVWFoZ2lMODlFbjBrNXBlUHlhSlJLem4tZUNWQlJlc3IzZzJLOUV1OU1hLWZ4?oc=5",
@@ -33,6 +817,13 @@
   "text": "Over six decades at Berkshire’s helm, Buffett delivered a compounded annual return of nearly 20%. In August 2024, Berkshire became the first non-techn",
   "url": "https://www.thehindu.com/business/warren-buffet-world-loses-its-oracle-of-omaha/article71768385.ece",
   "date": "2026-12-02T08:51:33+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Warren Buffett omits annual donation to Bill Gates’ foundation after his Epstein ties were disclosed",
+  "text": "Buffett already said in 2024 that he planned to cut off donations to the Gates Foundation after his death and let his three children decide how to dis",
+  "url": "https://www.thehindu.com/news/international/warren-buffett-omits-annual-donation-to-bill-gates-foundation-after-his-epstein-ties-were-disclosed/article71222154.ece",
+  "date": "2026-12-02T08:51:24+00:00"
  },
  {
   "source": "Al Jazeera",
@@ -98,6 +889,13 @@
   "date": "2026-12-02T08:40:35+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "German embassy damaged as Russia pounds Ukraine, killing at least 21",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5",
+  "date": "2026-12-02T08:39:00+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Thirupparankundram ‘deepathoon’ and the controversy over lighting of Karthigai Deepam: a compilation",
   "text": "A collection of news reports, analysis, editorial by The Hindu on the row over lighting of the annual ‘Karthigai Deepam’ lamp at ‘deepathoon’ (stone p",
@@ -140,6 +938,13 @@
   "date": "2026-12-02T08:30:14+00:00"
  },
  {
+  "source": "ANI",
+  "title": "'NDA open to welcoming Sharad Pawar’s NCP': CM Fadnavis challenges Rahul Gandhi to show proof on bribery claims",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc0lJMlc5U3RGb0kxOHZhRWVDcmpxZ2d2RWFyNlJHTThNYmVRN2U4R2VOVVB2d2k4XzJtaWRUeFl2eVVTODZCV0NlV1MtOWgwdmt2Z1VGTHdhaHN4YUxYUWhZaVRSS2t4ZVFyTU0xN1Myam1NODNxUmxGSzJxejhaX3FDb2pfQ0dtUVA3REF4X0lnWHRCc0pyZ0RFN0lhZzlnaVhrbThmaWhrS0c1SXlEanBsc0VkSFhJb0xiTnAtdzZaSGdOTzBCejF4VFdBXzBZZkE2RFdZdExfaEJIMDZpS2hUaVBkSzI2VmdpREZkYjF1Q2ZIaG5tLU1RVjRwcnJT?oc=5",
+  "date": "2026-12-02T08:28:00+00:00"
+ },
+ {
   "source": "BBC",
   "title": "Chinese cuisine gains Unesco cultural heritage status",
   "text": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
@@ -151,6 +956,13 @@
   "title": "RBI Dy Governor calls for broader bond market liquidity as trading remains concentrated in 7-10-year papers",
   "text": "",
   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRVdlYTNwejdjUG94b0o4RHRlQjMtRmVyRlhJTm5JVTFTV2w2MDdvYnQwSHY1Q252bXBGdHV1OFQ4eENfVGJyMF9RZjB2QnNtdGxpUGlDVk1oU1Y2cE15bnlJUk53b3dyOE1pdFNpOTF1d0N1Zm5qTUhFbXdMUFVfY0RzYndFT21CZElSU3Y5OWdGNmNqMkkxUnpBREVfM1I0U0R3M3FISkxuaElWd0ZnYk0tNkV2OEJPcUEtamt1Szgzd0w5QWpWTXExYW1VVzN2NWNZNWxBS3A0dldPUk9BZGtVc2V3WG1tdWdBN1cxOA?oc=5",
+  "date": "2026-12-02T08:20:00+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "UAE pulls out of Sudan peace group as efforts to end war falter",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5",
   "date": "2026-12-02T08:20:00+00:00"
  },
  {
@@ -420,11 +1232,25 @@
   "date": "2026-12-02T07:32:22+00:00"
  },
  {
+  "source": "ANI",
+  "title": "Akhilesh Yadav calls for proportional increase in government jobs alongside parliamentary seats amid delimitation debate",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNd01tUVJ3VXR1Z1VMNnlpaDFONzRuTnZyNHIxT0NRZGVtQU16TlQ4bHdRUzROUXFQTTRxR0t3TEVRekdVYTJnOGE3Zl9GQWZRc2VWRjJuQzlsVzU2MFg0YlpTZTRvRzFsVU40Ml9jQURrZTBFRVJBbV8zS2JjUzZWLXVIcEh4dXJfSHNWd0xncExKMFlzSmhjQXVBSC15RnFaNVRSa0JoX24xVHVWVVRKZm5fNk9jM2hXUzhUUmdnTHE1ZVdzeUR3Z09SOGNhYUZCVGRQZzZEQWZRRjBPM3JRbUk1MDZ4UEltd3Z5U3pKa2V2MlN2a2xmTnlQQkdxVWx3bEUtaHdrYVYwTGk3dVpUQTRn?oc=5",
+  "date": "2026-12-02T07:32:00+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Stop privatisation, fill five lakh vacancies in Railways, says AIRF leader Shiv Gopal Mishra",
   "text": "Contract and outsourced staff without proper training pose a threat to passengers, alleges the federation’s general secretary",
   "url": "https://www.thehindu.com/news/national/andhra-pradesh/stop-privatisation-fill-five-lakh-vacancies-in-railways-says-airf-leader-shiv-gopal-mishra/article71767877.ece",
   "date": "2026-12-02T07:31:29+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Jailed Imran Khan may hold key to Pakistan army's plan to split provinces",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdThUdUlhcUE4blRTRzlMTE1BdFByX0xLeTRneW9JMFNQRW9kY3E3cmhwaXVIV2oxV2l0bjh1SnkwdDBxS0RTQ1hIdG50ZXZzazhMQk9FOE9SYTNuWVBPcGZ4NUdLM3VRR29zd3YyT2pDcW42QXZBZEpPVHNIbHVWMl94enhTWjFqU25jMGlQRG5STHdpaE1FdmloOFFIMkJkUVhuME1zbzdoTjJx?oc=5",
+  "date": "2026-12-02T07:31:00+00:00"
  },
  {
   "source": "The Hindu",
@@ -511,6 +1337,13 @@
   "date": "2026-12-02T07:15:18+00:00"
  },
  {
+  "source": "ANI",
+  "title": "Row in Keralam Assembly over BJP's party event on premises; Speaker says no political programmes in complex",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQ2Z3MVVmZldNamdLOGVmWU15aUl5YVU4LWV4RmtnX21mcGQtdmM4bzN2MU45UUc4akdHcWtlUkRMamc0Sy16U2hlQ3pWd0xGTzEzUUZfVFJsZW9hbXVrTU1CekJkOGJ4d0hFZFJCbmJMNGVNY2hqNHFQNkROYTZzV0wzRzlNTFdFYnZBZUhSR0lJbnVFVnlhVmpsdXIzM0p6b3BBcUxkMmtiS2xTdDNEQkt1NG10R0tqYUlDaElXTjBLRVlCSy0zemFOWVYzRGd2UkhkanNTVjF0Q1ZtZkhlbkNkd0xHVEFkYzhVZWN2d2ViZmxuVGFkSkh4SmJwZw?oc=5",
+  "date": "2026-12-02T07:14:00+00:00"
+ },
+ {
   "source": "Al Jazeera",
   "title": "Everyone can break the Middle East, but who can rebuild it?",
   "text": "The forces that broke the old regional order are also preventing a new one from emerging.",
@@ -572,6 +1405,13 @@
   "text": "A joint committee will oversee the implementation of the agreement and follow up on the unresolved issues.",
   "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss",
   "date": "2026-12-02T06:51:07+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "At least 4 killed, 11 injured in building fire near Spain's Barcelona",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3RNTVZjM2E3WmNKM1I4R29NcDg0UnF2MTJhRVBYWGpVSlFIeEtnUU1wYjVyOUNBclBMbldQY1U1VjBycG9MNVp0VWlBUEEzdkhRUEdOdzM2NklHUmJYaUJuY190MEFRWDRJamNmaDRzQ1dFY3hOZGlJc0hDd2M5aVcwLXZESnpxcG1TdThhRE93WjQtYm1lWFFxenJpaG12b3ZlSDN3?oc=5",
+  "date": "2026-12-02T06:51:00+00:00"
  },
  {
   "source": "NDTV",
@@ -994,6 +1834,13 @@
   "date": "2026-12-02T05:40:36+00:00"
  },
  {
+  "source": "ANI",
+  "title": "Rajya Sabha takes up women’s reservation, delimitation Bills; 16-hour debate over two days, voting likely Thursday",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOMjRyZDFLTXFoR2JwYXpVa0VwaEhYX1dNNWxnTEI1b2hzT2x4Qmc0UGJGUVdOQTE3M0hpeVdWRXpibnFwWTdNWUJmZ01JY21SOHdOQl82Z3o5cjB4c1ZWVkx6UFEwd2tKZ21MSGFFZm9wR05rd1BsYk13MTF1czVHVjdUTUhza2ZFWnBvRUU3dVFyNWNjNk1vR2pWU3lUVW1hYmY5MHZhYmNGQWEyT3hEbzNaUmVqclZZa0NaSTNJaV9aU3o0anQ3TmZiSE5PcjBuNU0zb0Vqd0JIelNiaF9rUWNyRlhGM1FRSm1ZaWF6azZkZFM2WF9lcVBoa2dVQ1RMcE53SGtPR0hQa194?oc=5",
+  "date": "2026-12-02T05:38:00+00:00"
+ },
+ {
   "source": "Al Jazeera",
   "title": "Bulldozer at glacial lake: Kashmiris protest India building Himalayan road",
   "text": "Excavation near Sheshnag Lake sparks fears of ecological destruction as India pushes through infrastructure projects.",
@@ -1071,6 +1918,13 @@
   "date": "2026-12-02T05:21:24+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "India weighs system to authenticate court orders after forgeries led to website blocks",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWHJMY0h6N3A2X1gtVUlta3JCcklQOUdQUThXVGE1dlFCajNiOTdtMW82cm1CU29pSHNoM2hOcG9EcnNqR1pnWEswS0RHZUExOTZrcGNmMzdIUlZEMWVfWVNCOEVRcEh0cFNrNUdxbEtSaG5jWkpHT1kyVGZwckdLQ3lMRDlNMUVyaHcyWUYxUlptWl9jb1BWV1pZdHlRaVp6YmUxaG9NYW9RcFV0Mk5md0ZsYjk1ckhQRUVHT09ZbGYwNFA4YW5fdWJqSC0tUQ?oc=5",
+  "date": "2026-12-02T05:21:00+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Two from Nepal killed in Arunachal accident",
   "text": "Eleven others were injured when a pilgrims’ vehicle collided with a truck in Namsai district",
@@ -1111,6 +1965,13 @@
   "text": "AI Security Institute says GPT-6.2 Astra and GPT-6 Astra can defeat best-practice cybersecurity measures.",
   "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss",
   "date": "2026-12-02T05:03:15+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "AI debt selloff exposes growing divide in financing its growth",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3FzcWtTSmFjUzRQV2tLQ0ViU1RnSmNESnpWbndYUkd0VEhIeEtKMVJreG96WkNidFRYQndMQ3g4Y0xwcUIwSk5ncU1KX1VaMFUzbGdpZ0ppN043Y2lnWE1VcnJ0ZTZaWWRWemxYYTVxLTlDR2s3N0FPYzNCTjBlVU1qWkZ6YUItUmQ3WUhPTV9oa0ctT0JvSWEtRm40TTNlNkVqclM3dWFTU1V6ZHIxUXpydlpiUQ?oc=5",
+  "date": "2026-12-02T05:03:00+00:00"
  },
  {
   "source": "NDTV",
@@ -1160,6 +2021,13 @@
   "text": "A 41-year-old Russian tourist died after she tried to pet a hippo calf in St Lucia, South Africa, prompting the mother hippo to charge at her in front",
   "url": "https://www.ndtv.com/world-news/woman-tries-to-pet-baby-hippo-is-killed-in-front-of-husband-moments-later-12405167#publisher=newsstand",
   "date": "2026-12-02T04:55:51+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "\"BJP won't win single seat after delimitation\": Samjwadi Party's Ram Gopal Yadav",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM0hMN0YtWDRFWVBfazVBTDB0UmN6TVgyT3c1dHcySTZyQmFrbW1UX2dtRHU0RlRzOW0wYk9LNjYwVWc1SnFLLVRoMGZBdzBhckptSFVzUlR3cVpNQ3UyN3FmdWtLNlpkSDRpemZ5SWg3WVF6SG1zaGxDemplQTdWSGlzRmpZVjZNTTEyQ2RhTTB1QkVsVEswZzRoLXl6YTlxWHpjOHd6eXBlZmdTcjFucHBSODJrdDdrN3BzNDh1NkJMODQ3eTdoOEdXRDJBcFJ1?oc=5",
+  "date": "2026-12-02T04:55:00+00:00"
  },
  {
   "source": "NDTV",
@@ -1302,6 +2170,13 @@
   "date": "2026-12-02T04:34:29+00:00"
  },
  {
+  "source": "ANI",
+  "title": "The Secret of Tea Secures Strategic Investment from Equentis Wealth Advisory Services, Wins ‘Tea Startup of the Year’ at Bean & Leaf Asia Awards 2026",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPa0JZb2ZfaWRaVXNjejRZVjJQR3NUVTR3eF8taXpLaGJvUlJXeGZ1a3lKUlVUSmY1dl8xaG1QSlNjQjhGLVNzZVF3YjdNNE9ZdjlLOVpWaVUwWVdxYy1sbWVtYmc4VTVyalZaWGN0QWJnbFdMWldnNG5Qb2lwOTVKVmthUm5LS3YwOHgwTnVST2JNX1BqUERwaXRkX3ZfMV9BZDQ0dzNqRmtONWdXbkNFTzhyVFQxVlZING5ZZk9FcXhWZW52ZllCNzBDbWNRemRqWHRHcXhTd3hiVVpsVU1rYldHSEdnODR0a0VXZU1oMlN2cE9idDNOcGJUcXZULXdGc3I1d1g5NHlPX1BrX0UweFp4a1hoRFNfUndhOFBjSFVoVXd6cHhwdjA1TWdPZVc2?oc=5",
+  "date": "2026-12-02T04:34:00+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "Investors Lose Rs 4 Lakh Crore In An Hour. Why Are Stock Markets Crashing Today?",
   "text": "Stock Market Crash: Concerns over a possible interest rate hike by the Reserve Bank of India and rising crude oil prices added to selling pressure.",
@@ -1349,6 +2224,13 @@
   "text": "Sensex, Nifty News: India's veterinary diagnostics market was valued at $268.5 million in 2025 and is expected to grow to $744.3 million by 2033.",
   "url": "https://www.ndtv.com/business-news/stock-market-today-this-smallcap-stock-bets-big-on-indias-booming-pet-care-market-do-you-own-12405088#publisher=newsstand",
   "date": "2026-12-02T04:25:01+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "UPPSC aspirants protest in Prayagraj, demand postponement of December 6 PCS-2026 preliminary exam",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNV3VNekFvUC1hWXRsdmdVQU9QNVg5Mm4tM3NMRVJ4RzA4cUlPbWhXamVjaHlxVEhEdHo5bUpHLVZmSkNuUXdzcElCOUJSc1dvQXdSOWtFQk5RRFMzWkZPMlJrMXp2ZVVhMmkxWmJ4ZlE1a3BqNUtWd042dm56RkQ3Si1OaDVCUlNpUnAwMnVqWlRkeVpnZVBfWFFnU2ZzUnNyZURheEhqbTlJM1FtaDFaUDJ6UElWckZQa2l5WUtoOHN1TTRKalRvYnhraXBGbWZzMWYzZEMwVERtTklsUkRrYUR4UHlqcUNwajFYY2ZHMnIzUQ?oc=5",
+  "date": "2026-12-02T04:23:00+00:00"
  },
  {
   "source": "The Hindu",
@@ -1617,10 +2499,24 @@
   "date": "2026-12-02T02:58:49+00:00"
  },
  {
+  "source": "ANI",
+  "title": "\"You only went and blew the doors off life’: Royal Family pays tribute to Sir Michael Caine after his death at 93",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOS1JXdmdLUExjYnlSOXVlY3A2OGc2T3ZJT2V1R2doaWtIZS1JVDlDSk1ORWdST3ZVRldDblNUUkJLMTJlUnR4WmswbjdoMkE0Vm05OUV1RDVKUWEzWU5ZRkpJRklsRktCZTR4MGU2ai15MXNRcnA1UnVtZF9HNnF0THI1WWpBRF9KQjdmcE5DczFnQVVHakhxOHJqZ2FlUFREVFEyalRBOEhsazdVbFhueVNzck14TllwS2p5alJmZXFnVWFva1k2NlJPY2N2LWhzVTI5Wm55bWRQOE1oTl9aei0teVNLSE1uX2dYMjI5OHR4emR4TjZDYTlMb0lpd3dVaWhDN2pWM2NMQk90?oc=5",
+  "date": "2026-12-02T02:57:00+00:00"
+ },
+ {
   "source": "Reuters",
   "title": "Stocks wobble while dollar climbs on hawkish Fed bets",
   "text": "",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHdBNXBMNnlvcl9RYTJlQVpnZ3c5QjVDb3dySU9Jb0tUNU1HbnlFbmRmTDRtcnZsdzRUU200Uzl3c0FvRVgyUUNTdlFYMEpCUnpKZGk1TkR3UVF6VHRDOU9tcFhCNEM5QkYzU1NneVYtVUNhcV92RGV5WERTQy1WYmxsNA?oc=5",
+  "date": "2026-12-02T02:53:00+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "K Kavitha writes to PM with 3 inputs for RS debate on Delimitation Bill: Expand RS, OBC women quota, end 15-year rotation",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNcTJWOEZ4bEs5V2ZZTERoanpILWRsS2lLRnIzZng3c00zUXhLamFYVHlSNTAyZFFIaUdmcE9CMlVfZUN5X1VJb0xaMXlELUhDRFZOY3JQTjlKbGVHZW1IWS1DbW1zNG9TemFTMW55bXRZQUV3T2RvcWQtZ3BySXVIa21SR0ZBa0ZkN3U1cFZnbVNWMmxIemRIM1A2Nm5iME1HVXl1SDhNSWdycURFQm93SHBsWkRQMjEwWnpuOFlZM2ZBNXhiR3lDZ1RoYW1JTXR3Sm9ISmpRVy1kOVhaTzM3STh3SHl4a0F5ZjRaNGpsVTZPNzJZZ1VraklaMnZTTXRFR0NrcTB3WTZqaURodXc?oc=5",
   "date": "2026-12-02T02:53:00+00:00"
  },
  {
@@ -1678,6 +2574,13 @@
   "text": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
   "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-02T02:40:16+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Indonesia's rupiah hits a record low of 18,400 per US dollar",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMC1fRzgtX0Vyc2M4czI0OGJQNF9IZGUtRlY3REowQThoeHU2ZWZEOWR5TF9MX2dkUVFzbUs0c1M4QzhoSm85ai00MzJGb2xuY1R0alJwZWEwV0hUQ2tLRjQyd0FhWXRIaFhVZWo4VEU0WjMwYk5vWW16RDdlMXE1ZllVOHlnS1AtTVI4SHZHZ1RWc0U0RlBQMkRfcHdVLUJGUG9Jaw?oc=5",
+  "date": "2026-12-02T02:40:00+00:00"
  },
  {
   "source": "NDTV",
@@ -1832,6 +2735,13 @@
   "text": "The incident allegedly took place on the night of November 29 but came to light on Tuesday after a man, who was reportedly asked to help transport the",
   "url": "https://www.ndtv.com/india-news/minor-girl-found-dead-in-mountain-pass-in-maharashtra-cops-suspect-murder-12404660#publisher=newsstand",
   "date": "2026-12-02T01:41:22+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Daily Quiz: On national day of UAE",
+  "text": "A quiz on the United Arab Emirates on the occasion of its National Day being celebrated on December 2",
+  "url": "https://www.thehindu.com/news/international/daily-quiz-on-national-day-of-uae/article71767668.ece",
+  "date": "2026-12-02T01:39:18+00:00"
  },
  {
   "source": "NDTV",
