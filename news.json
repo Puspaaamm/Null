@@ -1,52 +1,52 @@
 {
- "updated": "2026-12-08T07:51:48.002167+00:00",
+ "updated": "2026-12-08T19:49:06.307284+00:00",
  "retention_days": 92,
  "status": {
   "BBC": {
    "ok": true,
-   "fetched": 89,
-   "new": 31,
+   "fetched": 97,
+   "new": 30,
    "errors": []
   },
   "The Hindu": {
    "ok": true,
    "fetched": 180,
-   "new": 67,
+   "new": 92,
    "errors": []
   },
   "Reuters": {
    "ok": true,
    "fetched": 100,
-   "new": 32,
+   "new": 52,
    "errors": []
   },
   "ANI": {
    "ok": true,
-   "fetched": 95,
-   "new": 17,
+   "fetched": 94,
+   "new": 42,
    "errors": []
   },
   "Al Jazeera": {
    "ok": true,
    "fetched": 25,
-   "new": 24,
+   "new": 25,
    "errors": []
   },
   "NDTV": {
    "ok": true,
    "fetched": 120,
-   "new": 67,
+   "new": 98,
    "errors": []
   },
   "New York Times": {
    "ok": true,
    "fetched": 75,
-   "new": 20,
+   "new": 27,
    "errors": []
   },
   "National Geographic": {
    "ok": true,
-   "fetched": 2,
+   "fetched": 5,
    "new": 1,
    "errors": []
   }
@@ -85,6 +85,7 @@
   "2026-11-06",
   "2026-11-05",
   "2026-11-03",
+  "2026-11-01",
   "2026-10-31",
   "2026-10-30",
   "2026-10-28",
