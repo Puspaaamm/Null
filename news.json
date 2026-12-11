@@ -1,29 +1,31 @@
 {
- "updated": "2026-12-10T07:32:24.133809+00:00",
+ "updated": "2026-12-11T00:34:04.030633+00:00",
  "retention_days": 92,
  "status": {
   "BBC": {
    "ok": true,
-   "fetched": 106,
-   "new": 32,
+   "fetched": 105,
+   "new": 42,
    "errors": []
   },
   "The Hindu": {
    "ok": true,
    "fetched": 180,
-   "new": 71,
+   "new": 97,
    "errors": []
   },
   "Reuters": {
-   "ok": true,
-   "fetched": 100,
-   "new": 48,
-   "errors": []
+   "ok": false,
+   "fetched": 0,
+   "new": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site:reuters.com%20when:2d&hl=en-IN&gl=IN&ceid=IN:en: HTTP Error 429: Too Many Requests"
+   ]
   },
   "ANI": {
    "ok": true,
-   "fetched": 99,
-   "new": 17,
+   "fetched": 100,
+   "new": 44,
    "errors": []
   },
   "Al Jazeera": {
@@ -35,23 +37,24 @@
   "NDTV": {
    "ok": true,
    "fetched": 120,
-   "new": 89,
+   "new": 98,
    "errors": []
   },
   "New York Times": {
    "ok": true,
-   "fetched": 77,
-   "new": 26,
+   "fetched": 79,
+   "new": 52,
    "errors": []
   },
   "National Geographic": {
    "ok": true,
-   "fetched": 8,
-   "new": 1,
+   "fetched": 7,
+   "new": 2,
    "errors": []
   }
  },
  "days": [
+  "2026-12-11",
   "2026-12-10",
   "2026-12-09",
   "2026-12-08",
@@ -94,6 +97,8 @@
   "2026-10-25",
   "2026-10-23",
   "2026-10-19",
+  "2026-10-14",
+  "2026-10-11",
   "2026-10-10",
   "2026-10-09",
   "2026-10-02",
