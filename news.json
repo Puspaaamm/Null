@@ -1,31 +1,29 @@
 {
- "updated": "2026-12-11T00:34:04.030633+00:00",
+ "updated": "2026-12-11T15:41:15.284510+00:00",
  "retention_days": 92,
  "status": {
   "BBC": {
    "ok": true,
-   "fetched": 105,
-   "new": 42,
+   "fetched": 90,
+   "new": 39,
    "errors": []
   },
   "The Hindu": {
    "ok": true,
    "fetched": 180,
-   "new": 97,
+   "new": 102,
    "errors": []
   },
   "Reuters": {
-   "ok": false,
-   "fetched": 0,
-   "new": 0,
-   "errors": [
-    "https://news.google.com/rss/search?q=site:reuters.com%20when:2d&hl=en-IN&gl=IN&ceid=IN:en: HTTP Error 429: Too Many Requests"
-   ]
+   "ok": true,
+   "fetched": 100,
+   "new": 90,
+   "errors": []
   },
   "ANI": {
    "ok": true,
-   "fetched": 100,
-   "new": 44,
+   "fetched": 97,
+   "new": 66,
    "errors": []
   },
   "Al Jazeera": {
@@ -37,19 +35,19 @@
   "NDTV": {
    "ok": true,
    "fetched": 120,
-   "new": 98,
+   "new": 100,
    "errors": []
   },
   "New York Times": {
    "ok": true,
-   "fetched": 79,
-   "new": 52,
+   "fetched": 80,
+   "new": 31,
    "errors": []
   },
   "National Geographic": {
    "ok": true,
-   "fetched": 7,
-   "new": 2,
+   "fetched": 15,
+   "new": 6,
    "errors": []
   }
  },
