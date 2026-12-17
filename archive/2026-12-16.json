@@ -1,10 +1,101 @@
 [
  {
+  "source": "Al Jazeera",
+  "title": "Philippine Senate set to vote in impeachment trial of Sarah Duterte",
+  "text": "The vice president is accused of amassing unexplained wealth, and a conviction could end her presidential ambitions.",
+  "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+  "date": "2026-12-16T23:58:38+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+  "text": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
+  "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+  "date": "2026-12-16T23:57:32+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death",
+  "text": "Police Commissioner Jessica Tisch, along with federal officials, announced the charges on Wednesday amid growing concerns about safety in the subway s",
+  "url": "https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html",
+  "date": "2026-12-16T23:57:19+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+  "text": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+  "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-16T23:56:54+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+  "text": "Bamako says the Chinese nationals working at mines in the country were targeted by outlaw groups.",
+  "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+  "date": "2026-12-16T23:52:44+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "China Says Trump Told Xi US Willing To Export More Chips To Beijing",
+  "text": "\"President Trump said the United States is willing to export more chips to China. The two sides agreed to work together on chips to the benefit of bot",
+  "url": "https://www.ndtv.com/world-news/china-says-trump-told-xi-us-willing-to-export-more-chips-to-beijing-12475469#publisher=newsstand",
+  "date": "2026-12-16T23:42:12+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
+  "text": "Dan Rogers, director of the Canadian Security Intelligence Service, in an ‌annual speech said while Canada has been less directly affected by hybrid ‌",
+  "url": "https://www.thehindu.com/news/international/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india/article71824684.ece",
+  "date": "2026-12-16T23:37:44+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Senate Bids Farewell to Mitch McConnell After Historic Tenure",
+  "text": "The longest-serving leader drove a reshaping of the Supreme Court and used arcane rules to partisan advantage, crafting a disputed legacy in an instit",
+  "url": "https://www.nytimes.com/2026/12/16/us/politics/mitch-mcconnell-retires-senate.html",
+  "date": "2026-12-16T23:37:16+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "The Papers: 'Two-tier BBC tax' and 'Burnham's Big Call'",
+  "text": "Details of the BBC's funding plans fill the front pages of Thursday's papers.",
+  "url": "https://www.bbc.co.uk/news/articles/c6n833l3735go?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-16T23:23:52+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Massachusetts man pleads guilty to threatening FBI Director Patel’s girlfriend",
   "text": "Alden ‌Welch Ruml faces three months in prison under ​a plea deal with federal prosecutors in Boston that ⁠resolves a charge that he threatened Kash P",
   "url": "https://www.thehindu.com/news/international/massachusetts-man-pleads-guilty-to-threatening-fbi-director-patels-girlfriend/article71824682.ece",
   "date": "2026-12-16T23:21:21+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests",
+  "text": "An ethics subcommittee charged Representative Henry Cuellar, Democrat of Texas, with House rules violations. President Trump had pardoned him of bribe",
+  "url": "https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html",
+  "date": "2026-12-16T23:14:06+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "\"History Created After 25 Years Of Talks\": Piyush Goyal On EU Trade Deal",
+  "text": "Terming the pact a watershed moment for both economies, Goyal stated that the agreement has garnered unanimous support across all 27 EU member nations",
+  "url": "https://www.ndtv.com/world-news/history-created-after-25-years-of-talks-piyush-goyal-on-eu-trade-deal-12475445#publisher=newsstand",
+  "date": "2026-12-16T23:13:00+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "ECB to hike rates again as investors look ahead to 2027",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlhiMFJJand6dEROZ0YwbHpMa3NkdGlkU29wQ180N2o4Y1JCM0d6QUJfbzdvU1d2dmlDZ09jRms0ZjdpdWtOcGU1WlBmN2Q2NWJjZzdZOF9oMzRHNi1lZVJDTWFuX1d3NzE2SHFVaXEzV2libUstVTY1V18xXzZPdTlZSWpNb01pd1lzWm1PWUN4X1lsUkE?oc=5",
+  "date": "2026-12-16T23:12:08+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
+  "date": "2026-12-16T22:58:44+00:00"
  },
  {
   "source": "New York Times",
@@ -168,6 +259,13 @@
   "date": "2026-12-16T21:48:39+00:00"
  },
  {
+  "source": "The Hindu",
+  "title": "Noida protest cases: Allahabad High Court questions evidence against activists, flag police lapses",
+  "text": "The Uttar Pradesh Police have relied on witness statements, alleged WhatsApp and Telegram group activity, material recovered during searches and finan",
+  "url": "https://www.thehindu.com/news/national/uttar-pradesh/noida-protest-cases-allahabad-high-court-questions-evidence-against-activists-flag-police-lapses/article71824662.ece",
+  "date": "2026-12-16T21:36:47+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "\"India, US Building One Of Most Important Ties Of 21st Century\": Sergio Gor",
   "text": "In a post shared on the social media platform X, Gor stated that cooperation spans key areas including defense, space, and emerging technology.",
@@ -189,6 +287,13 @@
   "date": "2026-12-16T21:28:26+00:00"
  },
  {
+  "source": "ANI",
+  "title": "Delhi : Fire breaks out at shoe sole factory in Daya Basti",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRG1FN1c4dlJrMjl3YjlGY2RLRjEtbkVydmhlSzUtaGIyTEh4Yy1JNHZEbE1MS0U5cW84S29EVVJZV01RUnlYWVMyd0E0bGliajNneEY1a3FfYzNySGhIdXM1TVg2enJ5clREOEZCTk1BSkNfX1FjQVh3LWJ4aG85QjV4NnhjSm9CUm5ib2pITl9RdkJfUmoyaWtjSlNZS0hrcC15N3lJTEtjVldPR1R2WktudjNmYVNvWkMzeExn?oc=5",
+  "date": "2026-12-16T21:28:00+00:00"
+ },
+ {
   "source": "BBC",
   "title": "New BBC licence fee plan for every household set out by culture secretary",
   "text": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
@@ -196,11 +301,25 @@
   "date": "2026-12-16T21:27:42+00:00"
  },
  {
+  "source": "New York Times",
+  "title": "NYPD to Deploy 200 Additional Officers in Subway, Addressing Fears After Jacky Liang’s Killing",
+  "text": "The announcement follows renewed fears about safety in the subway after several fatal attacks.",
+  "url": "https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang.html",
+  "date": "2026-12-16T21:22:49+00:00"
+ },
+ {
   "source": "BBC",
   "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
   "text": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
   "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-16T21:19:43+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+  "text": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+  "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-16T21:15:58+00:00"
  },
  {
   "source": "New York Times",
@@ -231,6 +350,13 @@
   "date": "2026-12-16T21:10:09+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "Law requiring release of Epstein files takes effect at midnight without Trump action",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNczBzc3ljMm0wR3drM2tlSG9Nc0ZNS0NjU1N4REY5WUZsZDVmSHdzTTMzdmJyaDRVVFlRbG5ZaEJyN1JDV1Y4ZThoVDFwcGRDTThsd1BhaVR1SWxuOGhkY2FYWG5yTTkxbGJ3Nm95dkhHQXdsdkZaWUg3aENyTzF2RkViR2Q4ZmhZcC11ZkxZS1FNTC1rYUhyZk9xWnJuR1AyWmV3a3ZaWDVXV2J6Z3ZfUjg5eUt5RURWMGN5ag?oc=5",
+  "date": "2026-12-16T21:09:14+00:00"
+ },
+ {
   "source": "New York Times",
   "title": "When PETA Crashed a Rockettes Show, It Sent Lawyers A-Quarreling",
   "text": "After a protester breached the stage during a Rockettes performance, tensions over live animals in the “Christmas Spectacular” boiled over into a fede",
@@ -243,6 +369,13 @@
   "text": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
   "date": "2026-12-16T21:04:10+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "NGT asks panel to inspect Kaziranga hotel project",
+  "text": "Controversy has surrounded the luxury hotel project, under construction allegedly without mandatory environmental clearance",
+  "url": "https://www.thehindu.com/news/national/assam/ngt-asks-panel-to-inspect-kaziranga-hotel-project/article71823656.ece",
+  "date": "2026-12-16T21:00:43+00:00"
  },
  {
   "source": "Al Jazeera",
@@ -264,6 +397,13 @@
   "text": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Comm",
   "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
   "date": "2026-12-16T20:56:02+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Tiger Shroff firing case: Four accused seek to retract confessions, judicial custody extended till December 28",
+  "text": "The court also allowed an application submitted by the Byculla jail superintendent regarding the submission of applications by the two women accused",
+  "url": "https://www.thehindu.com/news/cities/mumbai/tiger-shroff-firing-case-four-accused-seek-to-retract-confessions-judicial-custody-extended-till-december-28/article71822752.ece",
+  "date": "2026-12-16T20:53:50+00:00"
  },
  {
   "source": "New York Times",
@@ -301,6 +441,13 @@
   "date": "2026-12-16T20:49:54+00:00"
  },
  {
+  "source": "The Hindu",
+  "title": "Ahead of Chandigarh municipal election, Manish Tewari pledges ₹1 crore per underdeveloped ward",
+  "text": "Congress MP presents a ‘comprehensive report card’ of his work as the MP representing Chandigarh over the past two-and-a-half years",
+  "url": "https://www.thehindu.com/news/national/haryana/ahead-of-chandigarh-municipal-election-manish-tewari-pledges-1-crore-per-underdeveloped-ward/article71822208.ece",
+  "date": "2026-12-16T20:49:06+00:00"
+ },
+ {
   "source": "New York Times",
   "title": "Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration",
   "text": "Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal age",
@@ -329,6 +476,20 @@
   "date": "2026-12-16T20:34:16+00:00"
  },
  {
+  "source": "The Hindu",
+  "title": "Cath lab at Sabarimala should be a permanent facility, not a seasonal arrangement, DMO informs Kerala High Court",
+  "text": "Court directed State government to establish the proposed cath lab and advanced cardiac care centre without delay",
+  "url": "https://www.thehindu.com/news/national/kerala/cath-lab-at-sabarimala-should-be-a-permanent-facility-not-a-seasonal-arrangement-dmo-informs-kerala-high-court/article71822230.ece",
+  "date": "2026-12-16T20:30:50+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "\"Grave negligence\": Congress leader Raja Warring questions Punjab Police on Congress leader's killing",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTnpHdWNFd1MyNk9vSHdrZW5wQ1J1OEFqT3VxUlNhcDYxSjFJUEJtOXUwNTdNYzhfU3JwVEd6UF9LNXR2OFl0dVlsSXdyb0s2MHVvTFVJeW9PbEdYcHdHcEp2SUhBMUNqM0hmTEExQTVRRGNhQk5SbVFpZDlwMGZmejBOVnpMTkVWd19Wb1U3ZGJzLVNJa25ZdkxnaV9kMngybGp2YkM1VDZ3bTNYNnBqWG53VFk4elE4Q1o5MXl5Z3I2d0hfbUFJcUo3alNPVzVjcDhZT0V6U1lqanF1NlRzQVkyd09KTjJxb3FBUXZYYw?oc=5",
+  "date": "2026-12-16T20:28:00+00:00"
+ },
+ {
   "source": "BBC",
   "title": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
   "text": "Ex-police officer and whistleblower Maggie Oliver says authorities have \"run a mile\" from the issue.",
@@ -348,6 +509,13 @@
   "text": "Tej Pratap Yadav wrote a long social media post to his younger brother after Bihar Congress leaders passed a resolution to end ties with Rashtriya Jan",
   "url": "https://www.thehindu.com/news/national/bihar/not-to-be-disheartened-discouraged-resolve-all-differences-through-dialogue-tej-pratap-to-tejashwi-yadav/article71822659.ece",
   "date": "2026-12-16T20:23:15+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Kerala High Court allows Jio Hotstar to proceed with release of ‘Anali’ web series",
+  "text": "The release of the series cannot be restrained based on ‘uncorroborated’ media reports that its content was based on Koodathayi murders, observes cour",
+  "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-allows-jio-hotstar-to-proceed-with-release-of-anali-web-series/article71824087.ece",
+  "date": "2026-12-16T20:18:17+00:00"
  },
  {
   "source": "The Hindu",
@@ -413,6 +581,13 @@
   "date": "2026-12-16T19:53:55+00:00"
  },
  {
+  "source": "ANI",
+  "title": "India, Belgium announce eight key outcomes, elevate ties to \"Strategic Partnership\" during PM Modi's visit",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQ2hoQU5KUENnYUN2VHdYSm80alI4WFl3R3k3VGlVSHhpOHNaVXpoVVN5N0k4RFJUaVFMVFFORl9yM214aEk0YTV3VlY3aVk3aFkwLWNpbVhNeV9GaEpGaTc3eFpUV3BfdmZuWERzZDY5RDEwQlFqLU14NUlwUjFfWFJRQkxMaWFoc21pVU9YdlU1eXB6ZkdGZWgwSjF0QTk2akgxUDFQU3ltMHRDeUEwbUVSNGwtckVKZTV3WUd3RG40b0RBOWZsUnFjMUNwX250ZmpIRnRzbmtqUFdMbWRhTEFQU2hMbWduMWxzOHln?oc=5",
+  "date": "2026-12-16T19:52:00+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Uttar Pradesh is known across the country for its excellent law and order, says Rajnath Singh",
   "text": "",
@@ -427,6 +602,13 @@
   "date": "2026-12-16T19:45:25+00:00"
  },
  {
+  "source": "The Hindu",
+  "title": "Bengal mine explosion | Coal mine accidents went up as safety inspections dropped",
+  "text": "The Chinakauri coal mine explosion in Asansol highlights a troubling trend of declining safety inspections, raising concerns about enforcement and wor",
+  "url": "https://www.thehindu.com/data/bengal-mine-explosion-coal-mine-accidents-went-up-as-safety-inspections-dropped/article71824495.ece",
+  "date": "2026-12-16T19:45:18+00:00"
+ },
+ {
   "source": "Reuters",
   "title": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say",
   "text": "",
@@ -439,6 +621,13 @@
   "text": "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day.",
   "url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-16T19:41:08+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Tamil Nadu played a crucial role in delimitation issue: J.P. Nadda",
+  "text": "Mr. Nadda also criticised the Congress party for failing to act as a constructive opposition",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-played-a-crucial-role-in-delimitation-issue-jp-nadda/article71824273.ece",
+  "date": "2026-12-16T19:36:24+00:00"
  },
  {
   "source": "The Hindu",
@@ -490,6 +679,13 @@
   "date": "2026-12-16T19:26:16+00:00"
  },
  {
+  "source": "The Hindu",
+  "title": "Keep tulsi, mint, lemongrass indoors to ward off mosquitoes, say experts",
+  "text": "Health authorities plan to promote mosquito-repellent plants indoors amid concerns that pots of indoor water plants are serving as breeding grounds fo",
+  "url": "https://www.thehindu.com/news/national/kerala/keep-tulsi-mint-lemongrass-indoors-to-ward-off-mosquitoes-say-experts/article71823826.ece",
+  "date": "2026-12-16T19:26:01+00:00"
+ },
+ {
   "source": "Al Jazeera",
   "title": "New York AG probes Nvidia board on CEO’s affair",
   "text": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
@@ -516,6 +712,13 @@
   "text": "",
   "url": "https://www.thehindu.com/news/national/haryana/sonipat-dhaba-owner-murder-accused-killed-in-police-encounter/article71824487.ece",
   "date": "2026-12-16T19:14:12+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "What have environmentalists done to resolve human-animal conflicts, asks Keralam Forest Minister Shibu Baby John",
+  "text": "In a wide-ranging interview with The Hindu, he lambasts ivory tower conservationists and says the government has a clear strategy and an integrated pl",
+  "url": "https://www.thehindu.com/news/national/kerala/what-have-environmentalists-done-to-resolve-human-animal-conflicts-asks-keralam-forest-minister-shibu-baby-john/article71823020.ece",
+  "date": "2026-12-16T19:10:33+00:00"
  },
  {
   "source": "The Hindu",
@@ -742,6 +945,13 @@
   "date": "2026-12-16T18:28:02+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management'",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObG4xeUNlUFNQZHBsbHgzZWUwZHlmUDRFNW8xeXhUdWJLR1hkakRocE1MZ1VseWtHa1VScm9ET2QxLVBMNHhqdHhmYXljaTBwR0JsT2hFNnl2ek5BT2RHMnJ1WW5VUk1JcUg4Z3o1Nm1wOTFTdU9USWZSVWpveWRnY1BBZ2tyZnRPTzN5eDRSelNIRkwyak03T2hSSlZSRnA1SVdsSGYwdkFrZ0hCRVI2Y3FCZWFQNDNsNXc?oc=5",
+  "date": "2026-12-16T18:26:27+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "Delhi Short Of 250 Million Gallons Water A Day, Key Dams Delayed By 8 Years",
   "text": "For an estimated population of 2.5 crore, Delhi needs about 1,250 million gallons of water per day (MGD), while it produces about 1,000 MGD.",
@@ -845,6 +1055,13 @@
   "text": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
   "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-16T18:10:29+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "AppLovin offers about $1.5 billion for French adtech firm Criteo",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDhOdHUwUkFpbjRBTUlmUFRfdW5kUDRfV25zSldQWWZweDNDaGQ0SGhLNlZNMW1jSnV0SUdlTHdUTUlmeU1vMTM5eFRxRXNQbi1xTDlBUnIxbEJYSklYVjFwMmpLcjBHcjRpdmxBbWdVUTNiWUhvc0ktUDZCWmhiX2oxQ2VzQlp1MVNteEY0amVkNExPMW1ZZkYwUlhVZVNCR0NFX2dURWxyazJIUVlNQ2dZSzg?oc=5",
+  "date": "2026-12-16T18:10:10+00:00"
  },
  {
   "source": "NDTV",
@@ -1034,6 +1251,13 @@
   "text": "BBC Verify looks at how the government's proposed new system to fund the BBC, will impact the BBC’s income.",
   "url": "https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-16T17:30:17+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Giriraj Singh credits Modi govt for expanding India’s export opportunities, targets USD 100 billion in textile exports",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPWURsWDNqdVB2eHN3SE81cFE3ejJrN1VuVGFRd2dJcUNCNUdvMmxZWm4zVkUtUVRDSGtYWXBMVDBjMnF6WW52djRjN1hlNGVob3liTmFvbkdnYXB2b3d6WEI5eXp0SE9sekhYNVcwSzkzN0Z3SUd5WTlhUXhWcHhqQ1BOay0wTHVpR3RYSVpIV2FhWkFSbzJqNk5sM3dUY3RFMnM4OWFjLXloaXBhZ2FoQ3lrN3M2bk8zc2NOYlZVSTdYNC1lX2NJdngyd05ONkk5SW5ubFpOZ0xxcmRaOF81QWZ1cVpqalVobWFXbnpGQXpRX3EtSXMyN0MzVU84cFc4b1BkdzVUUlpURWZ1b0pEVnB6NA?oc=5",
+  "date": "2026-12-16T17:28:00+00:00"
  },
  {
   "source": "The Hindu",
@@ -1272,6 +1496,13 @@
   "text": "The party has also named representatives for 25 constituencies across the State, including Saharanpur, Muzaffarnagar, Agra, Rae Bareli, Jaunpur, Jalau",
   "url": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-elections-2027-bsp-releases-first-list-of-25-candidates-constituency-in-charges/article71821455.ece",
   "date": "2026-12-16T16:41:45+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "US Supreme Court to hear Trump administration appeal of his loss in E. Jean Carroll case",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNenY2cl9DaE02VUNPT1RiaGhsYm5acGFfaGxlenFXOW8yZldQa3J2WVZHMlU2a3puUlhtZlR5MnNVZlJqaHV5OHkzRVVCUVpDV1FjNUp3NzluQmNmQVFpbndLN3A0eUFvREhfVHVnSDNvLWFSNEpsYVc1VnpuVUNGdGpYUGpSMzZPVkVvM0tvVll0TFJkYm9fZVhPSVBkVEw3RzY3OC1MQmJpem1SblhFVWZHdFo5dlU?oc=5",
+  "date": "2026-12-16T16:41:29+00:00"
  },
  {
   "source": "BBC",
@@ -2049,6 +2280,13 @@
   "text": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
   "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
   "date": "2026-12-16T14:50:41+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "US business activity slows sharply as factory output contracts, survey shows",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNHA0RFFxYVV1TUNza0dmYmVsVHF1SHQyaTNPZnVaZ1Z0dnl2UUhPVzNFZkk5X3RFN1RxdFM1SEUtSjlEOW9JWGN1UUV2NF9ma2RhN3cxb2dhdjc1aUlPa0lGc0xsWHdyOGdmN0phQmZlY2pQNlVCakU5LXFaM1lXNXNodnJZZXdBOE1JOGg1eTRkTE1CbVhEWGFwX0NpZk1waVltanVrSDBEZFVrVFRwTFhmdlVMQ0k2?oc=5",
+  "date": "2026-12-16T14:49:44+00:00"
  },
  {
   "source": "ANI",
@@ -2863,6 +3101,13 @@
   "date": "2026-12-16T10:46:09+00:00"
  },
  {
+  "source": "ANI",
+  "title": "\"Every life matters, every worker deserves safety and dignity\": Mamata Banerjee on Chinakuri mine tragedy",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQeVM1MGJFZlZhQmJwU1N5YTFJYlp4UHM0S2x4WGVKZ2h4NU5UN0dzMWxXWTVUcF9LQkRYbndiVy1ZQjBjbFdsY3JwdGxpOEVad0ExVF9venNqcWZPbDVNaXBxWmJ2WGR2UGdzMU1XRV9oSXY0UEZnRC14SHZkZks1a3NkcGtrRzdsaHE0VFZFWEVZTzJTSExKZ1dmc0ZGOF92R1ZnWkdOaGpZa0hsZTJfcUtTWE0xRUpOY1ltUEN2R0FETzE1WDRPYnZTOW83REtlNi0xZHdzaW5BenZSTFItc0loUGNmbENldTgxa3ZMUVlvblU2?oc=5",
+  "date": "2026-12-16T10:44:00+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "Assam MLA Badruddin Ajmal Threatens Protest In Delhi Over Eviction Drives",
   "text": "AIUDF chief Badruddin Ajmal alleged anti-eviction protesters had been pushed nearly 3 km away from the protest site, preventing their voices from reac",
@@ -3015,6 +3260,13 @@
   "text": "The explosion at a coal mine in West Bengal's Asansol is the latest in a series of mining accidents in India over the years.",
   "url": "https://www.ndtv.com/india-news/bengal-asansol-coal-mine-blast-leaves-18-dead-a-look-at-major-mining-accidents-in-india-12471027#publisher=newsstand",
   "date": "2026-12-16T09:56:50+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "EXCLUSIVE: India to allow private stock lending deals to aid short selling, sources say",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa3YtZW9hSUVGckh4VlVLSG1nTjNjaEttMDJTV0Zya281MFBBSDlBVmR4QWRQZ0d1eXlnMmJQSVhKdDJzZ3BiR0hlQV9kNHpjQXJnZkNxS0VRcnBpMmExeHJzellMN1VEdjBFMHRwWUFpSVBrN213UEtlOHJ0WC1tYzlacC1JUlAtcTc0dG52Smgxd3dnOVVCWXVDbjZzOFBKdnBObG1Vc1JmYWQ5Q1VGRVhUeE5JVzlXcHhBRnUzaw?oc=5",
+  "date": "2026-12-16T09:53:16+00:00"
  },
  {
   "source": "ANI",
@@ -3304,6 +3556,13 @@
   "date": "2026-12-16T08:05:51+00:00"
  },
  {
+  "source": "ANI",
+  "title": "\"Democracy has been brought into disrepute\": Bhupesh Baghel on Assembly breach",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNanBlVGswTWxGcmttemRUN2VjOURvMnJoeERkc1Q5eHd1bGJPak5wclh6YnYxNzdtSERvYjY2ZkxndjJzMWYtUFhoOUFUQmNibWlQV2p4SElHdEVrZHpiRWlWS21LMHBxTWNHVXV0SEtOTUhWS0txQWdvNTFYN0pRV1lMRlZGc094a1Y0X0dTbjE4ZV8zSUJQeU9FeFFpUFA0djU4dDFvYUJpS0pwTDdzQWJmVEpKeHhwY1Z6ODhham9fTmxudWlFX2hqcEQ4Uk1yc3B2YW15Yw?oc=5",
+  "date": "2026-12-16T08:00:00+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "School Principal Wins Plank Challenge Against Students In UP, Viral Video Wins Hearts",
   "text": "A video of Varsha Singh Tevatia taking part in the activity has gone viral, with social media users praising her fitness, enthusiasm and friendly bond",
@@ -3330,6 +3589,13 @@
   "text": "Five people die and over 20 are hospitalised in Kenya after eating anthrax-infected hippo meat.",
   "url": "https://www.ndtv.com/world-news/five-die-20-hospitalised-after-eating-anthrax-infected-hippo-meat-in-kenya-12471580#publisher=newsstand",
   "date": "2026-12-16T07:47:16+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Police release video of educator shot by off-duty customs officer in San Francisco",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUY0UjFlcEtxbzFMT0dRdTd4VmVxV284U2dfWmRtM3kyazdUbFVuLWtLdXBkdHJnSVhsYlNmbUdieTcxdUFNUl90d2twcEZkdHltUUlyY1lLX2hBMWxLZ3RLSlU3cFlwc1dHX2tzZ3FQRnJDSVJSTzFvTVBpRWhRR0lRZ3FJTmt1M2h6LS1fUWI4ZTU5NW9wWXppek9QMWdPN29JM2R2VU5HMDA2dW5VMVFyYngxQXFLMmc?oc=5",
+  "date": "2026-12-16T07:45:08+00:00"
  },
  {
   "source": "NDTV",
@@ -4800,6 +5066,13 @@
   "text": "",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0pTc2JiLXpwN3VJakMwOUEtN2ZRR0VPUEZGN2VmUnA0aFhZLVJ5NmtQRnlsU3FuUnlCU3gwaUdvWEpFdWlfSzgxWWJUbFFYVU9ZVU9kdnltY1p0MUdTRUNENHVMSnIzdTRnc3NNUlZWSnhtUF9tSU1MdWk0ZUx6cmlYZEpKVUpFZkhocW1HeTJUdkFfcUl3RGU2VFRZZTF6Qlg1NXlIbDlzTW1aNVJ2Q0lkOA?oc=5",
   "date": "2026-12-16T00:48:04+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Latest News on cricket tournament india - ANI News - Asia’s Premier News Agency",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wRzlZVGpFSFp3WVFzUlpCWHNUR1FIR1gtenNseU42SDBnTHZjUGU2eXFEMFR3WVdRMjhwR0IxdWdWVGV6bUh4NkpoQTlvblNwTUdFbmFDa25MMVo2TEE1SmEyclM?oc=5",
+  "date": "2026-12-16T00:47:32+00:00"
  },
  {
   "source": "BBC",
