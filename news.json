@@ -1,53 +1,53 @@
 {
- "updated": "2026-12-19T08:29:39.436480+00:00",
+ "updated": "2026-12-19T14:28:51.489299+00:00",
  "retention_days": 92,
  "status": {
   "BBC": {
    "ok": true,
-   "fetched": 77,
-   "new": 14,
+   "fetched": 75,
+   "new": 11,
    "errors": []
   },
   "The Hindu": {
    "ok": true,
    "fetched": 180,
-   "new": 48,
+   "new": 65,
    "errors": []
   },
   "Reuters": {
    "ok": true,
    "fetched": 100,
-   "new": 20,
+   "new": 18,
    "errors": []
   },
   "ANI": {
    "ok": true,
-   "fetched": 99,
-   "new": 18,
+   "fetched": 94,
+   "new": 25,
    "errors": []
   },
   "Al Jazeera": {
    "ok": true,
    "fetched": 25,
-   "new": 19,
+   "new": 24,
    "errors": []
   },
   "NDTV": {
    "ok": true,
-   "fetched": 118,
-   "new": 59,
+   "fetched": 120,
+   "new": 39,
    "errors": []
   },
   "New York Times": {
    "ok": true,
-   "fetched": 74,
-   "new": 6,
+   "fetched": 73,
+   "new": 11,
    "errors": []
   },
   "National Geographic": {
    "ok": true,
-   "fetched": 16,
-   "new": 0,
+   "fetched": 13,
+   "new": 1,
    "errors": []
   }
  },
