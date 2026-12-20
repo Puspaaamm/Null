@@ -1,10 +1,38 @@
 [
  {
   "source": "New York Times",
+  "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+  "text": "She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenb",
+  "url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+  "date": "2026-12-19T23:59:51+00:00"
+ },
+ {
+  "source": "New York Times",
   "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
   "text": "At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime min",
   "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
   "date": "2026-12-19T23:53:20+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Why has Nigeria’s national power grid crashed again?",
+  "text": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+  "date": "2026-12-19T23:48:26+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+  "text": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+  "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+  "date": "2026-12-19T23:46:30+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Iran claims the US is arming dissidents. Is it true?",
+  "text": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+  "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+  "date": "2026-12-19T23:44:32+00:00"
  },
  {
   "source": "BBC",
@@ -54,6 +82,13 @@
   "text": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for th",
   "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-19T22:30:48+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+  "date": "2026-12-19T22:28:08+00:00"
  },
  {
   "source": "New York Times",
@@ -154,6 +189,13 @@
   "date": "2026-12-19T20:56:48+00:00"
  },
  {
+  "source": "ANI",
+  "title": "Kaun Banega Crorepati: Amitabh Bachchan praises PV Sindhu, Manu Bhaker",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc3Fmcl9DMFZHVlVNQ1JfcWxHWHd1REFKeEFWWXI2V2F0Tk5QNUN3Rmo4SEdoaDVBaHgzLVZWSURGcWVIUnBRNVlaYTd1VVhOZ2RCWGtkVnN3b3phYzRRNkpwQV9oT0hOT09VelJ0VmR5bzZHV0EwZ1pQRmlnSFdWVjhIbU5JeGdwSUtXckN1LVlaeElEUWtPYmZrODZ6UTNIaGhhcVpGNmVKVmdxTm9MQ3dmbElXM2hGVUJtbkY3andZNW9QRUJHUVgxRjRBU1Ex?oc=5",
+  "date": "2026-12-19T20:53:00+00:00"
+ },
+ {
   "source": "Al Jazeera",
   "title": "Israel imposes sweeping movement restrictions across West Bank",
   "text": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
@@ -245,6 +287,20 @@
   "date": "2026-12-19T19:28:57+00:00"
  },
  {
+  "source": "The Hindu",
+  "title": "Relaying of pipelines in two Karuvelipady zones likely to begin in January",
+  "text": "The KWA says the West Kochi region was prioritised in view of acute water shortage and persistent water contamination issues",
+  "url": "https://www.thehindu.com/news/national/kerala/relaying-of-pipelines-in-two-karuvelipady-zones-likely-to-begin-in-january/article71835203.ece",
+  "date": "2026-12-19T19:28:24+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Man moves Kerala High Court to trace intellectually challenged son who went missing during Sabarimala pilgrimage",
+  "text": "The 26-year-old went missing on a train journey during the pilgrimage",
+  "url": "https://www.thehindu.com/news/national/kerala/man-moves-kerala-high-court-to-trace-intellectually-challenged-son-who-went-missing-during-sabarimala-pilgrimage/article71835996.ece",
+  "date": "2026-12-19T19:27:21+00:00"
+ },
+ {
   "source": "Reuters",
   "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
   "text": "",
@@ -285,6 +341,13 @@
   "text": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
   "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-19T19:12:38+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "HC asks State govt. to rename mental health centres in Keralam as ‘regional institutes of mind and behavioural sciences’",
+  "text": "The government had initially proposed renaming the centres as ‘Happiness and Wellness Centres’, but the IMA and IPS objected, saying the name did not ",
+  "url": "https://www.thehindu.com/news/national/kerala/hc-asks-state-govt-to-rename-mental-health-centres-in-keralam-as-regional-institutes-of-mind-and-behavioural-sciences/article71835838.ece",
+  "date": "2026-12-19T19:11:08+00:00"
  },
  {
   "source": "The Hindu",
@@ -694,6 +757,13 @@
  },
  {
   "source": "The Hindu",
+  "title": "Capturing and taming conflict elephants is an important option: Ecologist Raman Sukumar",
+  "text": "Ecologist Raman Sukumar says the animal population has reached its carrying capacity in parts of Karnataka",
+  "url": "https://www.thehindu.com/news/national/karnataka/capturing-and-taming-conflict-elephants-is-an-important-option-ecologist-raman-sukumar/article71835843.ece",
+  "date": "2026-12-19T17:28:29+00:00"
+ },
+ {
+  "source": "The Hindu",
   "title": "₹76.54-crore water pipeline, 104 civic works sanctioned under CM’s urban mission",
   "text": "",
   "url": "https://www.thehindu.com/news/national/tamil-nadu/7654-crore-water-pipeline-104-civic-works-sanctioned-under-cms-urban-mission/article71835273.ece",
@@ -903,6 +973,13 @@
   "date": "2026-12-19T16:46:48+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "Gill, Kohli tons seal India's ODI series win over Sri Lanka",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1NjSVV3YjJNVW9mZ3hITGtxMnBuZ0JGcHZGb3RmREJIQTVkSGRvdFlvYkp0TjQ3aTd3VGNsaTk1RU5XMUt1aElNS3dQSEoydW1nV0FTRnlaWVBveDFxeXQxQmE2aHZqYks1XzhEVGdGc0hkWUFMbEdtWTJ4SzJRRUpqaXVqakJaNVRmZE9DT09xdFpxU2ZMaFJSVjN4aVVyQjdITFN2VkNUN3p6?oc=5",
+  "date": "2026-12-19T16:45:09+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "At least 5 killed, over 60 injured in fresh clashes in Bangladesh amid Hasina’s planned return",
   "text": "The developments come as Bangladesh faces growing political tensions over Hasina's possible return, with her banned party stepping up protests and the",
@@ -964,6 +1041,13 @@
   "text": "Making the announcement at a We The Leaders public meeting in Tiruvannamlai, he says that although he welcomed a non-Dravidian party coming to power i",
   "url": "https://www.thehindu.com/news/national/tamil-nadu/annamalai-announces-plans-to-launch-political-party-after-pongal/article71835619.ece",
   "date": "2026-12-19T16:34:03+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "KING: SRK arrives in Dubai with Abhishek, Jackie Shroff, daughter Suhana, Jaideep Ahlawat, Raghav, Abhay",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOV0RRSU0td0pNR2JVMy04SGNzb0VMaHF3Qkx2b2ZWNjBOUmZydk9BZVF0M1dMeUt4djltMThGSDdEQzBZN1BrbE1yQ0FoR1VRemY3WGhzTkZ4TWVUdW9rbU8yRDlnTW5PNkd2TDVIeThnZ3dHRWM2S29QQkk2dG1LNU9RTk9lZzRIejZWaWJZNVVLZExkdVg5QzNPaHFETXo3NUxzemFGZVE1YkdmNFNlUTdZN3l0Ml8xN05jd3drS1huaUdRajNwOUtINWs0aGxkdjdzNktuTTdtcGtGR1dVLTJoRTE4MXpzNlM4VnRvR3hfM2twN3dXM0JVWVU?oc=5",
+  "date": "2026-12-19T16:34:00+00:00"
  },
  {
   "source": "NDTV",
@@ -1428,6 +1512,13 @@
   "date": "2026-12-19T14:03:49+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
+  "date": "2026-12-19T14:02:39+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "Reddit User Calls Workplace Secret Santa A Waste Of Money, Sparks Debate",
   "text": "The Reddit user questioned why someone could not put a little more effort into choosing a present.",
@@ -1596,6 +1687,13 @@
   "date": "2026-12-19T13:36:23+00:00"
  },
  {
+  "source": "ANI",
+  "title": "BJP to connect young India, Nabin sets 4D formula for organisation",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRG5MbGRrTndQQ1MtcFV0Q0xpN0tDbFROZ3FFNzJ1VlNKTlBubDkyRXNnbmNuYy0wVW5VSzZHcWYyMS0tNjlsRHpYWm05aWlUMlJkWFNhaFBnRVhLMzNTMW1TTlJJUDdLdWM4bURRUDRhem1zS3VBNEJHRUpkY2xTT3pIaUxyU2c2Slg2bk5yX25LQ3Zidk1fY3JKQkpJanlWNE5lckpiVEdLQVU5ck5iZ2RxMklBMFAxaUxpWV84djBha0JmQTFlMUJn?oc=5",
+  "date": "2026-12-19T13:35:00+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Idukki Collector directs TDB to cap daily footfall at 3,000 on Sathram-Sannidhanam route via Pullumedu",
   "text": "Collector also mandates medical screenings for all pilgrims before they are permitted to trek the trail; officials note that 12,584 pilgrims trekked t",
@@ -1692,6 +1790,13 @@
   "text": "",
   "url": "https://www.thehindu.com/news/national/andhra-pradesh/experimental-physics-workshops-from-december-21-26-across-three-north-andhra-districts/article71835162.ece",
   "date": "2026-12-19T13:26:55+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Bob Woodward’s Secrets",
+  "text": "They all dish to Bob Woodward, perhaps because they fear everyone else is dishing to Bob Woodward.",
+  "url": "https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html",
+  "date": "2026-12-19T13:25:21+00:00"
  },
  {
   "source": "The Hindu",
@@ -2317,6 +2422,13 @@
   "date": "2026-12-19T09:56:09+00:00"
  },
  {
+  "source": "ANI",
+  "title": "CM Mohan Yadav inaugurates ‘MP Dairy Tech-2026’ in Bhopal, urges farmers to adopt scientific methods of animal husbandry to boost milk production",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOeGprX1NaQmkzalp6ZEhzakRaUnk3aEF5WFRHZ09ySVlHbmczNm9QUkZNc280WEdkMnA4LXJOaVhaNVdLZmtHdVlWVTdBeGdHQ3dlWklXNHF0eUg3MEdJLTl2MUZvVkdDbUtSUFhQcmh2MUNJVlBGVU1nQTZOLTYtclRESWdqM3dtR2JJOGpzakpvYTRqd01XQlRYT0kzZV9VbVpmb0NHM0lyRzVwYjNrQ2Y0QTVqRzB6VEV4YU5CdkdEeVVxZHdhcVlLWHltN0M0bWQ5dDJXYURlSHpHRVktYVpNU0pwT0Z3QW0ybmVsczR2RFl5djBSSlEydGlKQ2doWGpUYnpZeVFxdnduZ1lSR09keFNrWFZzb2ctVS1hOTRwbkRWa2lGeXF1RlUxc080VUo4bjFhNDFFUjg?oc=5",
+  "date": "2026-12-19T09:53:00+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "Woman Having Affair With Married Man Can't Claim Maintenance As Wife: Top Court",
   "text": "The court observed that the relationship between the parties, even on the woman's own account, lasted approximately two and a half years, with an inte",
@@ -2574,6 +2686,13 @@
   "text": "A couple from Gurugram moved to Gazan village near Manali to escape the rush of city life and embrace a slower lifestyle. However, running their homes",
   "url": "https://www.ndtv.com/offbeat/gurugram-couple-leaves-city-for-himachal-village-shares-what-nobody-tells-you-about-mountain-life-12486499#publisher=newsstand",
   "date": "2026-12-19T08:03:50+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Woman in brief relationship with married man not entitled to maintenance as ‘Wife’ under Section 125 CrPC: Supreme Court",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOb05PYllsMDl0dFpOZEZrbVJaRTF3djh3NkJHWWw5NHFlMXJtTF9MeXZDRjZmMVlHclpUanZfUHdOUzRpb21FZTBuVm5VNkY1MFVCS1ZGU1IzaDFSelBaZG9FQVVrbHJMdm1sWDVSbzBjOUtfbXYtdkw0cmVBcV95UlFCNWtuSFFPZ2pQUTBSdU1HbUwzQUJXQ0JVMmpkOFlSaXhaM2ZKX05EZ0FaUnBZdHptanpITGJXV3hGWmRQRlA4TmVRY1lIa2p5UlJKc3pwUUR6SVU3S01EdEZoNllXS2pQNjFFRVJqWUVfaVJXSHlXNWZ0T0pQNzU1V2pFOXpPbFF6VmJQMXo5OEpOQUhwODJxUkd5OUN5eFE?oc=5",
+  "date": "2026-12-19T08:03:00+00:00"
  },
  {
   "source": "New York Times",
