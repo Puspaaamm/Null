@@ -1,6 +1,125 @@
 [
  {
   "source": "New York Times",
+  "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+  "text": "At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime min",
+  "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+  "date": "2026-12-19T23:53:20+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Cacace beats Ball in thriller to retain world title",
+  "text": "Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast.",
+  "url": "https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-19T23:39:27+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Briefings against King over Lords plan must stop, says No 10",
+  "text": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+  "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-19T23:21:26+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "UN set for caretaker leader: Here’s what we know",
+  "text": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
+  "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+  "date": "2026-12-19T23:11:19+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+  "text": "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of ",
+  "url": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece",
+  "date": "2026-12-19T23:10:19+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+  "text": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+  "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-19T23:05:29+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+  "text": "Benjamin Netanyahu has accused Mr. Eisenkot, a former military chief, of aligning with ‘terror supporters’",
+  "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
+  "date": "2026-12-19T22:33:45+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+  "text": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for th",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-19T22:30:48+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "What’s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial",
+  "text": "He was sentenced in federal court on Friday to 35 years in prison, but still faces a possible state trial on second-degree murder.",
+  "url": "https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html",
+  "date": "2026-12-19T22:20:42+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+  "text": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
+  "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+  "date": "2026-12-19T22:11:36+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Three people survive strike on drug boat in Pacific, U.S. military says",
+  "text": "Confirmed ‌intelligence ⁠revealed the vessel’s active involvement in ⁠narco-trafficking, according to Southern Command.",
+  "url": "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece",
+  "date": "2026-12-19T22:10:09+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "King's Christmas message to come from Highgrove for first time",
+  "text": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
+  "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-19T22:02:29+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+  "text": "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
+  "url": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece",
+  "date": "2026-12-19T22:01:45+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+  "text": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+  "date": "2026-12-19T22:00:39+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+  "text": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-19T21:58:13+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Police fire tear gas as anti-government protests sweep France",
+  "text": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+  "date": "2026-12-19T21:53:46+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Strictly Come Dancing crowns its latest winner",
+  "text": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+  "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-19T21:49:01+00:00"
+ },
+ {
+  "source": "New York Times",
   "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
   "text": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
   "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
@@ -40,6 +159,13 @@
   "text": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
   "date": "2026-12-19T20:52:16+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "INLD leader alleges regional bias in Haryana’s medical faculty pay policy",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/haryana/inld-leader-alleges-regional-bias-in-haryanas-medical-faculty-pay-policy/article71836351.ece",
+  "date": "2026-12-19T20:38:34+00:00"
  },
  {
   "source": "BBC",
@@ -96,6 +222,13 @@
   "text": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
   "date": "2026-12-19T19:52:46+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Degree, with a side of dowry",
+  "text": "India’s educated elite haven’t abandoned dowry; they’ve just priced their sons higher because of their education. Sometimes the demands are in gold; s",
+  "url": "https://www.thehindu.com/news/national/maharashtra/degree-with-a-side-of-dowry/article71823674.ece",
+  "date": "2026-12-19T19:48:28+00:00"
  },
  {
   "source": "Al Jazeera",
@@ -271,6 +404,13 @@
   "text": "Four men from the same locality allegedly broke into the house, assaulted the visitor and then sexually assaulted the woman.",
   "url": "https://www.ndtv.com/india-news/tamil-nadu-shocker-4-including-minor-sexually-assault-woman-in-tirunelveli-12488571#publisher=newsstand",
   "date": "2026-12-19T18:32:03+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Geoff Dyer, Tishani Doshi explore intersections of music, literature, and physicality",
+  "text": "They draw parallels between Indian classical music and creative writing during a conversation on ‘Writing Across Borders’, organised as part of The Hi",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/geoff-dyer-tishani-doshi-explore-intersections-of-music-literature-and-physicality/article71836115.ece",
+  "date": "2026-12-19T18:28:27+00:00"
  },
  {
   "source": "New York Times",
@@ -567,6 +707,13 @@
   "date": "2026-12-19T17:26:06+00:00"
  },
  {
+  "source": "The Hindu",
+  "title": "Encroachments choke Pudupet roads",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/encroachments-choke-pudupet-roads/article71835759.ece",
+  "date": "2026-12-19T17:24:23+00:00"
+ },
+ {
   "source": "BBC",
   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
   "text": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
@@ -649,6 +796,13 @@
   "text": "The incident occurred outside the company’s office on December 15, following which multiple teams of the Crime Branch were dispatched to different Sta",
   "url": "https://www.thehindu.com/news/cities/mumbai/balaji-telefilms-firing-case-two-accused-sent-to-police-custody-till-december-24/article71835976.ece",
   "date": "2026-12-19T17:12:44+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "India coal mine disaster prompts review of private mining contract, safety audits",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEJ2c2lldlVzYTNDamREbjJfUnBYel9pNnQzS3IwdEVpRHptNjhrbjBtTEF6ZVJ4Y21uWXRNTmRFTW96cUdERDh5VzZ3RkdwMkpGQTNEWTdZb3NKT2tlaXY2LVpfQ1NUYXBBUHp4a2FFbUo4Ym5vUF9EWlRwTjlnN0RZVVpBTEN0bHBZdG0xMDB4QU9HT0w4bXF0YW9mVjREQzBFWWlNT2xWeThxOGZxSlp2NkxVbXF2OWx5UVZVc0RWMUE?oc=5",
+  "date": "2026-12-19T17:12:43+00:00"
  },
  {
   "source": "The Hindu",
@@ -1020,6 +1174,13 @@
   "text": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
   "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
   "date": "2026-12-19T15:11:18+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "I was robbed of my peace: Singer Rihanna recalls \"terrifying\" LA home shooting",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSEpFLVZ5XzZFY0tLV0YzWDBNaWRZcmEtNkhNTE43ajZCWjdZSk9hcVZaRkRmRWdOalJjdVJZS0NoUzhjUGlfc25xYTVwem9HLWFDdXVWVXhEYXJwYjF4akRpX1hBajlieDVIdld5Ym9WbUF4dzRUaHoyaFlYQ3Y5Q0RGN050aG1hS0NFbTI3dHlRX0dhUFV6a3NRTGhFNl9GX1RyQjgwZWtfWU9qMU0xVERhOVdfMWQ5SVlmbVg2b1QyVXFzX20zaXA5MExPbEpBWkxFdDZaUDR2QQ?oc=5",
+  "date": "2026-12-19T15:08:00+00:00"
  },
  {
   "source": "ANI",
@@ -1615,6 +1776,13 @@
   "text": "Chittoor, with a pass percentage of 76.69 in the 2026 SSC public examinations, sits among the bottom three districts in Andhra Pradesh",
   "url": "https://www.thehindu.com/news/national/andhra-pradesh/education-department-intensifies-efforts-to-improve-ssc-results-in-chittoor-district/article71834984.ece",
   "date": "2026-12-19T13:15:54+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Southern charm, sharp questions: Senator Kennedy seizes Washington spotlight",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ3ZwUENHMXE3U1pOM1k5RDdtaW1RZ3dPNUsyeFd5bXdtQlVrQ0VJS25GaW5wQlNRMTh2WjZKN2dBUFhzSGtRYTRJSVBLSDJ1YUtxZUR3NEx4eUMzWS1WNjljb1RiMFR4eXRBa0s1N05QdDRPUXRhdVBDb2k3dGc3VGhZWGhUTXYwX1VEdXNaR3haT1AxUjhQTUZQY3Z4TTNLNlo4SGtaWEFKd0lEdExuUDFxSGlQdHVUSGQ0M0ItU19wYlBWRkE?oc=5",
+  "date": "2026-12-19T13:14:37+00:00"
  },
  {
   "source": "The Hindu",
