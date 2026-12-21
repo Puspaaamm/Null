@@ -1,5 +1,54 @@
 [
  {
+  "source": "BBC",
+  "title": "Watch: Tomasz Schafernaker presents his last forecast for BBC",
+  "text": "Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British b",
+  "url": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-20T23:52:22+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Students narrowly escape university fire in Hama, Syria",
+  "text": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+  "date": "2026-12-20T23:46:22+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+  "text": "There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.",
+  "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+  "date": "2026-12-20T23:39:24+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+  "text": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+  "date": "2026-12-20T23:32:15+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+  "text": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
+  "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+  "date": "2026-12-20T23:31:06+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "French FM urges Israel to withdraw troops from Lebanon, slams settlement expansion",
+  "text": "Israel's new government led by Prime Minister Gadi Eisenkot has been trying to rebuild its foreign relations since coming to office this month",
+  "url": "https://www.thehindu.com/news/international/french-fm-urges-israel-to-withdraw-troops-from-lebanon-slams-settlement-expansion/article71839314.ece",
+  "date": "2026-12-20T22:55:44+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+  "text": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+  "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+  "date": "2026-12-20T22:28:58+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Eight killed, seven wounded in Colombia shooting",
   "text": "Risaralda Governor Juan Diego Patino condemned the attack and said his office had offered a reward of up to 50 million pesos (about $14,000) for infor",
@@ -26,6 +75,13 @@
   "text": "All the weekend's goals, featuring Leipzig v Dortmund and Leverkusen v Frankfurt",
   "url": "https://www.bbc.co.uk/iplayer/episode/l0059717?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-20T21:54:15+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Greaves makes history with comeback & Littler wins",
+  "text": "Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion L",
+  "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-20T21:33:46+00:00"
  },
  {
   "source": "Al Jazeera",
@@ -140,6 +196,13 @@
   "date": "2026-12-20T19:57:54+00:00"
  },
  {
+  "source": "ANI",
+  "title": "Milan Dhaba murder case: Accused sent to 12 days of police custody",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTmxHV3hnZU1nejdGczJHRDZsaFBkUHUweVdmYnZEdW9HTWxHRFVCS3ItQVZ1eV9tT3AzWnRXUjRKS1ZNZ3B1S3NzZWZhNnA0RFlVNEFaY05Da3ZQcndBRGFKNjNuWkk2R3JTWkxRZFpwWmNwdWQ4cTg1b0JJVExabTlEYnJ2WjQ1cVJmTFdsVllKdlNVWk5YZ1lsMEdKVWtqS1pvcnFLMDAxSFlURkZWdGVvQnRKcGVfMFFPQ0VGOW5xY3kzTXlFUGF3?oc=5",
+  "date": "2026-12-20T19:56:00+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "AMPRS develops plant-based mosquito-repellent cream",
   "text": "Cream available in four fragrances is claimed to keep mosquitoes at bay for at least three hours",
@@ -175,11 +238,25 @@
   "date": "2026-12-20T19:30:06+00:00"
  },
  {
+  "source": "The Hindu",
+  "title": "Mathematics sits between the sciences and humanities, says Fields Medal recipient Akshay Venkatesh",
+  "text": "In the wake of AI companies being credited with solving major open problems, the professor emphasises the importance of understanding the purpose of a",
+  "url": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece",
+  "date": "2026-12-20T19:20:46+00:00"
+ },
+ {
   "source": "BBC",
   "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
   "text": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mat",
   "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-20T19:13:16+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Bigg Boss 20 finale: Yung DSA emerges winner, Qazi settles for runner-up spot",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT2JJWmdfSkpCU1ZHcWQyX1JJOE4zUE9PeUFFM05MS2IwdWdqZWhZcE15aTF6c3FkRkhLUEwyc1AwNnJRSEU1SmpnbHdSZmpVMFBjSEtOdnpkd1FTajVOeVZwQmJraTB1UjNab1NjZFp6c214N1liZ0RWUDQ4Wko4UUctY2d2cVdMQmlpYWVoS2M5WXpuZlo2aVlOS2JVYUU2WEdkTjZJcW9RR2RFRjcyRmhybVRRYjRGZ2JsaEYwMVBJNWlod1VxRlZkY09BbWxNSkJ0Q01TcWItUQ?oc=5",
+  "date": "2026-12-20T19:09:00+00:00"
  },
  {
   "source": "New York Times",
@@ -512,6 +589,13 @@
  },
  {
   "source": "The Hindu",
+  "title": "Demographic fears shared priority of Hindu, Christian nationalists in India, U.S.",
+  "text": "While at Mumbai conference, Amit Shah called for three Ds, Detect, Delete, Deport, at the TPUSA Phoenix conference, U.S. Secretary of War Pete Hegseth",
+  "url": "https://www.thehindu.com/news/national/demographic-fears-shared-priority-of-hindu-christian-nationalists-in-india-us/article71838911.ece",
+  "date": "2026-12-20T16:59:35+00:00"
+ },
+ {
+  "source": "The Hindu",
   "title": "Palaniswami slams T.N. government over Mekedatu project, drinking water, and farmers’ concerns",
   "text": "He says farmers in the Cauvery delta districts had been demanding a complete waiver of crop loans, compensation for crop loss, and declaration of the ",
   "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-slams-tn-government-over-mekedatu-project-drinking-water-and-farmers-concerns/article71838355.ece",
@@ -593,6 +677,13 @@
   "text": "Relatives expressed shock over the death, saying Baria, who is survived by a son, had reported for regular duty at the Damavav police station the prev",
   "url": "https://www.ndtv.com/india-news/gujarat-cop-found-hanging-in-panchmahal-forest-family-demands-probe-12491384#publisher=newsstand",
   "date": "2026-12-20T16:35:19+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "'Bigg Boss 20' grand finale: Salman Khan delivers high-energy performance on 'Garam Chai Ki Pyali', 'Chunari Chunari', 'Aaj Ki Party'",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNZFJENVdMb0RKcERTRGlpM3c0aVo2VlRKeDlrQUNid3poMkNYRTAydUNOY2c1MEd5QWh6MDlRNThTbzdjajFJdnlOZkZsWkU1YnR5OFlPdEFnaE5ROTB4SEhHdWF6b0FWdmNMVXhyRWNFRWJIYXhRcXdEaldNNXdOOWdLRFBQZVM4Q3JPZDhrcmJRRk5KbExsNjV6VmQ2aWdmRjlCTFpMb1JnUDNrZjllTExuSFI2dHM1U1Z1WlA1Uzd2RjdyOXZhMGQzREg5eXpjR05zQkh6WGU4LVVVY1RmNkFWTHZNeWExbDFUUXpSXzBOMUdRR3p0UUdtNTJvaUp5SzVac0Q4NUEwRjdBc1U0OEFSM2NCc2Jx?oc=5",
+  "date": "2026-12-20T16:34:00+00:00"
  },
  {
   "source": "The Hindu",
@@ -3094,6 +3185,13 @@
   "date": "2026-12-20T04:58:00+00:00"
  },
  {
+  "source": "ANI",
+  "title": "Gujarat: 9 rescued after fire breaks out at furniture warehouse; firefighting operation underway",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOX2NvRERhc1RkbkJlaUNpaHpGRFN5TERTSkxMYlFvQ3IzVDRoWGs4eHFiRGNDN1NxOUpMQjRfRmQtV1MxWlBXUnhMN0hldTY5ZVJENFQ1cEVNV0pqUUxSR3UwSGVoN3NwR0g0RGJYQzhaUndPY0h1blFrTEJGZlVtSVRNNy1ZZ2tRUnQ3YXlYeWo1WnBVS0FPaGhHeU1CQXJ6ZUN4aHpQWF9xMXJBWV9fNml2OW4teVdjRVJTdUNLRFFBNE8yZy1MYW9kTGV0enE2YXBhMnJURFhxTEtjaDdtQVkxX2dTaUd0TkdCTUNhZzY?oc=5",
+  "date": "2026-12-20T04:58:00+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "1 Burnt To Death, 6 Injured As Bus, Truck Collision Sparks Massive Fire In Haryana",
   "text": "Firefighters rushed to the spot and attempted to douse the blaze. Due to the impact of the accident, the bus and truck crashed into a shop on the high",
@@ -3232,6 +3330,13 @@
   "text": "The Bar associations of all district courts in Delhi participated in the demonstration amid heavy police deployment in the area.",
   "url": "https://www.ndtv.com/india-news/lawyers-vs-cops-near-delhi-karkardooma-court-over-new-traffic-challan-rules-official-injured-12488162#publisher=newsstand",
   "date": "2026-12-20T03:40:13+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Trump vents frustration in heated call with AG Todd Blanche as Justice Dept drops “grand conspiracy” probe",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdHpoQU1oOFBqWmRFLU5oalJZdVk0X09xZ2w3X0ZneE45M3pCMEd0MEtiVlpvTlQzR1NBT2xoOTFaNU1mRXJKY1dSZUpsNTRhTElvNTgzbzFFa3AtT1VHRi1jN0dHLXdXeS15U0diNWRwemF4ZlZTeUFwQWdjNVhkalA0LWZ3a2w2YzlZc0s1N1N2ZFZFQ2pwMklBX0s0NV9xRHpjXzFuNEsxOEtUS0hpWnZMdlQ5T1pCdmRJU3V4UlQtcGRXcllpRm9tM1NvR1FvLWp5RnRCa21BUTB3WVdKNFFCa0pQOU5vQkV5N09kbW42N2JMeFBr?oc=5",
+  "date": "2026-12-20T03:35:00+00:00"
  },
  {
   "source": "The Hindu",
@@ -3381,6 +3486,13 @@
   "date": "2026-12-20T02:33:47+00:00"
  },
  {
+  "source": "The Hindu",
+  "title": "Car sale lingering liability: some relief",
+  "text": "There are some rules you should know about, including some welcome changes that come into effect on January 1, 2027",
+  "url": "https://www.thehindu.com/business/Economy/car-sale-lingering-liability-some-relief/article71837358.ece",
+  "date": "2026-12-20T02:20:36+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "US Blacklists 51 Companies Including Megaspeed Unit, Pak Firm",
   "text": "The list also includes the Indonesian subsidiary of Megaspeed, the Singapore-based data centre company in the middle of the row over Nvidia and its CE",
@@ -3388,11 +3500,25 @@
   "date": "2026-12-20T02:18:37+00:00"
  },
  {
+  "source": "The Hindu",
+  "title": "Whatever form, gold is gold",
+  "text": "Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfo",
+  "url": "https://www.thehindu.com/business/Economy/whatever-form-gold-is-gold/article71837355.ece",
+  "date": "2026-12-20T02:14:01+00:00"
+ },
+ {
   "source": "Al Jazeera",
   "title": "Thousands join Israel’s biggest protest yet against new government",
   "text": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
   "date": "2026-12-20T02:13:56+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "How many credit cards should you have?",
+  "text": "With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting ",
+  "url": "https://www.thehindu.com/business/Economy/how-many-credit-cards-should-you-have/article71837353.ece",
+  "date": "2026-12-20T02:08:31+00:00"
  },
  {
   "source": "BBC",
