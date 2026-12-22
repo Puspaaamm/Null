@@ -1,5 +1,54 @@
 [
  {
+  "source": "New York Times",
+  "title": "In This U.S. Boat Strike, a Rare Case of Survivors",
+  "text": "Three men were pulled out of the sea. But Colombia’s description of the events differs from the U.S. version.",
+  "url": "https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html",
+  "date": "2026-12-21T23:59:29+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "\"I've Learned Hard Lessons\": Jensen Huang's Holiday Note To Nvidia Staff",
+  "text": "Nvidia CEO Jensen Huang, in a holiday note to employees on Monday, expressed regret over his conduct and said the company would introduce new oversigh",
+  "url": "https://www.ndtv.com/world-news/jensen-huangs-holiday-note-to-nvidia-staff-12496766#publisher=newsstand",
+  "date": "2026-12-21T23:52:06+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Nike ends lifetime contract with NBA star Kevin Durant",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmlUbzNwYVJMX0VsSk5sT2pfMnRHcWwzZ2VDbzRGaC15alNFSk4zbnNMR0ZOTzEzVlBFLXdGVmlleV9Lc3hHeHJjdjZiSmprb0Rpd3R1b2Y3eFlKTFd4U2NfVTFkTk9HanZEdkd0azlkTXdxMGlScFdoYkZpVGx6UEtSQllCLUNjY3FlU1g0MlhzbFJ3dGEyUTlBZWZ1ZVRnVmkzWVFOU2R0WHBJWjQtTWFVREJUdw?oc=5",
+  "date": "2026-12-21T23:47:26+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+  "text": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.",
+  "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+  "date": "2026-12-21T23:43:42+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+  "text": "Son of powerful commander of Libya's eastern military forces eyes presidency amid efforts to reunify country.",
+  "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+  "date": "2026-12-21T23:42:12+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Iraq condemns drone strike amid suspicion of assassination",
+  "text": "Kataib Hezbollah has blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq.",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+  "date": "2026-12-21T23:38:01+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
+  "text": "Iraq's PM al-Zaidi called the attack a 'flagrant violation' of international law and ordered an immediate investigation.",
+  "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+  "date": "2026-12-21T23:35:31+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Congress flays attempts to diminish Mahatma Gandhi’s stature in Rajasthan school textbooks",
   "text": "The new history textbook of class XI, published by the Rajasthan Board of Secondary Education, has confined Mahatma Gandhi to a few references in diff",
@@ -14,6 +63,13 @@
   "date": "2026-12-21T23:27:11+00:00"
  },
  {
+  "source": "NDTV",
+  "title": "Ladakh Hotelier Among 6 Arrested In Himalayan Ibex Poaching Case",
+  "text": "Police said a Special Investigation Team (SIT) has been continued to probe the case, including the possible involvement of the accused in earlier inci",
+  "url": "https://www.ndtv.com/india-news/ladakh-hotelier-among-6-arrested-in-himalayan-ibex-poaching-case-12496746#publisher=newsstand",
+  "date": "2026-12-21T23:24:20+00:00"
+ },
+ {
   "source": "BBC",
   "title": "Self, 17, wins thriller but Aspinall out of Worlds",
   "text": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Na",
@@ -21,11 +77,25 @@
   "date": "2026-12-21T23:15:30+00:00"
  },
  {
+  "source": "NDTV",
+  "title": "Assam Announces Rs 500-Crore Investment Plan For Dairy Sector",
+  "text": "The initiative aims to scale up organised milk production to 10 lakh litres per day by 2029, while simultaneously laying the groundwork for a homegrow",
+  "url": "https://www.ndtv.com/india-news/assam-announces-rs-500-crore-investment-plan-for-dairy-sector-12496742#publisher=newsstand",
+  "date": "2026-12-21T23:10:35+00:00"
+ },
+ {
   "source": "BBC",
   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
   "text": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-21T23:06:49+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Sports Law Seen as Imperfect Solution to College Athletics Problems",
+  "text": "The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related p",
+  "url": "https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html",
+  "date": "2026-12-21T23:05:50+00:00"
  },
  {
   "source": "BBC",
@@ -91,6 +161,13 @@
   "date": "2026-12-21T22:40:39+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "SpaceX launches Starship in bid for first full spacecraft recovery",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0JVWkwtM3FIR01SMUpJUVdEM093bkluUDlZczVhcnZhVEw0eUsyOHRtN2FMTXJ5eDYwSTU2WjZaMjRYNGtJTE0xTlhEWU1ESXcwVGZqMDY5YmFxS1dsUkxjMjZIYUhhQmdrQXp4anNnQURfUXJxcDlSdWVaVUJ4ZGo0TGl6aDNkbWdyNmxVQkRPTGJCVjJZaUdNclVod1hveFdsWTlBem9jUG9rWjJ1b2tHWEkza3cxUHh0Qnl2anFhUXc0YkNJ?oc=5",
+  "date": "2026-12-21T22:39:58+00:00"
+ },
+ {
   "source": "New York Times",
   "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
   "text": "In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance ",
@@ -117,6 +194,13 @@
   "text": "Pollard, who was born in 1960, is a trained accountant who currently serves as UN under-secretary-general for management strategy, policy and complian",
   "url": "https://www.ndtv.com/world-news/un-security-council-picks-top-official-catherine-pollard-as-interim-chief-12496686#publisher=newsstand",
   "date": "2026-12-21T22:20:55+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "UN Security Council recommends insider for caretaker leader after deadlock",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTBELUZON29EajlKdjlrMkxwY3AtVkstOGZ0dWRuMWZfaFkwQWkyejMySndVVGxLSDJZc3FNYXpIb093M3JBUGYwU1BzTVJzdk90ZjFYMHhIUlRYQ09qZDFhbExiYVRZNFExcWFwR1U5R3hZWEU2LVdhLUpzNFhFZThlSUZ6U0dLdTFmVG5Jd1AtZGdZUmJ1M3ZEbjA0Uzc2RUpGMWxvbDRFMF9PR1Y0WHVTTVVydU15Y0E?oc=5",
+  "date": "2026-12-21T22:16:27+00:00"
  },
  {
   "source": "BBC",
@@ -224,6 +308,13 @@
   "date": "2026-12-21T21:21:22+00:00"
  },
  {
+  "source": "ANI",
+  "title": "“Will win and form govt in UP”: Congress' Aradhana Mishra targets BJP ahead of 2027 polls",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTE1HbUpXT2NCdWJEbzJvTGYzODJQOHlhNmxTdlVqS25KTW1fWEp1alBDblJJaUQ1dmlyM04temRDaW52eFBoTmRZdEF5ZGJvQS1XM0phYmxGNnE1ZW1xdldtY25tOFRmbklTaDRCbVFKWVBRZDlkdW8zOUl2RENRMDJkb1dLSWN1QmlpTnZ4aU1mNWtzd09PN1hnMktwQzFLTDVyM01UbDB5X0xGa2tpMlFGT203TlQtbVI5SzJLOFVSZjJlYkZHLTFaOEE2OEhGaThVMEFNd1FOZk5sRjgyMk1PRndaMDFETHFwVjFqbw?oc=5",
+  "date": "2026-12-21T21:18:00+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Union Home Secretary to take meeting of five States on Mahanadi River water dispute",
   "text": "Odisha and Chhattisgarh have been asked to submit affidavit through their Chief Secretaries by Dec 28",
@@ -315,6 +406,13 @@
   "date": "2026-12-21T20:26:17+00:00"
  },
  {
+  "source": "ANI",
+  "title": "Asansol coal mine tragedy: Victims' families allege U-turn on compensation, jobs promised by govt",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRE1mTmlFU0JRMkM1Q3g4QjlCNnhRTThBNG1LVFRZNGlmRDFEdDZNSE9SSlhpaEdqOWZ0a2RTY1ozbXFWZFNpVWR6Y3JFZTR4YkFBQ2cwc2xKN3ppQjUzU0ptMTBQczZUN1FiSzJvT09vYWs4OVhsNW4tYWRIWmFOTndXUkUwQTd0bmVXbHpoaWZYZzZDS0xHeHFaSEdTNjRNLW1xalNxRmRDbGEtc2J2VUNWcHVtTXBWQ1pLR1MzTWpza2gwYUdFWm51aEFjNUpwWFhtb1lkZllFUHBDbG1NRlJSMGpTcV80UTE4a0RVZWg?oc=5",
+  "date": "2026-12-21T20:24:00+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "17-Year-Old Boy Stabbed Outside Pune College, Police Launch Hunt",
   "text": "The incident took place around 10 am when the accused, also a minor and a former student of the college, allegedly arrived on a two-wheeler and attack",
@@ -357,6 +455,20 @@
   "date": "2026-12-21T20:00:50+00:00"
  },
  {
+  "source": "ANI",
+  "title": "KTR alleges drone surveillance and attempts to incite attacks on BRS MLAs; Congress protests near Assembly",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdFZkMGtSNHZLZEVaOUc5elo2TnpaY0JIRjFBRWw0N05LcW1jS29NOHgxSmlnVWk0YzJOREdSeWN4dWh5OTkyVkdRUWRuRG8wVmwtTFRCUkVTdDVjN0d2ODEzRDNXUlIybVN6MDFHWk80ZmxRRVpHYVhibjFnYjM4Q285Rk5yM2tKYURWTHh1X3kzcTZzNTh2bHlwR19vRk4yWGtCTUx3cHZfNXowNjZCdWNCQVBYUEtHd2tvckpUeVNvZ3hOOVVHczZ5TS00enhUaTRiR080aU02ejA1RGZKZWZ4WUlpYjN0eGRiaEpfM1p2U0pzR2pCZWJPZU1TdHc?oc=5",
+  "date": "2026-12-21T19:59:00+00:00"
+ },
+ {
+  "source": "National Geographic",
+  "title": "New Map Shows Where Future Flooding Will Hit the West Coast",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN29VZWc5djVWZHpXb19qLXVybGlid294d1ltWDY3Qkx0SGdBcTV6UXhIb2pGdTBNUmJQNnI1NkRSSDJZeWN3aUp6cXp3NHVtWE14VHpYemduVHVJUjVra0ZhVTdnRE5vRzhfb2trVy1qNUh3aUJTOXUtOXItRTZ4THZJX19URmtTMjhaM0V1cGFvTThla2g2UmkzMG5xdVBZMVlYZWFoYjdpSzQ?oc=5",
+  "date": "2026-12-21T19:56:05+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Tussle for UNSG take a new turn with interim chief, experts blame U.S., Russia for logjam | Analysis",
   "text": "New Delhi, which is running for an elected, non-permanent two-year term in June 2027, is watching the developments closely, officials said, but the Mi",
@@ -385,11 +497,25 @@
   "date": "2026-12-21T19:33:03+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "Brazil prosecutors charge five police officers with torture in deadly 2025 raid",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZDRZa3ZQZkQwOE42WVBLSlhKeVJMXzZncGttOVJIY1RlY3JIZ0VHSmFpN0ZRSTBscUxyNThFRDNSTFR4NTJzOXhkNVRXWVk3SWpBbE10X0JDZVRjcERHOTdQY2FNRkF0OEtsRUxEOGlrU0cwSFBWc3VpRmVMeTI3SkdiVks5QjNHUDIzZDJzbVh3SUZRYUU3c09vSG5GaXRqVEhLV0tXVFBka1pkcmJjdFJua1Y5UHpVSjBKek1UNlF0dWJjV0E?oc=5",
+  "date": "2026-12-21T19:30:09+00:00"
+ },
+ {
   "source": "BBC",
   "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
   "text": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
   "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-21T19:25:27+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "2,300 police personnel to be deployed in Kochi for Christmas-New Year celebrations",
+  "text": "1,300 police officers will be deployed in Fort Kochi alone, where two major New Year events are expected to draw tens of thousands of revellers.",
+  "url": "https://www.thehindu.com/news/national/kerala/2300-police-personnel-to-be-deployed-in-kochi-for-christmas-new-year-celebrations/article71841070.ece",
+  "date": "2026-12-21T19:22:07+00:00"
  },
  {
   "source": "NDTV",
@@ -404,6 +530,13 @@
   "text": "An advocate who witnessed the crash from his scooter joined locals in rescuing victims, while schoolchildren travelling in the bus were thrown against",
   "url": "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece",
   "date": "2026-12-21T19:21:42+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Fort Kochi expects around 15 lakh people during Christmas-New Year celebrations, says MLA",
+  "text": "The Cochin Carnival Committee and around 125 clubs are organising celebrations lasting 12 days, which will conclude with the Carnival rally and the me",
+  "url": "https://www.thehindu.com/news/national/kerala/fort-kochi-expects-around-15-lakh-people-during-christmas-new-year-celebrations-says-mla/article71840967.ece",
+  "date": "2026-12-21T19:20:28+00:00"
  },
  {
   "source": "Reuters",
@@ -516,6 +649,13 @@
   "text": "Round-the-clock inspections will continue at Adivaram and Lakkidi until January 20, 2027, with additional police deployment and strengthened emergency",
   "url": "https://www.thehindu.com/news/national/kerala/strict-enforcement-of-heavy-vehicle-ban-sought-ahead-of-christmas-new-year-rush-on-thamarassery-ghat-road/article71840778.ece",
   "date": "2026-12-21T18:47:17+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Kozhikode Corpn. seeks to use MCH sewage plant to treat waste from city",
+  "text": "All-party delegation, accompanied by two MLAs from the city, to be taken to Thiruvananthapuram to hold discussions with the minister concerned",
+  "url": "https://www.thehindu.com/news/national/kerala/kozhikode-corporation-passes-resolution-on-using-sewage-treatment-plant-at-mch-for-citys-needs/article71841974.ece",
+  "date": "2026-12-21T18:46:31+00:00"
  },
  {
   "source": "The Hindu",
@@ -658,6 +798,13 @@
   "date": "2026-12-21T18:14:33+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "Nadal to face Shelton as MGM Slam announces 2027 field",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSVZIWTAxWjVZUUdFcEJSSTdnTURBYVgzc3AzSFZqMUZnbWJHdGJ6eXpKWnYwbXVvT2E3QTY5RVVxZlRBM2h4YngyYjhHUGlQUm1ibFNrUEdDNTlmUVJNaTBMNGUzU1BRejVqN0JuSG4zOEVGdDFQby1oaWRfbkJ2c2FlYVh1YUppVFB0Mkt6M0JvbUNSUU9Rb0otTjA3bFU?oc=5",
+  "date": "2026-12-21T18:14:21+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "How can a music festival be called drugs party, KTR asks CM",
   "text": "",
@@ -726,6 +873,13 @@
   "text": "The incident happened on October 4 last year when a dispute over land led to a violent clash between the accused and his brother. As tensions escalate",
   "url": "https://www.ndtv.com/india-news/assam-couple-jailed-for-life-for-killing-uncle-over-land-dispute-12496244#publisher=newsstand",
   "date": "2026-12-21T17:42:29+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Cancer drug price curbs, spurious medicine haul and food safety drives mark Karnataka’s health sector in 2026",
+  "text": "The year saw a change of guard in the Health Department, with U.T. Khader taking over from Dinesh Gundu Rao in June, following a change in the State’s",
+  "url": "https://www.thehindu.com/news/national/karnataka/cancer-drug-price-curbs-spurious-medicine-haul-and-food-safety-drives-mark-karnatakas-health-sector-in-2026/article71832050.ece",
+  "date": "2026-12-21T17:41:33+00:00"
  },
  {
   "source": "The Hindu",
@@ -894,6 +1048,13 @@
   "text": "",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmFRSmpiblJWN25iZTg2MEJUdE9GMHRXYVJfRC1LaEtYRjZVU2RUOWZBTlcyLW5DQm5BQzhSX3FxcUJSdl9zbnh6eXBRSXd0TXpjcTNHSjI4dWxJS3l4TlE5Z2o0SjU4SzJjVnEwM2RvM3ZEN1VvNE8tVUJlN2pLMHVSSHRMREZWNVJBWGd2S2hEY0pwZXQ0aFk0a3JPYzd6SFdlS1hiNjNfNGZ6VjdNemNsREp3enVYeFBr?oc=5",
   "date": "2026-12-21T17:01:55+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Spain's traffic authority says services hit by cyberattack",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ19rTXNjVDZJcVVhbHRzS0lZazE1bjZQazh4cDJtZlpzTlBTTGRqSkZ2NzR2M3R6TkNpYWpEVXJDb2hCVXVCZ2pocVNOMTFGUmxKX1pKTENKbU5taWhfOFNQRVFHWlRUTXRHYjk1Q0lwUlFoNmgtUy02OGJhTGc5UGxnNFg1TzR2OEItZjQzVXRYWTJlbEtJRnhsQzdLSFdjeDFJXzNpckRPSS1GSWpnNnVxbnJZYnFQ?oc=5",
+  "date": "2026-12-21T17:01:17+00:00"
  },
  {
   "source": "The Hindu",
@@ -1267,6 +1428,13 @@
   "date": "2026-12-21T16:14:28+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "Putin praise for giant Arctic gasfield once slated for exports to China",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTWtuNGluNmZEanZFekVDeXBqS2JzSmJMQ1YtT0V4Tk1YVkw1YVlJT0ZYU2VlcXdDdEphQVV5TEV5eU5ITWx1VWpJSUFwclh2eHdHM1BQT2tfVklpM1hDSVRzSkJHemx3dVljUUlZUXduUzlwcVZWdXNIVjEyOTdZU0JoNzF6RzVBTTNKVExLM254T3pyR1A3ZGlQN0Fqa081R3lGbkU4Zm9Fd3J5Xzh2dlJ3?oc=5",
+  "date": "2026-12-21T16:12:45+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Four projects approved under ₹37,500-crore coal gasification scheme",
   "text": "The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling applicatio",
@@ -1538,6 +1706,13 @@
   "text": "The development comes after a petition highlighted that of the 24 RO plants installed by the erstwhile BBMP in villages on the outskirts of the city, ",
   "url": "https://www.thehindu.com/news/cities/bangalore/lokayukta-pulls-up-civic-body-panchayats-over-defunct-ro-plants/article71842121.ece",
   "date": "2026-12-21T15:48:11+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Ahaan Panday, Aneet Padda's second film with Mohit Suri to be released on December 24, 2027",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaXhONE1fVEpWSV9vek9IVnBMUjBoX25WUzE3UmVrWTVhTHJiOTd2YS1teGpCcnNXZTVyNTVrRFU4Z1NNcWV2QW9ZSDZaQXZVTjBXRXVIaVJLRjlScXdNdlJrVUdNUlozUVVhT1AyRWMzbms5dXh1ZjIxYS1QQUx0LXctQm1fb1VvSU9Pb2JNNjg4eHFuVTlwVF9tNVk2QUhWUEllZGlTYVpTV01DcGpweVR1V1dBTFJabzduSnFBV0RDai04S3FsTlpOcm14aUhUaU8wbmVfU0xVS2U4Z0N1cG5hQUtDLVpBSS1rZmQ5WQ?oc=5",
+  "date": "2026-12-21T15:46:00+00:00"
  },
  {
   "source": "The Hindu",
@@ -1874,6 +2049,13 @@
   "text": "",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTmNWU1loR2d4QzJ3cWN4dUJmYW5Vam5GTDQ4Yy1WcHFnbzJYR1h4NUlBT3BKaWZIanFXLWlXNWc1TG1ER0RyT21VMzlxSDNjeFZTNDhzRG05cWxRUUYtb24yVUwtNW94MFVTRWx4Sk1tTjBPZGFzQUx0VkJMZHRBUmJ3Y3EtX0dhRmJ2ZWJQMGtXRHhmMUs3X2Nvdk1BdTd5VWxXT2N0VV8wZ0duaDZ6VUltWTV3MzJQbXRuWlBTX1FvbFVCaTNv?oc=5",
   "date": "2026-12-21T14:42:00+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Gwalior: Minor boy dies, another injured after two cousins come in contact with high-tension wire while retrieving kite",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQSlVfQTQ3c1ByWXFyOGlVb1VZb1hmNnNmYnU3ODJGT0tHRmQ0VUNqdGc5TG9ESTlLMF9GNThrRGRaQ2ZvYlc4TU9LMlV5UDhEbTVUZzhqR2E4Qzc4cDIzX2g4blVkU3otTDByeTY1MFN6M21qcEV0a3k5aE54Y3N2cEtWRnE1N1pBMkY5bXEwalpFZ1ZtTlJtTTJmOThPSExfZjVyR2c0WmhoenJFNVdHdW5KckoxZzMtOHE5VGxNcElVZDJ1X1lzN0VRS0xJVXJ3VzgwYzZ2Q0NjNW1uaU13WF9vd2lrWmhuZWhfTFZzSmdyYzlIeWxZUDFkdlI4VXI5QmpEYURUREVRVE5Rd3NF?oc=5",
+  "date": "2026-12-21T14:40:00+00:00"
  },
  {
   "source": "Reuters",
