@@ -1,6 +1,692 @@
 [
  {
   "source": "New York Times",
+  "title": "The Pope Got a Surprise Present: A Puppy",
+  "text": "An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.",
+  "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+  "date": "2026-12-29T22:46:05+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+  "text": "",
+  "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+  "date": "2026-12-29T22:45:09+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Six industrial parks in A.P. under BHAVYA scheme, says Union Minister Jitin Prasada",
+  "text": "The sector-specific industrial parks have a combined area of 3,485 acres, the Union Minister tells Lok Sabha",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/six-industrial-parks-in-ap-under-bhavya-scheme-says-union-minister-jitin-prasada/article71869394.ece",
+  "date": "2026-12-29T22:40:55+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Roadmap to provide uninterrupted power during summer in Andhra Pradesh",
+  "text": "Government’s priority is to ensure 24x7 quality supply to domestic consumers, farmers, and industries at no extra cost, says Additional Chief Secretar",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/roadmap-to-provide-uninterrupted-power-during-summer-in-andhra-pradesh/article71869451.ece",
+  "date": "2026-12-29T22:39:41+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Kim Jong Un Condemns Cuba Attack, But Says Ties With Trump Are \"Excellent\"",
+  "text": "North Korean leader Kim Jong Un said he still had \"excellent personal relations\" with US President Donald Trump, even as he condemned the US attack on",
+  "url": "https://www.ndtv.com/world-news/kim-jong-un-says-he-has-positive-feelings-toward-trump-12528270#publisher=newsstand",
+  "date": "2026-12-29T22:39:04+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Telangana Mahila Samakhya State conference adopts 19 resolutions, seeks drought relief for women farm workers",
+  "text": "The resolutions called for implementing women’s reservation irrespective of delimitation, equal pay for equal work, and improved healthcare facilities",
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-mahila-samakhya-state-conference-adopts-19-resolutions-seeks-drought-relief-for-women-farm-workers/article71869679.ece",
+  "date": "2026-12-29T22:35:59+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "2027-28 Telangana Budget preparation exercise kicks off",
+  "text": "Mr. Vikramarka reviewed the implementation and expenditures so far from the current year’s Budget for Agriculture and Textile departments, and the pro",
+  "url": "https://www.thehindu.com/news/national/telangana/2027-28-telangana-budget-preparation-exercise-kicks-off/article71868999.ece",
+  "date": "2026-12-29T22:35:03+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+  "text": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down milita",
+  "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+  "date": "2026-12-29T22:32:24+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "US Judge Rules Paid Access To Trump's Social Media Posts Likely Unconstitutional",
+  "text": "The judge found that paid access to Trump's potentially market-moving posts likely violated the First Amendment and Fifth Amendment rights of the two ",
+  "url": "https://www.ndtv.com/world-news/us-judge-rules-paid-access-to-trumps-social-media-posts-likely-unconstitutional-12528295#publisher=newsstand",
+  "date": "2026-12-29T22:29:12+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+  "text": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace ",
+  "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+  "date": "2026-12-29T22:24:29+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "'Giant of Northern Soul' DJ Russ Winstanley dies",
+  "text": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
+  "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-29T22:12:18+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+  "text": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack. bu",
+  "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+  "date": "2026-12-29T21:59:24+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+  "text": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
+  "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+  "date": "2026-12-29T21:44:57+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+  "text": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+  "date": "2026-12-29T21:39:58+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+  "text": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+  "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-29T21:34:32+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Open maqtabs, madrasas of mosques for stranded tourists: Kashmir clergy amid winter fury",
+  "text": "Maulana Rehmatullah Qasim appealed to locals of Sonamarg, where over 800 tourists were stranded, to come forward and provide necessary help to tourist",
+  "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/open-maqtabs-madrasas-of-mosques-for-stranded-tourists-kashmir-clergy-amid-winter-fury/article71869915.ece",
+  "date": "2026-12-29T21:31:05+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWEwa3kxOVdmQkllUmZaSkxaemZxeGNCOTlHMlFDZUhmQl81WWgzal93b1RySWNXZFNNZFNtd19EYzdHeUdJLU43UEdjZ211V2Z2TDNjZ0R4UGxWNW0ySXcxUUhzQmRUYkhoTVcza29hNEZEMjV0aFhnZHBzSUlLSUdoaGUtVWFqVFotd21nb1prUnNUVWFldFZyQTdoVkRvV2tDTDc5OVk1bmljT1pablRyMnRTdw?oc=5",
+  "date": "2026-12-29T21:28:34+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Driver rescued alive after four days buried under snow in Kashmir",
+  "text": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+  "date": "2026-12-29T21:17:55+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "\"Serial-Human-Rights-Abusing\": US, Cuban Diplomats Spar At UN Over Strikes",
+  "text": "Mike Waltz, the US representative to the UN, echoed those arguments at an emergency meeting of the UN Security Council convened to discuss the attack.",
+  "url": "https://www.ndtv.com/world-news/us-cuban-diplomats-spar-at-un-over-strikes-12528229#publisher=newsstand",
+  "date": "2026-12-29T21:13:36+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+  "text": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
+  "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+  "date": "2026-12-29T21:06:31+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Will implement UCC, Vande Mataram mandatory in all schools says W.B. CM",
+  "text": "An event ‘10 lakh konthe Gitapath o Gita Utsav (Gita recitation in 10 lakh voices)’ was organised by Sanatan Sanskriti Parishad at the Brigade Parade ",
+  "url": "https://www.thehindu.com/news/national/west-bengal/will-implement-ucc-vande-mataram-mandatory-in-all-schools-says-wb-cm/article71869753.ece",
+  "date": "2026-12-29T21:04:58+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
+  "text": "President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the admin",
+  "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
+  "date": "2026-12-29T20:57:15+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Why a white man is fighting to keep a Caribbean island Black",
+  "text": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+  "date": "2026-12-29T20:45:22+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "CBI files chargesheets against 23 accused in Gain Bitcoin cases involving over 1.59 lakh Bitcoins",
+  "text": "The agency has found that investors had paid about 1,59,660 Bitcoins into the wallets examined, while only about 36,334 Bitcoins were mined",
+  "url": "https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece",
+  "date": "2026-12-29T20:44:50+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Why has Trump attacked Cuba now?",
+  "text": "Western allies say the US strike violates international law.",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+  "date": "2026-12-29T20:42:46+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Ripple Effects From the Cuba Strikes",
+  "text": "President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.",
+  "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
+  "date": "2026-12-29T20:42:31+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Former Kolkata Mayor and Bengal Minister Firhad Hakim appears before CBI",
+  "text": "He was summoned in relation to the municipal corporation recruitment scam",
+  "url": "https://www.thehindu.com/news/national/west-bengal/former-kolkata-mayor-and-bengal-minister-firhad-hakim-appears-before-cbi/article71869097.ece",
+  "date": "2026-12-29T20:41:15+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+  "text": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+  "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-29T20:40:58+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "NASA Astronauts Successfully Replace Cooling Pump On Space Station",
+  "text": "\"Outstanding work,\" NASA Administrator Jared Isaacman posted on X after US astronaut Anil Menon and Canada's Joshua Kutryk carried out a third spacewa",
+  "url": "https://www.ndtv.com/world-news/nasa-astronauts-successfully-replace-cooling-pump-on-space-station-12528210#publisher=newsstand",
+  "date": "2026-12-29T20:36:01+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "The N.Y.C. Minimum Wage Is Stuck at $17. Can Mamdani Get It to $30?",
+  "text": "Mayor Zohran Mamdani wants to work with state lawmakers to raise New York City’s minimum wage. His progressive allies are frustrated that a scheduled ",
+  "url": "https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html",
+  "date": "2026-12-29T20:35:30+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request",
+  "text": "Mr. Lewandowski, who served as acting chief of staff to the homeland security secretary, later flashed a federal law enforcement credential after leav",
+  "url": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html",
+  "date": "2026-12-29T20:28:26+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+  "text": "Anti-war protesters have taken to the streets, and leaders, including some longstanding international partners, rebuked the American President’s actio",
+  "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
+  "date": "2026-12-29T20:28:13+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
+  "text": "Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that of",
+  "url": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
+  "date": "2026-12-29T20:23:58+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+  "text": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
+  "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+  "date": "2026-12-29T20:10:37+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "2 Killed, 2 Injured As Bike Carrying 4 Crashes Into Tree In Delhi: Cops",
+  "text": "The accident occurred near Bamnoli village in Sector 28, when the four men were travelling towards Goyla Dairy, they said.",
+  "url": "https://www.ndtv.com/delhi-news/2-killed-2-injured-as-bike-carrying-4-crashes-into-tree-in-delhi-cops-12528162#publisher=newsstand",
+  "date": "2026-12-29T20:04:12+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "‘Hands off Cuba’: Protests continue over US air strikes",
+  "text": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+  "date": "2026-12-29T20:01:36+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "MSF suspends South Sudan clinics after staff attacks",
+  "text": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
+  "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+  "date": "2026-12-29T20:01:23+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Several Cuban Activists Arrested After U.S. Strike",
+  "text": "Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surround",
+  "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
+  "date": "2026-12-29T19:54:01+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Dirtier Air, Dirtier Water",
+  "text": "The final Climate Forward newsletter of 2026 highlights our yearlong series on pollution, plus some positive news.",
+  "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
+  "date": "2026-12-29T19:53:48+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "INLD alleges irregularities in paddy procurement in Haryana, seeks probe",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/haryana/inld-alleges-irregularities-in-paddy-procurement-in-haryana-seeks-probe/article71870260.ece",
+  "date": "2026-12-29T19:40:21+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+  "text": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
+  "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+  "date": "2026-12-29T19:39:46+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan 6-11",
+  "text": "They will be accompanied by a high-level ministerial and a business delegation comprising top industry leaders from Luxembourg",
+  "url": "https://www.thehindu.com/news/national/grand-duke-and-duchess-of-luxembourg-to-make-maiden-state-visit-to-india-from-january-6-11/article71870176.ece",
+  "date": "2026-12-29T19:33:49+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Karnataka: No end to crushers’ strike; construction and civil works affected",
+  "text": "The strike has already affected civil works and private construction projects across the State. Many roadworks have slowed down in Bengaluru and sever",
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
+  "date": "2026-12-29T19:29:28+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Gurugram High-Rise Fire: Builder, His Son Sent To Judicial Custody",
+  "text": "Gurugram High-Rise Fire: Builder Alimuddin Rafi Ahmed and his son Salman Jalaluddin Akbar were arrested by the police in Amritsar, Punjab.",
+  "url": "https://www.ndtv.com/gurgaon-news/gurugram-high-rise-fire-builder-son-sent-to-judicial-custody-12528119#publisher=newsstand",
+  "date": "2026-12-29T19:27:17+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Kerala High Court concludes 90-year-old woman’s legal battle to reclaim encroached land in Kannur",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-concludes-90-year-old-womans-legal-battle-to-reclaim-encroached-land-in-kannur/article71869506.ece",
+  "date": "2026-12-29T19:20:32+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
+  "text": "Army personnel have been deployed in Jashore, Gopalganj, Khulna, Bagerhat and Narail districts",
+  "url": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece",
+  "date": "2026-12-29T19:19:25+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Newborn Found Abandoned Near University In Lucknow: Cops",
+  "text": "Police immediately arranged an ambulance and shifted the newborn to Lokbandhu Hospital, where the child was admitted to the Special Newborn Care Unit ",
+  "url": "https://www.ndtv.com/india-news/newborn-found-abandoned-near-university-in-lucknow-cops-12528106#publisher=newsstand",
+  "date": "2026-12-29T19:16:17+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "UN Security Council members spar over US strike on Cuba, international law",
+  "text": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
+  "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+  "date": "2026-12-29T19:15:05+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Railway Halt In Punjab Offers BJP A Political Opportunity Ahead Of Polls",
+  "text": "With Assembly elections approaching in Punjab, the BJP seeks to turn a long-pending railway demand into a constituency-level achievement.",
+  "url": "https://www.ndtv.com/india-news/railway-halt-in-punjab-offers-bjp-a-political-opportunity-ahead-of-polls-12528084#publisher=newsstand",
+  "date": "2026-12-29T19:14:42+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "US Strike On Cuba Was No Surprise. The Signs Were There For Months",
+  "text": "President Donald Trump said Cuba was building and testing attack drones at the site. Cuban President Miguel Diaz-Canel called the claim \"totally sland",
+  "url": "https://www.ndtv.com/world-news/us-strike-on-cuba-was-no-surprise-the-signs-were-there-for-months-12527862#publisher=newsstand",
+  "date": "2026-12-29T19:13:44+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+  "text": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to",
+  "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-29T19:13:29+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Israel joining UNICEF board despite killing over 20,000 children",
+  "text": "The Israeli military remains on the UN blacklist for grave violations against children.",
+  "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+  "date": "2026-12-29T19:13:28+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "\"Got A Taste For Blood\": Trump Ally On Why He Ordered Strikes On Cuba",
+  "text": "\"The president remembered a year ago when he did Venezuela and wanted that feeling again,\" a confidant who spoke with Trump said. \"He got a taste for ",
+  "url": "https://www.ndtv.com/world-news/got-a-taste-for-blood-ally-on-why-donald-trump-ordered-strikes-on-cuba-12528073#publisher=newsstand",
+  "date": "2026-12-29T19:12:52+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "J&J moves ahead with $5.5 billion talc settlement",
+  "text": "The landmark deal goes a long way toward ending a contentious legal battle that ‌has dogged the New Jersey-based company for a decade, after J&J repea",
+  "url": "https://www.thehindu.com/news/international/jj-moves-ahead-with-55-billion-talc-settlement/article71870126.ece",
+  "date": "2026-12-29T19:05:04+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Work on bitumen road atop Alleri hillock commences in Vellore",
+  "text": "It will link Varadalampattu and Nelli Marakollai villages",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/work-on-bitumen-road-atop-alleri-hillock-commences-in-vellore/article71869040.ece",
+  "date": "2026-12-29T18:55:31+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+  "text": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+  "date": "2026-12-29T18:52:52+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Govt appoints Sunil Kumar Singh as CBDT chief",
+  "text": "Mr. Singh, currently a member of the CBDT, will replace Ravi Agrawal, who retires on December 31",
+  "url": "https://www.thehindu.com/news/national/govt-appoints-sunil-kumar-singh-as-cbdt-chief/article71870123.ece",
+  "date": "2026-12-29T18:52:42+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+  "text": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
+  "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+  "date": "2026-12-29T18:51:11+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+  "text": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
+  "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+  "date": "2026-12-29T18:48:27+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Himanta Sarma Slams Congress Over Deleted Post On Indigenous Community",
+  "text": "Himanta Biswa Sarma has alleged a recurring pattern of disrespect toward indigenous communities from the Congress",
+  "url": "https://www.ndtv.com/india-news/himanta-sarma-slams-congress-over-deleted-post-on-indigenous-community-12528060#publisher=newsstand",
+  "date": "2026-12-29T18:48:00+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Amit Shah chairs security review meeting on Manipur",
+  "text": "The meeting discusses recent spate of violence involving Naga and Kuki communities and deployment of security forces in areas witnessing fresh violenc",
+  "url": "https://www.thehindu.com/news/national/amit-shah-chairs-security-review-meeting-on-manipur/article71870069.ece",
+  "date": "2026-12-29T18:45:39+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "22 patients sans family support shifted from Medical College to care home in Keralam",
+  "text": "The patients had recovered from their illnesses but continued to remain in the hospital as they had no relatives to take them home or look after them",
+  "url": "https://www.thehindu.com/news/national/kerala/22-patients-sans-family-support-shifted-from-medical-college-to-care-home-in-keralam/article71870189.ece",
+  "date": "2026-12-29T18:45:11+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+  "text": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
+  "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+  "date": "2026-12-29T18:43:30+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "‘Poopoli’ flower show opens in Wayanad",
+  "text": "One of the major attractions at ‘Poopoli 2027’ is a wave-themed garden designed to capture the movement and rhythmic patterns of ocean waves.",
+  "url": "https://www.thehindu.com/news/national/kerala/poopoli-flower-show-opens-in-wayanad/article71869381.ece",
+  "date": "2026-12-29T18:40:56+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "3 PMs, 3 Decades Of Diplomacy: Vikram Misri's Journey In Foreign Service",
+  "text": "For more than three decades in India's foreign service, he has seen, and contributed to, major changes: the years after the Cold War, the rise of a mo",
+  "url": "https://www.ndtv.com/india-news/3-pms-3-decades-of-diplomacy-vikram-misris-journey-in-foreign-service-12528053#publisher=newsstand",
+  "date": "2026-12-29T18:40:11+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "ECI directs agencies to keep strict vigilance against flow of money, drugs, other inducements during Punjab polls",
+  "text": "Chief Election Commissioner Gyanesh Kumar, accompanied by Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi, arrived in Chandigarh on Tuesda",
+  "url": "https://www.thehindu.com/news/national/punjab/eci-directs-agencies-to-keep-strict-vigilance-against-flow-of-money-drugs-other-inducements-during-punjab-polls/article71870121.ece",
+  "date": "2026-12-29T18:39:21+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Jailed Gangster Behind Murder Of Punjab Congress Leader's Son, 3 Arrested",
+  "text": "According to the police, jailed gangster Sonu Rodmajaria had an old enmity with Pratham Sharma, who also faced a murder case in the past.",
+  "url": "https://www.ndtv.com/india-news/jailed-gangster-behind-murder-of-punjab-congress-leaders-son-3-arrested-12528042#publisher=newsstand",
+  "date": "2026-12-29T18:37:17+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+  "text": "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.",
+  "url": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-29T18:35:25+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "5 Labourers Go Missing After Avalanche Hits Himachal's Chamba",
+  "text": "The labourers were returning to Snan village when an avalanche suddenly hit, sweeping five of them away.",
+  "url": "https://www.ndtv.com/india-news/5-labourers-go-missing-after-avalanche-hits-himachals-chamba-12528014#publisher=newsstand",
+  "date": "2026-12-29T18:30:45+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "RBI issues issues amended directions to curb digital frauds",
+  "text": "",
+  "url": "https://www.thehindu.com/business/rbi-issues-issues-amended-directions-to-curb-digital-frauds/article71870174.ece",
+  "date": "2026-12-29T18:29:31+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns",
+  "text": "Railway Minister Ashwini Vaishnaw stated that the legislation is a necessary overhaul to strengthen passenger safety, curb sabotage, and establish a l",
+  "url": "https://www.thehindu.com/news/national/railways-amendment-bill-parliament-debate-december-29-2026/article71869988.ece",
+  "date": "2026-12-29T18:28:14+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Russia, Ukraine To Exchange 1,400 Prisoners Before New Year, Trump Says",
+  "text": "The move comes after a US-brokered deal, Trump said on his Truth Social platform. He added that the prisoners will be exchanged and freed \"on December",
+  "url": "https://www.ndtv.com/world-news/russia-ukraine-to-exchange-1-400-prisoners-before-new-year-trump-says-12528026#publisher=newsstand",
+  "date": "2026-12-29T18:27:56+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Elon Musk, Mark Zuckerberg, Sam Altman To Face US Congress For AI Hearing",
+  "text": "Incoming House Energy and Commerce Committee chairman Frank Pallone announced Tuesday that the February 9 hearing would bring together leaders of comp",
+  "url": "https://www.ndtv.com/world-news/elon-musk-mark-zuckerberg-sam-altman-to-face-us-congress-for-ai-hearing-12528021#publisher=newsstand",
+  "date": "2026-12-29T18:27:32+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Parliament Passes Railways Amendment Bill 2026 To Enhance Safety",
+  "text": "After nearly five hours of debate, the Lok Sabha passed the legislation on Tuesday night by a voice vote.",
+  "url": "https://www.ndtv.com/india-news/parliament-passes-railways-amendment-bill-2026-to-enhance-safety-12528019#publisher=newsstand",
+  "date": "2026-12-29T18:25:32+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Strategy Or Differences: Why NDA Is taking Time To Announce Punjab Seats",
+  "text": "Party leaders indicated that one reason for the delay is that the BJP-Akali alliance wishes to wait and watch the candidate lists of Aam Aadmi Party a",
+  "url": "https://www.ndtv.com/india-news/strategy-or-differences-why-nda-is-taking-time-to-announce-punjab-seats-12527987#publisher=newsstand",
+  "date": "2026-12-29T18:24:53+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Arappor Iyakkam urges TNCSC to relax paddy transportation tender conditions",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/arappor-iyakkam-urges-tncsc-to-relax-paddy-transportation-tender-conditions/article71869675.ece",
+  "date": "2026-12-29T18:23:29+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Iraq PM orders dismantling of Iran-backed brigade",
+  "text": "The order is the latest move against a Tehran-backed faction as the United States pressures Iraq to curb Iranian influence and rein in such groups in ",
+  "url": "https://www.thehindu.com/news/international/iraq-pm-orders-dismantling-of-iran-backed-brigade/article71870147.ece",
+  "date": "2026-12-29T18:20:39+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "On Camera, Tourists Forced To Brave Snow As Avalanche Hits Uttarakhand",
+  "text": "Tourists returning from the Panchachuli trek found themselves stranded late in the evening after an avalanche blocked the Sobla-Dhakar motor road at C",
+  "url": "https://www.ndtv.com/india-news/on-camera-tourists-forced-to-brave-snow-as-avalanche-hits-uttarakhand-12527977#publisher=newsstand",
+  "date": "2026-12-29T18:19:59+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Hoardings blocking footpaths draw citizen ire and action in Tellapur and Panjagutta",
+  "text": "",
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/hoardings-blocking-footpaths-draw-citizen-ire-and-action-in-tellapur-and-panjagutta/article71869271.ece",
+  "date": "2026-12-29T18:17:56+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Tamil Nadu SC/ST Commission writes to State Government on seniority for SC/ST candidates",
+  "text": "In its letter, the Commission pointed out that the Deputy Collectors recruited against 2007-08 against backlog vacancies ought to get seniority over g",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-scst-commission-writes-to-state-government-on-seniority-for-scst-candidates/article71870160.ece",
+  "date": "2026-12-29T18:14:56+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "After Durga Puja Sequence, Row Over 'Burqa-Clad Woman Triggering Blast' Scene In Shah Rukh Khan's 'King'",
+  "text": "'King' controversy: Objections have been raised over a scene showing a hospital blast and a woman wearing burqa likely triggering it.",
+  "url": "https://www.ndtv.com/india-news/king-controversy-hospital-blast-scene-after-durga-puja-sequence-row-over-burqa-scene-in-shah-rukh-khans-king-12527894#publisher=newsstand",
+  "date": "2026-12-29T18:14:21+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "28 people killed by strike in Yemeni port: Health Ministry",
+  "text": "The Houthis seized the port city of Mokha in September, an area vital to controlling shipping through the Red Sea.",
+  "url": "https://www.thehindu.com/news/international/28-people-killed-by-strike-in-yemeni-port-health-ministry/article71870148.ece",
+  "date": "2026-12-29T18:12:27+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Specially-Abled Student Locked In UP School For 19 Hours, Staff Suspended",
+  "text": "According to the girl's father, Indrapal, the next day, when school staff arrived and opened the classroom door, they discovered his daughter locked i",
+  "url": "https://www.ndtv.com/india-news/specially-abled-student-locked-in-up-school-for-19-hours-staff-suspended-12527966#publisher=newsstand",
+  "date": "2026-12-29T18:07:35+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Over 10 LPG Cylinders Explode As Fire Destroys Several Houses In Guwahati",
+  "text": "The blaze erupted near an engineering institute and quickly spread through the neighbourhood, officials and locals said.",
+  "url": "https://www.ndtv.com/india-news/over-10-lpg-cylinders-explode-as-fire-destroys-several-houses-in-guwahati-12527960#publisher=newsstand",
+  "date": "2026-12-29T18:04:58+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+  "text": "The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty.",
+  "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+  "date": "2026-12-29T18:01:22+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says",
+  "text": "Nearly three-quarters of all militant attacks were concentrated in 20 districts across two provinces bordering Afghanistan, northwestern Khyber Pakhtu",
+  "url": "https://www.thehindu.com/news/international/militant-attacks-surged-in-pakistan-in-2026-as-drone-use-rose-sharply-report-says/article71870131.ece",
+  "date": "2026-12-29T17:56:35+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+  "text": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+  "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-29T17:54:00+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Avalanche reported in Niti Valley; biting cold in Uttarakhand as snow, rain continue",
+  "text": "No loss of life was reported as the region is largely vacated during winter, with residents migrating to lower-altitude settlements",
+  "url": "https://www.thehindu.com/news/national/uttarakhand/avalanche-reported-in-niti-valley-biting-cold-in-uttarakhand-as-snow-rain-continue/article71870118.ece",
+  "date": "2026-12-29T17:50:22+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Settlement between accused, survivor in POCSO case no ground to quash criminal proceedings: Kerala High Court",
+  "text": "Permitting termination of proceedings involving serious allegations merely on the basis of a settlement would send an undesirable message to society a",
+  "url": "https://www.thehindu.com/news/national/kerala/settlement-between-accused-survivor-in-pocso-case-no-ground-to-quash-criminal-proceedings-kerala-high-court/article71869269.ece",
+  "date": "2026-12-29T17:49:03+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+  "text": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+  "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-29T17:48:33+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5",
+  "date": "2026-12-29T17:48:07+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Rajya Sabha clears Bill on protecting GI products against imitation",
+  "text": "Trinamool Congress MP Menaka Guruswamy said that the bill has no provision on quality control and the country’s farmers and producers will lose the pr",
+  "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-bill-on-protecting-gi-products-against-imitation/article71870082.ece",
+  "date": "2026-12-29T17:47:46+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Astronaut Shares Image Of Bolivia's Red Lake, Explains What Gives It Its Colour",
+  "text": "In his post, Pettit identified the location as Laguna Colorada, a salt lake situated in Bolivia's Andean mountains.",
+  "url": "https://www.ndtv.com/science/astronaut-shares-image-of-bolivias-red-lake-explains-what-gives-it-its-colour-12527905#publisher=newsstand",
+  "date": "2026-12-29T17:46:33+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Plea in Supreme Court for Sabarimala master plan to contain pilgrim surge",
+  "text": "The petition filed by Hindu Dharma Parishad sought a direction to authorities to establish scientifically determined daily carrying capacities and man",
+  "url": "https://www.thehindu.com/news/national/kerala/plea-in-supreme-court-for-sabarimala-master-plan-to-contain-pilgrim-surge/article71869868.ece",
+  "date": "2026-12-29T17:44:48+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+  "text": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
+  "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+  "date": "2026-12-29T17:43:02+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Palaniswami criticises TVK-led government for announcing drought relief without doing proper homework",
+  "text": "He says the funds allocated are inadequate and asks the government to come out with a district-wise allocation",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-criticises-tvk-led-government-for-announcing-drought-relief-without-doing-proper-homework/article71869154.ece",
+  "date": "2026-12-29T17:41:30+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Cuba defiant as Trump threatens more U.S. attacks",
+  "text": "The United States said it succeeded in destroying a military facility and alleged stockpiles of drones that it deemed a threat to U.S. national securi",
+  "url": "https://www.thehindu.com/news/international/cuba-defiant-as-trump-threatens-more-us-attacks/article71870104.ece",
+  "date": "2026-12-29T17:40:47+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "DRDO successfully tests advanced Pinaka long-range guided rocket at maximum range",
+  "text": "Major step towards Aatmanirbharta: Defence Minister Rajnath Singh congratulates DRDO, the Indian Army, and the industry on the successful demonstratio",
+  "url": "https://www.thehindu.com/news/national/drdo-successfully-tests-advanced-pinaka-long-range-guided-rocket-at-maximum-range/article71869755.ece",
+  "date": "2026-12-29T17:40:09+00:00"
+ },
+ {
+  "source": "New York Times",
   "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
   "text": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was h",
   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
@@ -19,6 +705,13 @@
   "text": "Sisterhood is powerful.",
   "url": "https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html",
   "date": "2026-12-29T17:29:51+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Who Is Sarita Yadav? The BSF Officer Who Guarded Sheikh Hasina At Petrapole",
+  "text": "Sarita Yadav's family members were both proud and nervous as they watched her carry out her duties on television throughout the day.",
+  "url": "https://www.ndtv.com/india-news/who-is-sarita-yadav-the-bsf-officer-who-guarded-sheikh-hasina-at-petrapole-12527848#publisher=newsstand",
+  "date": "2026-12-29T17:27:38+00:00"
  },
  {
   "source": "The Hindu",
@@ -133,6 +826,13 @@
   "date": "2026-12-29T17:04:59+00:00"
  },
  {
+  "source": "Al Jazeera",
+  "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+  "text": "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.",
+  "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+  "date": "2026-12-29T17:04:51+00:00"
+ },
+ {
   "source": "BBC",
   "title": "Bunting sends Barney packing as Chisnall wins again",
   "text": "Stephen Bunting beats Raymond van Barneveld in the World Darts Championship on Tuesday afternoon while Dave Chisnall's resurgence continues and youth ",
@@ -175,11 +875,32 @@
   "date": "2026-12-29T16:58:59+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "Argentina raises 'golden passport' price to $500,000, adds residency rule",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0wxWlFFdlRJMHRpUWhiOG1tcGUtcklZYXJCXy0xVlF0NU5LZnhNdlVHeDRSS3hWU3NWakpOTE5WTmhCWkZueHBOd2VhNzRvdzIzaUhEeWt2QXpRQUdPajQ5Y1BSX3RSZUdqaGtZRXhnSEg1ejVJNTdvMlFMQ056RWNQU2p6dmdvaWpQQ3ZSWlZrSUVYdnFBNnNvV2xYLUJsUlluSm5qb2tJMXNJUVlaYXh2Z2ZidUk?oc=5",
+  "date": "2026-12-29T16:54:59+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "EAM Jaishankar lauds outgoing Foreign Secretary Misri’s contribution during turbulent global period",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTU90MnNqOFpFb0Y4NVRsOTI4djNTeXNaT0JFMDJzUW9Kb1NiQnNlWUhyaFRvRzA3QjFKVDNOazQ1REFqclB6YkY3TzdpVkllaTFQV2dPbHhkYWlFeHFkRkxoNVUyeENLSmkxWHlGSHZ6NE5fNEFBdGlyZ2xJRF9Yd2kyWEhESGt0SDQtNVBkTFZ6M19HSkV6R1JLd0hZTlFydm1oaDNST2NxVV85Z0RaNzVjT3Y5WDFUdTF4QWZJaGFFeC1LQzZDZld5Y2pMU01Ia2VEak42MzhRcUk5cWRLWlprNWI5THZIX3Flbw?oc=5",
+  "date": "2026-12-29T16:53:00+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Shankar Prathisthan to honour achievers, award scholarships on Friday",
   "text": "",
   "url": "https://www.thehindu.com/news/national/karnataka/shankar-prathisthan-to-honour-achievers-award-scholarships-on-friday/article71869352.ece",
   "date": "2026-12-29T16:52:59+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "India and Egypt discuss strengthening judicial cooperation",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS2NFN0dfTkdMQnF2OU9TOEFrdGphZnk0M0oxLTVtQm83cHhpQVZ4QkF3WHljd2ZYb050WVdoQkgwRFdubENBNk5yWnFRUkk1MHRJYmhWVHRLWEo3dTVoYzVGWXRiTEFFRTQxTW9Hd1RQUDNLdXN3bkdXYkR6NjdzaWoyX1RfaWx4allWZVp0MEowZ0RGd2dpU1ktUzVIZGNwaVJKc2RJWFkxM2cyb1lGZUFMSzU?oc=5",
+  "date": "2026-12-29T16:50:00+00:00"
  },
  {
   "source": "New York Times",
@@ -229,6 +950,13 @@
   "text": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
   "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
   "date": "2026-12-29T16:44:33+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "J&J moves ahead with $5.5 billion talc settlement",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcjBVY2Vka3B0YWF1YnRXcVBWNHhTYXJjWnl3NGp5a0ltaHhzTzMwSEVQVVpkMEdsRHp5S2VQQlR6Um1XZ3ZlUmI5LURIaVBfeEtleHR5Q0ZjNG9mOGVLU0Z0cmlrNDdpeEoxMWRZVWNGdkJVNmsyYl95RnNrMk84V1dhWU5vWWZlZ25tNXdsM1puRk44MGtHd0YwRndrSVl3VUJ0clB4Yzc4SW1oeFF1NWUxZVlnUFd5V1E?oc=5",
+  "date": "2026-12-29T16:43:16+00:00"
  },
  {
   "source": "The Hindu",
@@ -847,6 +1575,13 @@
   "date": "2026-12-29T15:07:20+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnNtbmRHalZ5RlpoUmNjNlp0VHBBTWVwelJmT2hQcklNTjBvSlhkMF9qdnhKQkRjTkhEVGVhZ2RCY0Y3SkN0VXNfUDNkU1habjZuZ2U3X1dWMngzTHoyVm9ZMzFENjlYdDVfMnlOMWNEQWxUR0xobVZRaXc1d0QzTXpvQUowUjNyMkN5RFpQLUZ1VlNONVFOTTRqVi1oUEhKdWNNd0l0SWZQMDBLeTRQdDhQUnktclBHWFU4dXlR?oc=5",
+  "date": "2026-12-29T15:06:31+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "Correcting Vitamin D Deficiency Could Cut Cancer Deaths By 13%",
   "text": "Correcting vitamin D deficiency may reduce cancer deaths by 13 per cent in deficient individuals.",
@@ -952,6 +1687,13 @@
   "date": "2026-12-29T14:20:41+00:00"
  },
  {
+  "source": "ANI",
+  "title": "Centre extends sugar stockholding limits for bulk consumers until March 2027, relaxes cap for imports",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNazVrUzFmVVJKb2RSMUt0U3E5SThqMU9fYl9aV0lPbU51Z2g5NHdmVHFVVXNvZF9iYkhTdkh1WW1WYkRmbmVvQ0V6ckx3UEdxbWhBbFFyb0RYa2RLMmEzdVJGOUwwM3VkM0pHdXU3N3lqZkR5ZXgtVDk4RW1NV0pidm1YOGhBM2MwREJJa1ZPSkZTSkpWN3FPQXNucmRoUkt2YndFeW1QUVh5Ti1HbGs3cm9Gb2xWQkcyRjlDT0VGMm9qNjY0TG5Id3JTbElZd0ZBYkVsbU5KSlJwVXJFajlzTElHNnlxNTA?oc=5",
+  "date": "2026-12-29T14:18:00+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "'Doctor Bua' Dies By Suicide In Punjab, Family Allege Harassment By Husband",
   "text": "A police team recovered the firearm from the scene. Officials said it was licensed to her husband Dr Siddharth, who is also a government doctor at Jal",
@@ -1015,6 +1757,13 @@
   "date": "2026-12-29T14:01:19+00:00"
  },
  {
+  "source": "New York Times",
+  "title": "New Year, New Laws: From A.I. Safety to Caps on Legislators’ Pay",
+  "text": "New York State is regulating A.I. developers, setting rules to protect children who use chatbots and social media, and limiting lawmakers’ outside inc",
+  "url": "https://www.nytimes.com/2026/12/29/nyregion/new-york-laws-2027-ai-health-insurance.html",
+  "date": "2026-12-29T13:58:49+00:00"
+ },
+ {
   "source": "BBC",
   "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
   "text": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CP",
@@ -1057,6 +1806,13 @@
   "date": "2026-12-29T13:48:18+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "Bangladesh's ex-PM Hasina wants to return voluntarily, India says",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVJtUG1NdHpTYzVnaUFFbHIwb2VfUHItdjhuemdCbWdMcnByanhkNmExcTRMZVBobEhsZ3d1UVJMWGVCMVY4dVc5RFhKT2NSdFdvRHI1N2kycjNlb1FaeUtTRnVrQ1M3NXBvemd2MXNaV3FPdlAzbV9aZUZpa3dXWlduaVlyVzBUNVZLRFJVZkpLQl9kWE1NTFlrRDVWa08wYTV1SWMzZ1o0UVU5VHZzMjlsQWE1Zw?oc=5",
+  "date": "2026-12-29T13:38:18+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "Satellite Images Show 2 Buildings Destroyed In Havana Port After US Strikes",
   "text": "Two buildings appeared to have been reduced to rubble in an image taken on December 28 shortly after 1600 GMT, compared with the most recent available",
@@ -1097,6 +1853,13 @@
   "text": "Botswana President Duma Boko departs for South Africa and Oman on annual leave until January 10, 2027.",
   "url": "https://www.ndtv.com/world-news/botswana-president-sparks-online-debate-by-taking-annual-leave-abroad-12526795#publisher=newsstand",
   "date": "2026-12-29T13:26:30+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Tanker attacked off Iraq, another in Hormuz, UKMTO says",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOElRUjVVUnhMYUE4MG43dXpBRnNsYkwxelJ2dkVlZXlnM1B6Rk9zOG5SWUhRaG1QVUhsd2hnOEZJYjlxNEEtWXNpWktKRmtZVEc4eXJtSmhoX3V5Y2x6cXA0LXlPU3RQQko3Y05YV2NyNnk1M1ExSUp6NGU0RXZIOHdhTV9VM25ELS05TUc3TTBrV2xiQkhFYzVGUEV4elJlTVN2ZzVuRQ?oc=5",
+  "date": "2026-12-29T13:22:50+00:00"
  },
  {
   "source": "Reuters",
@@ -1145,6 +1908,13 @@
   "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
   "text": "Naftali Bennet claims Qatar is running a worldwide propaganda campaign against Israel, but offers no evidence.",
   "url": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
+  "date": "2026-12-29T13:03:00+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Qazi Touqeer’s ‘Rockstar’ Bigg Boss journey to Preity Zinta and Imran Khan’s return to films: Celebrities who made a remarkable comeback in 2026",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxORFE0NDRmY2VDY1ZkVDhNSWlIRnpmbFRQNjlwdy12eUlZX0FjNUlxTURrYm1JUGNDYm9qM1BlMHBLckVIaG1wcU5UdVBwTnNZdVg4azVCZjg4c0s2azhhOVpxaDlPXzJOYlVKSDg5MUpGTTZXclpzYVRwR0JFLV9RVF9fYnNoQmRpelBONE1ydC1VQlEzYi1IZjZCUk1keHJZTjBNdkozZUxEVkRybk5EMFpKQkYycF9ZQjdfeGdIeDBWNjVJSjk1SHJlZk1mcDJYUFJnX2lFcmdvN3o1UHdiY1RSTDVQVUZ6UmRxS2I0SjhBWnVWTFFPamJSUkt5RDM3RnRNRjBKV3M3UUlod2IxdXdxNDA3WkFlbE5ac09GclpLRGswVExYQzM4elVNSE10Tm16NXBrQkdFUHVraGNwT1ktQnc?oc=5",
   "date": "2026-12-29T13:03:00+00:00"
  },
  {
@@ -1232,6 +2002,13 @@
   "date": "2026-12-29T12:44:21+00:00"
  },
  {
+  "source": "ANI",
+  "title": "\"From curfews to for four-lane connectivity\": CM Yogi Adityanath highlights Azamgarh's transformation",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdmFMYjN3cGVqQVNFeVlIOXhYZjZWSW81RjNxNmZhU0VfV3F0MXVlMG5IMGZ2MTEzOWRzbTAwRmk3Y1dxd244ZmZpY3J0QVR0ckRfYjdZTzA3c3dtZVJkNkdyVjR2b1QxOVF0U3VVVm1BWGdCQjItSUd5LUtkWlB3TGpKYWVnQmJ5b0ljVjVZRVpVbE1BNTdrREd4UTgwTXpuZ1FibTNrY2NaRnZxMENHWmxCeVJRbVBDWk1zbUU0b0xJZEhCdE1mdTI0ZjhjLWZtMWR3d0twdnBkV3U1VnNGWVlvUnZiWUd0UzdkREszeExnSlFQ?oc=5",
+  "date": "2026-12-29T12:40:00+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "Scorpio Skids On Ice, Falls Into Gorge In Kinnaur. 2 Delhi Tourists Killed",
   "text": "The accident took place near Maling Nala in the Kinnaur district. The vehicle, a black Scorpio, reportedly went out of control on the road due to the ",
@@ -1258,6 +2035,13 @@
   "text": "",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTXZaUjZ5YUJqU1dhNTl3WGxwQTRSMkw4ekxqbEhPM0h1NVJsSW9CMGhBRnNhVHZfTFlHb05odE9rMzQ2VEZBbWVTcE1FVjBqcEVFNVJGRl95ZXVTNVNPbUU2ODNJWmc0OUhFOWE0RzBPa3pTZ3g5LUwtSnVFRVlMRXViTGthZUNEY3pTV05sV1ZtYUJYMV8wTGRRNWlxcW5VWkhreE9YWHlmSXBNa3RjRkYwYzc?oc=5",
   "date": "2026-12-29T12:30:29+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Government fixes EPF administrative charges at 0.50% of wages under new 2026 scheme",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR3FEcnpLdXZWTl9XWHZlLXNWMk9EejAwRVNGNnJROW1CS3A1c05NdHZUZUZlN3JCSlVObkhtUHNLMTFZaTgwU3dqdExBbXFjTnRmRUtUcTBadi15TG5mTnBwcmFTTVJMMmY2eGtjYXVRSGxpdjVGSHlUZVRKbXZVVm5DTU9TWWlqdWNDZ3NQQmNWTnlfZ2ZBVHJQeUhHcU1TTGZIUFFSOWRLeW15QTRMdFhCbm5SUnlkLU05eFVjZXlYWDdNVXlRWFZ3RXo5UQ?oc=5",
+  "date": "2026-12-29T12:29:00+00:00"
  },
  {
   "source": "Reuters",
@@ -1429,10 +2213,24 @@
  },
  {
   "source": "Reuters",
+  "title": "South Korea chief justice seeks dismissal of historic impeachment case",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZmdRMnRjU25WM0Fvb1Q1M1hEbGhTRDRIeHk1SzllQ3VtSkF6alFhMzZuNDJ5U3A5UkdXS1dZRGllTDREMmM4R2pLMVJOaXVLS2M3NzlrWVRqbXY0UGZwcTVVOUlUdjRuT0lTYkZiR3ZYMThaN0ZEUEhYZldsWi1YRlZ5d2l2M3VMaldYX1RqVDJXOGUtQ3BDQ0Z6aGVJQmlTVExOZE1pZUg2dWFFeFVYaFBaS2lQWHBHdmx3eG9oSQ?oc=5",
+  "date": "2026-12-29T11:12:34+00:00"
+ },
+ {
+  "source": "Reuters",
   "title": "Airlines suspend flights to Cuba following US military strikes",
   "text": "",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlJyMzdRZERIOExSak1XOExyT0dvQUwwUDloSGw2SVphUVpITmRHMXF3Tm15VUZBY0F2aXg5QWw2R2UySm1zb1Q4Wmx5Z1REaHdwcVdNTlp3VG5OdjA5Z1NFdU5aaDROcFphLVZNSnpXWjYtZ2hzcnJYS0RTSk9LeTdWNGxwMkR1N09aeGRGS3ZVd3JKR2l0UzFOT0tuQUk3ZjltY2MwanpfTGZ4eTZr?oc=5",
   "date": "2026-12-29T11:10:39+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Crude oil prices to decline 20–30% from current levels to $63–72 over next 2-3 quarters: Report",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUWpVU25DVGVJc21NRmttbVpuSHlxWjJrWnBxZHlPUVA4S2U0X0Z1dG9OVUdOVHNfNFVfbTF2ay15OFF1NXFQY0E4OXdHYm41UE1QUWFYRnQyZkt5ejVoTDdWOTVkX1pPNFNkOHpNSzNFS1gxTnRScHNtcTA5Qlg4cmpDUUMydmZsemkzZjZ4WlU3VmpEaXk0ZW1WQjdHcHFVLWctWk12N3FyM3JWR3prSnZKMGl3NW1BQk9Yc2dtS3JhWF9RVElfQ0pPUmxwcGMzTmNPblI3VTR2OHZ6dXRsakR0VVU?oc=5",
+  "date": "2026-12-29T11:08:00+00:00"
  },
  {
   "source": "Reuters",
@@ -1531,6 +2329,20 @@
   "text": "Remarks by Rajendra Pal Gautam and Imran Masood have repeatedly cast a shadow over the alliance talks",
   "url": "https://www.ndtv.com/india-news/congress-sp-seat-sharing-talks-they-dont-want-alliance-akhilesh-yadav-jabs-motormouth-leaders-imran-masood-rajendra-pal-gautam-12525880#publisher=newsstand",
   "date": "2026-12-29T10:23:12+00:00"
+ },
+ {
+  "source": "National Geographic",
+  "title": "Scotland's Wool Tourism Is Finding a New Audience—Here's How",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdDM4VGFVY0lFXzk5OUdfM1E5Q01HU0Y2UHdUVUFacm9vbXF3cVNfbmVmRXBZNmMxYnF2X0pidnQwRWtXOWZCSDZxeE5XUDBmcVVWa0lwNDJzQzNmN245NWx0akFITm1sRGEwV0VJRkxjdmR6em9JZ2l3NGxKSlVvb0lmMW1kbEJQdXE3RHhKb2VFbWVuTS1tMGJoNlhLTFE?oc=5",
+  "date": "2026-12-29T10:22:36+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "\"UCC to be introduced in Bengal within three months\": Suvendu Adhikari says 'Vande Mataram' mandatory in all schools",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOX1ozM0hnODlUZ3ZTbGZOQlI1dGIyQndBR2hDSTUwSlQySUx6Q2FfWE8wUWtFV0tROTBqZ0ptYmdNbHRDRHdPTXYtNHZTQWwwWWVKWXVWQUFJd3c1YWgxRl94UHM4MnoxX3NQXzhIWjNqRld4aDRnTERjOUFWRllpVVRxV3ZVTE9tRV8xYW5sdDlHZ3pabS1zbTJoazRFR1I4YTY5UlRtYng1N1M4YS1nU2YxclpOeE9oQkJHU3hZSzBxWW0yQXZ1bTZ2dWRya3Z5dnVtS2N5YWwyWjVPU2lrbkd2aEtEbk9RMExkc0VLMFpTeVNmbUlCZWxiSkVuT1pvRFk1MFdvMA?oc=5",
+  "date": "2026-12-29T10:17:00+00:00"
  },
  {
   "source": "The Hindu",
@@ -1692,6 +2504,13 @@
   "text": "While the Indian Youth Congress's post reportedly sought to criticise Assam Chief Minister Himanta Biswa Sarma, BJP leaders described the content as o",
   "url": "https://www.ndtv.com/india-news/congress-living-legend-of-this-community-post-for-assam-chief-minister-himanta-sarma-sparks-row-12525718#publisher=newsstand",
   "date": "2026-12-29T09:50:25+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Baloch Voice for Justice accuses Pakistan of repression to silence dissent",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTUw5SUMzUkwyMWRFTW9VXzQtQ3dwTUM3QnJLOExIZEFTZHZGY19maS1IQ2V6MEVSYUNyQWUyaHotYlE1VHlLdzFMWl81T2JfM2F4SEhyY2RLMy1Za2tLbFNtRFpHWTdiUlA5UTJJWnhhd2w0RjFaYUhJWUlUNjJpR0NoR3N5YWxhLUVwMFZoMTQzLWsxcWZRbFk0QTBvcjRDRVF1ZDlkU1F1dktnZGQ4UlV2Ni1XXzMxMlNDX3ZyRWsyd29PWlJj?oc=5",
+  "date": "2026-12-29T09:49:00+00:00"
  },
  {
   "source": "BBC",
@@ -1939,6 +2758,13 @@
   "date": "2026-12-29T09:10:25+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "Chinese chip designer Alkaidsemi ends up 94% in Hong Kong debut; Kunlun falls 16%",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVnhPVWtJNE1KVGFNODJsWEVxcF92VGhWQk80TFc1X0xDY1hIUmZJUmkwV1d2c3hZYVltaFh5d2dWYVJ5d2V3UEVUMm9BbGtlTWVZRDUxNG0xdGMwVlY5Rk1XWXh3UzFoZ296bHVLV18yb2lDdUZXRktPVDh3VGJyMVVseWV4Q3AtSDQzcWlaR3A4cFZVdkJ5Q0dkbFBJR1BwNTRJSk9RaWN1NWdHUnY4aUdXOFVfNEpScDdKZDQ5R3p3ZkROdWc?oc=5",
+  "date": "2026-12-29T09:10:03+00:00"
+ },
+ {
   "source": "Al Jazeera",
   "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
   "text": "Sporting icon Ronaldo says the world needs peace so people, especially younger generations, can live without anxiety.",
@@ -1986,6 +2812,13 @@
   "text": "Rajen Timung’s car was hit by a bullet near his residence in Diphu; police recover empty pistol cartridges and launch investigation",
   "url": "https://www.thehindu.com/news/national/assam/assam-indigenous-peoples-party-chief-escapes-unhurt-after-gunmen-fire-at-vehicle/article71868074.ece",
   "date": "2026-12-29T09:02:54+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "2026 in graphics and visual stories",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05YWtJcjVsTUZZalNOZHBUd0xnY09OQzNSRXJCMXBUMVktUURrUzZTSU9ublloMERMNEwyczI2cExURnNOOHp0aXJpaTU1Z0FFQXc4TmVGZ3ltdXNfZUxyVHNwS0lrdWxIUUJteW9vS2FKdw?oc=5",
+  "date": "2026-12-29T09:00:00+00:00"
  },
  {
   "source": "BBC",
@@ -2182,6 +3015,13 @@
   "text": "",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
   "date": "2026-12-29T08:11:16+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Tharoor calls Sheikh Hasina's return attempt a \"messy situation\", says Bangladesh faces dilemma over her entry",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQczhtZVlYeFI1MHkyUWFHXzFqQkw5ZkdCMno0RjJnai1aRVdpcHdDQ2dhbDR5aFdXdXlNc2NGTEhvRWlEdnA0MlZjMFAzdFNna0h3RVJIbEJKR1V4U1h6Z3YxR3RqaGlUQWFRVzVWVzNNd2lVZ1VWLUxYMXBCTDlPLVgybGdVaXpPbXR6M3lTTVZGTFMzM0RBVWVMUDkzOHg1YTVhcTY1eHhya2cyUjdhQmJIYzRoZnBENWlsY0pMMlFsV1phQkE0Z1lEVW1iOHgzcERCUWVvLXZLODRYbElfZWJYWW9UbEtFRlU2Q2d5OElDM0dkTXZMOWFfaw?oc=5",
+  "date": "2026-12-29T08:09:00+00:00"
  },
  {
   "source": "NDTV",
