@@ -1,10 +1,962 @@
 [
  {
+  "source": "New York Times",
+  "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+  "text": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+  "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+  "date": "2027-01-01T21:28:26+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
+  "text": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement",
+  "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece",
+  "date": "2027-01-01T21:21:52+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
+  "text": "The accused allegedly operated a Telegram channel named ‘Scam Privately’ and circulated compromised SBI customer data among cybercriminals; second arr",
+  "url": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece",
+  "date": "2027-01-01T21:18:22+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Box Truck Explosion in NYC Leaves 8 Injured",
+  "text": "The explosion, which occurred Friday in the East Village, appears to have been accidental and caused by a propane tank attached to a makeshift stove i",
+  "url": "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html",
+  "date": "2027-01-01T21:02:37+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "U.P. government forms panel to probe alleged irregularities in TGT-PGT exam",
+  "text": "Aspirants of Trained Graduate Teachers (TGT)-Post Graduate Teachers (PGT) examination continued protest in Prayagraj alleging irregularities in the ex",
+  "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-government-forms-panel-to-probe-alleged-irregularities-in-tgt-pgt-exam/article71881172.ece",
+  "date": "2027-01-01T20:57:05+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+  "text": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the ",
+  "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-01T20:52:08+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+  "date": "2027-01-01T20:49:00+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
+  "text": "The 38-year-old case pertained to an alleged incident of forcible entry into a woman’s house in Pali, her assault, damage to the household belongings ",
+  "url": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece",
+  "date": "2027-01-01T20:48:17+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "65-Year-Old Woman Dies After Room Heater Triggers Fire In Gurugram: Cops",
+  "text": "The deceased was identified as Sunita Jain, who lived in the colony with her family. On Thursday night, she went to sleep with the heater switched on ",
+  "url": "https://www.ndtv.com/gurgaon-news/65-year-old-woman-dies-after-room-heater-triggers-fire-in-gurugram-cops-12540017#publisher=newsstand",
+  "date": "2027-01-01T20:42:56+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+  "text": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+  "date": "2027-01-01T20:41:10+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Truck explosion in New York City injures eight people",
+  "text": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+  "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-01T20:38:39+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Historic election gains put new faces in power as Congress convenes",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5",
+  "date": "2027-01-01T20:32:35+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+  "text": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to bu",
+  "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+  "date": "2027-01-01T20:25:15+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+  "text": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been",
+  "url": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
+  "date": "2027-01-01T20:23:28+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+  "text": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+  "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+  "date": "2027-01-01T20:18:34+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Two teenagers drown during New Year sea outing in Kollam",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/kerala/two-teenagers-drown-during-new-year-sea-outing-in-kollam/article71881314.ece",
+  "date": "2027-01-01T20:15:34+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "1.69 lakh commute on Kochi Metro, Water Metro, electric feeder buses on New Year",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/kerala/169-lakh-commuteon-kochi-metro-water-metro-electric-feeder-buses-on-new-year/article71879623.ece",
+  "date": "2027-01-01T20:01:06+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Thousands take part in Dutch new year dive into sea",
+  "text": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+  "date": "2027-01-01T20:00:43+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+  "text": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+  "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+  "date": "2027-01-01T19:59:05+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+  "text": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+  "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-01T19:52:32+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Nigel Farage marries long-term partner Laure Ferrari",
+  "text": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
+  "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-01T19:33:30+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "40-Year-Old Man Killed During New Year Celebrations In UP: Cops",
+  "text": "The incident took place at a mango orchard in Aonla town on Thursday night when some men allegedly forcibly joined a New Year party, leading to a disp",
+  "url": "https://www.ndtv.com/india-news/40-year-old-man-killed-during-new-year-celebrations-in-ups-bareilly-cops-12539940#publisher=newsstand",
+  "date": "2027-01-01T19:32:47+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Storm Eric brings snow and ice for parts of the UK",
+  "text": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+  "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-01T19:31:21+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece",
+  "date": "2027-01-01T19:26:00+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Two held in Tirupattur for possession of ganja",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/two-held-in-tirupattur-for-possession-of-ganja/article71880258.ece",
+  "date": "2027-01-01T19:25:35+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "NIA arrests key accused in Manipur ethnic violence from Odisha’s Angul",
+  "text": "The accused, identified as Sinthuingaam Kamei, alias S. Kamson, also known as Kish Kamson, was arrested in Nalco Nagar in Angul, they said",
+  "url": "https://www.thehindu.com/news/national/nia-arrests-key-accused-in-manipur-ethnic-violence-from-odishas-angul/article71881455.ece",
+  "date": "2027-01-01T19:24:32+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Vellore Corporation demolishes encroachments at new bus terminus",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/vellore-corporation-demolishes-encroachments-at-new-bus-terminus/article71880263.ece",
+  "date": "2027-01-01T19:24:14+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+  "text": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+  "date": "2027-01-01T19:23:44+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Telangana High Court sets norms for AI usage in administration",
+  "text": "Justice N.V. Shravan Kumar makes it clear that permitting AI to digitally sign or issue official proceedings on behalf of a competent authority and wi",
+  "url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
+  "date": "2027-01-01T19:22:55+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Dog bite cases surge in Tamil Nadu; Salem district tops the list",
+  "text": "The number of deaths from rabies, however, fell from 34 last year to 29 this year",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/dog-bite-cases-surge-in-tamil-nadu-salem-district-tops-the-list/article71877016.ece",
+  "date": "2027-01-01T19:19:53+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Opportunities to buy electricity at lower prices lost, says KSEB",
+  "text": "Board seeks permission for purchasing electricity at ₹13.50 per unit, says delays and non-approvals on the part of KSERC prevented it from securing de",
+  "url": "https://www.thehindu.com/news/national/kerala/opportunities-to-buy-electricity-at-lower-prices-lost-says-kseb/article71881248.ece",
+  "date": "2027-01-01T19:18:15+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-sees-marginal-dip-in-pe-vc-investment-deals-but-emerging-ventures-attract-funding/article71881094.ece",
+  "date": "2027-01-01T19:18:00+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "22 streets in Perambur, Vyasarpadi to get a ₹42-cr. makeover in six months",
+  "text": "Proposal includes better pedestrian facilities, last-mile connectivity to public transport, improved street lighting, landscaping, tactile paving; Nor",
+  "url": "https://www.thehindu.com/news/cities/chennai/22-streets-in-tamil-nadu-cm-joseph-vijays-perambur-constituency-to-get-42-crore-makeover-with-new-footpaths-parking-zones/article71878017.ece",
+  "date": "2027-01-01T19:16:37+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+  "text": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
+  "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+  "date": "2027-01-01T19:15:02+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Bharatiya Kisan Union Leader Shot Dead In UP: Cops",
+  "text": "The victim was identified as Manoj Teotia (55), the district vice-president of the outfit and a resident of Bhopa village under the Kapurpur police st",
+  "url": "https://www.ndtv.com/india-news/bharatiya-kisan-union-mandhar-leader-shot-dead-in-ups-hapur-12539892#publisher=newsstand",
+  "date": "2027-01-01T19:08:29+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Brazilian footballer dies after suffering head injury in training",
+  "text": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-01T19:08:26+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Civic body clears over 10 tonnes of waste in CBD after New Year celebrations",
+  "text": "A special cleanliness drive was undertaken between 2.30 a.m. and 7 a.m. on Friday across major roads, including Church Street, Brigade Road, M.G. Road",
+  "url": "https://www.thehindu.com/news/national/karnataka/civic-body-clears-over-10-tonnes-of-waste-in-cbd-after-new-year-celebrations/article71880502.ece",
+  "date": "2027-01-01T19:07:51+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Bengaluru’s Koramangala records unprecedented 3.5 lakh footfall on New Year’s Eve",
+  "text": "The 4th B Cross Road and connecting roads in Koramangala, which are home to over 25 pubs, began witnessing large crowds as early as 7 p.m., while the ",
+  "url": "https://www.thehindu.com/news/cities/bangalore/bengalurus-koramangala-records-unprecedented-35-lakh-footfall-on-new-years-eve/article71881340.ece",
+  "date": "2027-01-01T19:05:18+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "CBI arrests three Union Bank of India officials in bribery case",
+  "text": "According to the complainant, the accused manager and credit officer had allegedly demanded a bribe of ₹1 crore from her to secure the closure of a vi",
+  "url": "https://www.thehindu.com/news/international/cbi-arrests-three-union-bank-of-india-officials-in-bribery-case/article71881457.ece",
+  "date": "2027-01-01T19:03:53+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Murugan criticises TVK-led government over governance issues, accuses it of wasting taxpayers’ money",
+  "text": "He charges that Chief Minister C. Joseph Vijay is ‘dodging his responsibility’ by divesting the water supply portfolio to another Minister",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/murugan-criticises-tvk-led-government-over-governance-issues-accuses-it-of-wasting-taxpayers-money/article71880278.ece",
+  "date": "2027-01-01T18:59:49+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Cuba says drones built at bombed military site were strictly for defense",
+  "text": "U.S. President Donald Trump ‌said the strikes were meant to eliminate ‌Cuba’s “offensive ⁠drone and missile program” and ⁠that the site was building a",
+  "url": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece",
+  "date": "2027-01-01T18:58:23+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "New bus routes in Cyberabad promise services every 12 to 30 minutes",
+  "text": "New routes will connect Patancheru to RGIA via Lingampally, Nallagandla, Kokapet and Narsingi, while circular buses link Miyapur, Hitec City and Gachi",
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/new-bus-routes-in-cyberabad-promise-services-every-12-to-30-minutes/article71880397.ece",
+  "date": "2027-01-01T18:57:32+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Malkajgiri Police step up drive against child labour, trafficking",
+  "text": "Commissioner B. Sumathi calls for coordinated rescue and rehabilitation, warns establishments of prosecution for employing children illegally",
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/malkajgiri-police-step-up-drive-against-child-labour-trafficking/article71876482.ece",
+  "date": "2027-01-01T18:54:11+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Land transfer to Exhibition Society soon, say ministers at Numaish inauguration",
+  "text": "",
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/land-transfer-to-exhibition-society-soon-say-ministers-at-numaish-inauguration/article71881157.ece",
+  "date": "2027-01-01T18:52:23+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+  "text": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-b",
+  "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+  "date": "2027-01-01T18:40:55+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "What might happen if the global cost of living crisis continues?",
+  "text": "Governments grapple with domestic impact of international crises.",
+  "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+  "date": "2027-01-01T18:37:02+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "'Ayodhya Consecration Day' Marked On Kerala Calendar, Probe Ordered After Row",
+  "text": "The development comes after the CPI(M) accused the Congress government of following the RSS agenda over the inclusion of the date in the official cale",
+  "url": "https://www.ndtv.com/india-news/ayodhya-consecration-day-marked-on-kerala-calendar-probe-ordered-after-row-12539898#publisher=newsstand",
+  "date": "2027-01-01T18:32:32+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Army Rescues 120 In Avalanche-Hit Gurez, Mobile Services Restored In Niru",
+  "text": "Aviation helicopters, specialised Avalanche Rescue Teams and trained Avalanche Rescue Dogs were deployed across the affected areas.",
+  "url": "https://www.ndtv.com/india-news/army-rescues-120-in-avalanche-hit-gurez-mobile-services-restored-in-niru-12539896#publisher=newsstand",
+  "date": "2027-01-01T18:32:08+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "'Let Sukhbir Badal Contest': Raja Warring's Gidderbaha Gambit In Punjab Polls",
+  "text": "Gidderbaha is more than just an Assembly constituency for Raja Warring. It has been his traditional political stronghold and the seat from which he bu",
+  "url": "https://www.ndtv.com/india-news/ready-to-take-on-sukhbir-badal-raja-warrings-gidderbaha-challenge-in-punjab-polls-12539893#publisher=newsstand",
+  "date": "2027-01-01T18:31:56+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "24 Amrit Bharat train services will be introduced in next 12 months: Vaishnaw",
+  "text": "Officials said the new train would also improve connectivity for passengers travelling across several important cities and towns in West Bengal, Jhark",
+  "url": "https://www.thehindu.com/news/national/24-amrit-bharat-train-services-will-be-introduced-in-next-12-months-vaishnaw/article71881459.ece",
+  "date": "2027-01-01T18:31:34+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Telangana police recruitment board releases preliminary key for constable examination",
+  "text": "3.89 lakh candidates appeared for the December 20 test, with objections invited from January 2 to 4 at ₹500 per question",
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-police-recruitment-board-releases-preliminary-key-for-constable-examination/article71881338.ece",
+  "date": "2027-01-01T18:29:28+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "'Absolute Lie': Iran Rejects US Claim That It Gave Military Aid To Cuba",
+  "text": "The White House also released a statement claiming Cuba had become a base for \"foreign adversaries\" and that since 2003 Tehran had used the island as ",
+  "url": "https://www.ndtv.com/world-news/absolute-lie-iran-rejects-us-claim-that-it-gave-military-aid-to-cuba-12539886#publisher=newsstand",
+  "date": "2027-01-01T18:25:12+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "'We Were Having Morning Tea When It Struck': Gurez Avalanche Survivor To NDTV",
+  "text": "\"After eight hours, my daughter was pulled out on the first day,\" he said. \"On the second day, we pulled out 21 people; one person came out alive amon",
+  "url": "https://www.ndtv.com/india-news/gurez-avalanche-survivor-to-ndtv-describes-two-days-when-no-help-arrived-12539602#publisher=newsstand",
+  "date": "2027-01-01T18:24:52+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "U.S.-Iran Islamabad MoU not a ‘dead’ pact: Pakistan",
+  "text": "The spokesperson said the MoU, which was signed in June 2026, marked the first time the two countries had signed an understanding on 14 important prov",
+  "url": "https://www.thehindu.com/news/international/us-iran-islamabad-mou-not-a-dead-pact-pakistan/article71881460.ece",
+  "date": "2027-01-01T18:23:01+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Armed Men Enter Home, Assault African Students Celebrating New Year In Punjab",
+  "text": "The incident happened in the Kaudi village in Khanna at around 1 am. According to information, the accused entered the accommodation and targeted the ",
+  "url": "https://www.ndtv.com/india-news/armed-men-enter-home-assault-african-students-celebrating-new-year-in-punjab-12539875#publisher=newsstand",
+  "date": "2027-01-01T18:20:18+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+  "text": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+  "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+  "date": "2027-01-01T18:19:04+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+  "text": "By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shamble",
+  "url": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+  "date": "2027-01-01T18:18:52+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+  "text": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+  "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-01T18:18:02+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Self-Styled Godman Asaram's Wife Dies In Vadodara",
+  "text": "Asaram's legal team is planning to approach a Jodhpur court on Saturday to seek bail.",
+  "url": "https://www.ndtv.com/india-news/self-styled-godman-asarams-wife-dies-in-vadodara-12539870#publisher=newsstand",
+  "date": "2027-01-01T18:17:47+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Trump Says Iran Is \"Misbehaving\" But No \"Imminent\" Strikes Planned Against It",
+  "text": "Asked whether the US planned fresh strikes on Iran, Trump said no action was imminent but expressed frustration with Tehran, which has repeatedly atta",
+  "url": "https://www.ndtv.com/world-news/donald-trump-says-iran-is-misbehaving-but-no-imminent-strikes-planned-against-it-12539867#publisher=newsstand",
+  "date": "2027-01-01T18:16:15+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
+  "text": "Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against res",
+  "url": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
+  "date": "2027-01-01T18:15:09+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Lights, music and colour mark opening of ‘Visakha Utsav 2027’",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/lights-music-and-colour-mark-opening-of-visakha-utsav-2027/article71881283.ece",
+  "date": "2027-01-01T18:10:31+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Girl Found \"Wandering\" In Tamil Nadu's Theni. Police Rescue Reveals Rape Horror",
+  "text": "The police said the girl belonged to another state and a missing complaint had already been registered there.",
+  "url": "https://www.ndtv.com/india-news/minor-girl-allegedly-gang-raped-in-tamil-nadus-thanjavur-12539847#publisher=newsstand",
+  "date": "2027-01-01T18:10:08+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "History-sheeter murdered in Madurai",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/history-sheeter-murdered-in-madurai/article71881449.ece",
+  "date": "2027-01-01T17:58:50+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Karnataka Lokayukta issues notice to former Bengaluru West City Corporation Joint Commissioner",
+  "text": "The notice follows allegations made by M.S.N. Babu against Lokayukta B.S. Patil while speaking to a Kannada news channel on Thursday.",
+  "url": "https://www.thehindu.com/news/cities/bangalore/lokayukta-issues-notice-to-former-west-corporation-joint-commissioner/article71881425.ece",
+  "date": "2027-01-01T17:43:50+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Cuba relying on China to develop drones, US intel assessment claims",
+  "text": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
+  "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+  "date": "2027-01-01T17:42:13+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "7 Sabarimala Devotees Burnt Alive As Truck Rams 2 Cars On Andhra Highway",
+  "text": "According to police, the victims belonged to Telangana's Karimnagar and were returning home from Sabarimala in Kerala.",
+  "url": "https://www.ndtv.com/india-news/8-burnt-alive-as-cars-ram-into-truck-on-highway-in-andhra-blow-up-in-flames-hyderabad-bengaluru-telangana-karimnagar-12539280#publisher=newsstand",
+  "date": "2027-01-01T17:38:22+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Salman Khan extends New Year greetings with bruised eye; fans concerned",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU2VpVEFLOWZ4V01SdmJfTG9TUmF5dlBKLUNsQkRzak4ybTRWc2NIYkNONl9WVVdjOFJGMUl5ZWhjWTFIQmc1TFh5a3hiZFFmTmpZZkEtN1RjbW0tcC1lS3dZTUxXbWdPTkxsa3VJblVyZEJEeERkWTVaQmZ5WG5aLW15UXJWaVJrUFdxZnFJdnF4LXk1SE5EUTJ1NHNsbm0wLWRNbVBFZzlVTW5YSk9saF9xN0NmaTcxd0hHTEFFT25RSUlHRkliU1NtenJQMHh1eEs4?oc=5",
+  "date": "2027-01-01T17:35:00+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
+  "text": "Its withdrawal was sought by Israel and the United States, but France campaigned for an extension of some of its missions until 2027, which was approv",
+  "url": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
+  "date": "2027-01-01T17:34:40+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+  "text": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
+  "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+  "date": "2027-01-01T17:33:51+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "No candles to light, Gurez avalanche survivors fear nights and more snow slides, say kin",
+  "text": "Relatives recount the horror faced by survivors after multiple avalanches hit the region; people working outside Gurez learn of deaths in their famili",
+  "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/no-candles-to-light-gurez-avalanche-survivors-fear-nights-and-more-snow-slides-say-kin/article71881372.ece",
+  "date": "2027-01-01T17:30:41+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "‘Nadeyuva Doni’ premiere show in Hubballi on January 2",
+  "text": "The premiere show of Kannada film ‘Nadeyuva Doni’, shot mostly in Belagavi district and a village in Maharashtra will be held in Hubballi on January 2",
+  "url": "https://www.thehindu.com/news/national/karnataka/nadeyuva-doni-premiere-show-in-hubballi-on-january-2/article71880455.ece",
+  "date": "2027-01-01T17:27:51+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Row over Trinamool Congress’ foundation day, rival factions observe celebration at different venues",
+  "text": "The police administration did not allow Mamata loyalist and Beleghata MLA Kunal Ghosh to hold an event on the foundation day at Rammohan Hall in the c",
+  "url": "https://www.thehindu.com/news/national/west-bengal/row-over-trinamool-congress-foundation-day-rival-factions-observe-celebration-at-different-venues/article71881085.ece",
+  "date": "2027-01-01T17:25:40+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Three killed, two injured in road accidents following New Year celebrations in Bengaluru",
+  "text": "The accidents involved two-wheelers and were reported in Devanahalli and South Bengaluru",
+  "url": "https://www.thehindu.com/news/cities/bangalore/three-killed-two-injured-in-road-accidents-following-new-year-celebrations-in-bengaluru/article71881380.ece",
+  "date": "2027-01-01T17:23:31+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "New Year, New Face? Putin's Cheeks Trigger Filler, Body Double Speculations",
+  "text": "The 74-year-old leader delivered his annual televised message from Moscow on December 31, 2026. However, it was his changing facial appearance that ca",
+  "url": "https://www.ndtv.com/world-news/new-year-new-face-vladimir-putins-cheeks-trigger-filler-body-double-speculations-12539757#publisher=newsstand",
+  "date": "2027-01-01T17:21:13+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "\"Have total faith in him\": Kanitkar backs Shreyas Iyer to tackle short-ball challenge ahead of Zimbabwe ODIs",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQa1VNNFZqdDFSMWJXTy1RekN0bEJVZmtHVXpDTURoc00xc2xzVW9Yb3haOG1xZk9XZHZEZXRGeVZUb3plQjJrRXBlWS1abzBHQi1YSlBaSEdlQ2tpQVdsRXZfa1dkYUg3NDZyS21XTnU3cTN1Y1IwczNtaFFZWHRmMDBscG1pM0RMRHBnSUYwR2I4YzFybW1Ha055S2NoWVJBc2M5Ymd4V044eEpqOWxKaG9sRmR1OVNCY3RSMFlYUVYtamdZZkpOcm1OVTZaZHZFNXRXckdqVUJ5ekhYN0ZOR01tUVJ6aGMyM09yLUxXcWxKYUJIR0E?oc=5",
+  "date": "2027-01-01T17:20:00+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Liquor sales revenue rises nearly 10% on NYE compared to previous year in Karnataka",
+  "text": "Excise Department says the overall turnover was ₹639.99 crore from December 29–31, 2026, up 9.17% compared to ₹586.21 crore during the same period in ",
+  "url": "https://www.thehindu.com/news/national/karnataka/liquor-sales-revenue-rises-nearly-10-on-nye-compared-to-previous-year/article71880982.ece",
+  "date": "2027-01-01T17:19:56+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Inside Havana shipyard targeted by US strikes",
+  "text": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+  "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-01T17:12:38+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Police Seek Civil Hospital Opinion on 14-Year-Old's 'Wrong' Cancer Diagnosis",
+  "text": "The Civil Hospital will set up an expert committee which will submit a report as to whether it was a case of medical negligence, said police.",
+  "url": "https://www.ndtv.com/india-news/police-seek-civil-hospital-opinion-on-14-year-olds-wrong-cancer-diagnosis-12539731#publisher=newsstand",
+  "date": "2027-01-01T17:12:02+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Amit Shah launches ‘e-Samanvay’ portal to monitor States’ compliance with Centre’s directions",
+  "text": "It will enable regular monitoring and the review of directions issued during meetings between the Union Home Minister and State governments",
+  "url": "https://www.thehindu.com/news/national/amit-shah-launches-e-samanvay-portal-to-monitor-states-compliance-with-centres-directions/article71881282.ece",
+  "date": "2027-01-01T17:11:59+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "New Year floods and landslides hit Indonesia",
+  "text": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+  "date": "2027-01-01T17:11:11+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Partnership scales up volunteer network for youth mental health",
+  "text": "Mind and Matter expands preventive mental well-being programmes across Karnataka, Tamil Nadu, and Sikkim, reaching nearly 99,000 people in 2026.",
+  "url": "https://www.thehindu.com/news/national/karnataka/partnership-scales-up-volunteer-network-for-youth-mental-health/article71881038.ece",
+  "date": "2027-01-01T17:10:38+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Train services resume on Benapole routes in Bangladesh after six-day suspension",
+  "text": "The Benapole Express and Betna Express had remained suspended from December 26 to 31 amid political instability, the Dhaka Tribune newspaper said",
+  "url": "https://www.thehindu.com/news/international/train-services-resume-on-benapole-routes-in-bangladesh-after-six-day-suspension/article71881324.ece",
+  "date": "2027-01-01T17:06:50+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+  "text": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+  "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+  "date": "2027-01-01T17:06:40+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "J&K orders probe into delay in pit plates construction at avalanche-prone Gund Gul Sheikh",
+  "text": "The inquiry has been launched after a November video showing villagers demanding pit plates in the avalanche-prone area went viral",
+  "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-orders-probe-into-delay-in-pit-plates-construction-at-avalanche-prone-gund-gul-sheikh/article71881245.ece",
+  "date": "2027-01-01T17:06:04+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Migrant worker escapes snakebite as viper emerges from waste sack in Keralam’s Kozhikode",
+  "text": "The snake leaped out of a sack when it was untied for sorting at a processing facility. Shameer, who was handling the sack, narrowly escaped a bite as",
+  "url": "https://www.thehindu.com/news/national/kerala/migrant-worker-escapes-snakebite-as-viper-emerges-from-waste-sack-in-keralams-kozhikode/article71879893.ece",
+  "date": "2027-01-01T17:04:12+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "'44 Seats Not Acceptable': Congress' Rajendra Gautam Throws 'Self-Respect' Jibe At Samajwadi Party",
+  "text": "Responding to the SP's reported demand that the Congress share names of candidates too, Gautam said, \"We have candidates on all 403 seats and will rev",
+  "url": "https://www.ndtv.com/india-news/44-seats-not-acceptable-congress-rajendra-gautam-throws-self-respect-jibe-at-samajwadi-party-12539720#publisher=newsstand",
+  "date": "2027-01-01T17:01:27+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Elon Musk Ends 2026 With $953.2 Billion Fortune: 'Bigger Than Argentina's GDP'",
+  "text": "Elon Musk ends 2026 as the richest person with a $953.2 billion fortune, doubling Jeff Bezos's net worth.",
+  "url": "https://www.ndtv.com/world-news/elon-musk-ends-2026-with-953-2-billion-fortune-bigger-than-argentinas-gdp-12539719#publisher=newsstand",
+  "date": "2027-01-01T17:01:25+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "Mamdani Ran on Big Promises. How Has He Done So Far?",
+  "text": "Mayor Zohran Mamdani vowed to make “relentless improvement” in New Yorkers’ lives as mayor. He has made good on some campaign promises but has abandon",
+  "url": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
+  "date": "2027-01-01T16:54:45+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Centre proposes discounts on motor insurance premiums for safe driving",
+  "text": "Under the draft amendments, vehicles with no recorded traffic violations in the preceding year will be eligible for a 1% discount on the base third-pa",
+  "url": "https://www.thehindu.com/news/national/centre-proposes-discounts-on-motor-insurance-premiums-for-safe-driving/article71880947.ece",
+  "date": "2027-01-01T16:54:37+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "DGP stresses need to embrace AI to meet future challenges",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/dgp-stresses-need-to-embrace-ai-to-meet-future-challenges/article71881259.ece",
+  "date": "2027-01-01T16:52:23+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Keralam govt. sparks controversy by marking Ayodhya temple consecration day on State calendar",
+  "text": "Critics say the move signals a shift toward Hindutva alignment under Chief Minister V. D. Satheesan, prompting calls for an explanation from national ",
+  "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-sparks-controversy-by-marking-ayodhya-temple-consecration-day-on-state-calendar/article71881122.ece",
+  "date": "2027-01-01T16:51:42+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "PM Modi Concerned Over Manipur Situation, Assured Steps To Restore Peace: Biren Singh",
+  "text": "Singh said that PM Modi was well aware of the developments and concerned about the day-to-day situation in the state.",
+  "url": "https://www.ndtv.com/india-news/pm-modi-concerned-over-manipur-situation-assured-steps-to-restore-peace-biren-singh-12539692#publisher=newsstand",
+  "date": "2027-01-01T16:51:11+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Sri Lanka name squad for New Zealand T20Is; Rathnayake named captain, Pathirana returns",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY191S1daMnpIdnZlRVB3TXlkVkNETEhtQXNJQlFCanpyRFdlZHZDNDZJM21TWVYyN2sxakNBZGVfZGlWQy03dE94eGlLTkpHRG5sSXNmMVVLYjlpVl9yUERGVEZ1VzdMQmo3MlRJVXFQRTNTWnJCTjcxdkZyOXZsV3pVNnNvUENINUJ3QkFPS0p6Ukt5T0JmZGE1bVhHdWxfYkhxYUQ4eGlMa1pVLWRRVXlNRFp0WXNyYmVNMkR5bDdXeFdGS0NzZW9RVWdjZnhCVnE5VmNNLUpXRXc?oc=5",
+  "date": "2027-01-01T16:50:00+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Adani Group bets $100 billion on AI data centres, energy and manufacturing",
+  "text": "The Group plans to develop 5 GW of green-powered AI data centre capacity by 2035, with 3 GW targeted by 2030. Partnerships with Google in Visakhapatna",
+  "url": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+  "date": "2027-01-01T16:49:34+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Israeli tanks advance in southern Syria on first day of 2027",
+  "text": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+  "date": "2027-01-01T16:47:45+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Maldives has important place in India’s Neighbourhood First policy: MEA",
+  "text": "New Delhi’s response comes a day after Maldivian President Muizzu referred to ‘a neighbour’ that ‘wants to cause us harm of every kind’",
+  "url": "https://www.thehindu.com/news/national/maldives-has-important-place-in-indias-neighbourhood-first-policy-mea/article71881170.ece",
+  "date": "2027-01-01T16:34:20+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "How One Democrat Overcame Attacks on Transgender Issues",
+  "text": "In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.",
+  "url": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
+  "date": "2027-01-01T16:33:26+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Storm water drainage masterplan commissioned for CURE",
+  "text": "",
+  "url": "https://www.thehindu.com/news/cities/Hyderabad/storm-water-drainage-masterplan-commissioned-for-cure/article71880917.ece",
+  "date": "2027-01-01T16:31:41+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Chinese astronauts ring in 2027 from orbit",
+  "text": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+  "date": "2027-01-01T16:30:47+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Delhi Sets Up 5-Member Panel To Study Uniform Civil Code Implementation",
+  "text": "The committee will examine existing personal laws in Delhi and study the experience of states that have moved towards a common civil code. It is also ",
+  "url": "https://www.ndtv.com/india-news/delhi-sets-up-5-member-panel-to-study-uniform-civil-code-implementation-12539658#publisher=newsstand",
+  "date": "2027-01-01T16:29:14+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "In US Congress' Briefing On Cuba, No Mention Of Imminent Threat Before Strike",
+  "text": "A letter from intelligence agencies stops short of indicating an imminent threat to the United States, noting that Cuba relies heavily on China and ot",
+  "url": "https://www.ndtv.com/world-news/in-us-congress-briefing-on-cuba-no-mention-of-imminent-threat-before-strike-12539643#publisher=newsstand",
+  "date": "2027-01-01T16:25:17+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "UGC equity rules, reservation debates gain momentum in U.P. as Assembly election approaches",
+  "text": "BJP leader and former MLA Udaybhan Karwariya calls for a deadline to end reservation, triggering criticism from the Opposition amid protests against U",
+  "url": "https://www.thehindu.com/news/national/ugc-equity-rules-reservation-debates-gain-momentum-in-up-as-assembly-election-approaches/article71880526.ece",
+  "date": "2027-01-01T16:23:13+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Praja Seva in Belagavi: Minister asks officers to resolve public issues swiftly",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/karnataka/praja-seva-in-belagavi-minister-asks-officers-to-resolve-public-issues-swiftly/article71880741.ece",
+  "date": "2027-01-01T16:21:51+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Mumbai-Ahmedabad bullet train project first stretch to be opened for public in 2027 second half",
+  "text": "The first section connecting Surat and Bilimora is 50 km long, say railway officials",
+  "url": "https://www.thehindu.com/news/national/mumbai-ahmedabad-bullet-train-project-first-stretch-to-be-opened-for-public-in-2027-second-half/article71880692.ece",
+  "date": "2027-01-01T16:15:24+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "TNPSC, MRB to handle recruitment for some posts in urban local bodies across T.N.",
+  "text": "Drivers and posts under Group D are excluded from the new arrangement",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/tnpsc-mrb-to-handle-recruitment-for-some-posts-in-urban-local-bodies-across-tn/article71878815.ece",
+  "date": "2027-01-01T16:14:37+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "CBI Arrests 3 Union Bank Of India Officials Over Rs 1 Crore Bribery",
+  "text": "The federal agency took the action after registering a case on a complaint from the branch manager.",
+  "url": "https://www.ndtv.com/india-news/cbi-arrests-3-union-bank-of-india-officials-over-rs-1-crore-bribery-12539606#publisher=newsstand",
+  "date": "2027-01-01T16:11:54+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Rahul Gandhi would offer me any post if I sought one: Jagga Reddy",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/telangana/rahul-gandhi-would-offer-me-any-post-if-i-sought-one-jagga-reddy/article71881114.ece",
+  "date": "2027-01-01T16:09:33+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+  "date": "2027-01-01T16:08:07+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Sabarimala pilgrims, including father-son duo from Karimnagar, among seven feared burnt alive in road accident in Andhra Pradesh",
+  "text": "The victims were feared burnt alive when a container truck rammed into their car near Somandepalle on the Hyderabad-Bengaluru National Highway on Frid",
+  "url": "https://www.thehindu.com/news/national/telangana/sabarimala-pilgrims-including-father-son-duo-from-karimnagar-among-seven-feared-burnt-alive-in-road-accident-in-andhra-pradesh/article71881115.ece",
+  "date": "2027-01-01T16:05:06+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "CM to hand over 2,000 free metro travel passes for school arts fest students",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/kerala/cm-to-hand-over-2000-free-metro-travel-passes-for-school-arts-fest-students/article71881129.ece",
+  "date": "2027-01-01T16:04:45+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Kerala HC refuses to stay I&B Ministry order cancelling broadcasting permission of Reporter TV",
+  "text": "Petition filed by M.V. Nikesh Kumar, managing director of Indo-Asian News Channel Pvt. Ltd. that operates the news channel, challenging the Centre’s o",
+  "url": "https://www.thehindu.com/news/national/kerala/kerala-hc-refuses-to-stay-ib-ministry-order-cancelling-broadcasting-permission-of-reporter-tv/article71880957.ece",
+  "date": "2027-01-01T16:04:25+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Andhra Pradesh Tourism Minister Kandula Durgesh inaugurates three-day Visakhapatnam Utsav on New Year 2027",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZWg1YVNhVkhZUDhBUkgyVThfV1lnb09ud2hJVXR1Q3B4UFl5S2ppODNhX0lhVTBaRVhDSlZ3cjJma29DTkFWRVhaY0RHZnlneVZtMzNUbTBid1RLZEF5QkNTMzd5b1dOM04tdm1fbXh4UURpMERQaWVOQXpkalRpZmhvWlhQRXRJbUdMYWxaelY3akY4ZUNmZUZHSzJCSXprdWxxVEhEelF6U3RVbWR2QVhjT2lZb3VsemNBTlNnSVEyTU5Ob2kzQnVkNERudllfazJYSkxQd2xWNVVfUFdlOVdMSFJSVFREalViV2luQ1M5ZTRZVnJLX2J3NVJIVTc5Xzl3Sg?oc=5",
+  "date": "2027-01-01T16:04:00+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Pakistan's ISI Terror Trail: Another Arrest Over Punjab Traffic Cop's Murder",
+  "text": "The accused has been identified as Amarjit Singh, who was allegedly operating on the directions of Pakistan's ISI.",
+  "url": "https://www.ndtv.com/india-news/pakistans-isi-terror-trail-another-arrest-over-punjab-traffic-cops-murder-12539582#publisher=newsstand",
+  "date": "2027-01-01T16:02:52+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "Karnataka government will act against private finance companies that harass farmers: Minister",
+  "text": "",
+  "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-will-act-against-private-finance-companies-that-harass-farmers-minister/article71880660.ece",
+  "date": "2027-01-01T16:02:34+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "GRMB asks A.P. to submit DPR of Chintalapudi LIS",
+  "text": "The river board says A.P. did not respond to its three previous letters for the same",
+  "url": "https://www.thehindu.com/news/national/telangana/grmb-asks-ap-to-submit-dpr-of-chintalapudi-lis/article71881098.ece",
+  "date": "2027-01-01T16:00:38+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+  "text": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
+  "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+  "date": "2027-01-01T16:00:13+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "'Pots And Pans Not Weapons': Cuban President Mocks Trump's Military Airstrikes",
+  "text": "In an interview with state-run Radio Rebelde, he stated that the targeted facilities housed commercial drones and household appliance plants rather th",
+  "url": "https://www.ndtv.com/world-news/pots-and-pans-not-weapons-cuban-president-miguel-diaz-canel-mocks-donald-trumps-military-airstrikes-12539525#publisher=newsstand",
+  "date": "2027-01-01T15:59:18+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "In First Message After US Strike, Raul Castro Urges Cubans To Unite",
+  "text": "While Cubans nervously welcomed 2027 with anti-aircraft guns stationed in central Havana, US President Donald Trump kept up pressure on the Castro fam",
+  "url": "https://www.ndtv.com/world-news/in-first-message-after-us-strike-raul-castro-urges-cubans-to-unite-12539544#publisher=newsstand",
+  "date": "2027-01-01T15:52:06+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Bangladesh Military Buildup: Chinese Jets, Turkish Helicopters And More Battleships",
+  "text": "The spree of military acquisitions has led to concerns about Bangladesh's military plans and the purpose and strategy behind these purchases.",
+  "url": "https://www.ndtv.com/world-news/bangladesh-military-buildup-chinese-jets-turkish-helicopters-and-more-battleships-12539531#publisher=newsstand",
+  "date": "2027-01-01T15:49:27+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+  "text": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
+  "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
+  "date": "2027-01-01T15:48:31+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "More Homes In Delhi: Development Body Takes Key Step To Build 12 Lakh Houses",
+  "text": "The development is part of Delhi's larger plan to create around 40 lakh additional homes by 2047",
+  "url": "https://www.ndtv.com/india-news/more-homes-in-delhi-dda-takes-key-step-towards-12-lakh-housing-plan-12539495#publisher=newsstand",
+  "date": "2027-01-01T15:47:46+00:00"
+ },
+ {
+  "source": "The Hindu",
+  "title": "NMDC iron ore output rose 19.5% to 44 MT upto Q3",
+  "text": "“We remain focused on strengthening evacuation efficiencies to match our robust production momentum,” CMD Amitava Mukherjee said.",
+  "url": "https://www.thehindu.com/business/Economy/nmdc-iron-ore-output-rose-195-to-44-mt-upto-q3/article71881030.ece",
+  "date": "2027-01-01T15:44:13+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Kashmiri man mourns 28 family members killed in avalanche",
+  "text": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+  "date": "2027-01-01T15:42:13+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "'Hands Stained With Blood': BJP Blames Jammu And Kashmir Government For Gurez Tragedy",
+  "text": "Ever since the video from GG Sheikh village in Gurez surfaced, a war of words has started between the BJP and the National Conference over who is resp",
+  "url": "https://www.ndtv.com/india-news/gurez-avalanche-hands-stained-with-blood-bjp-blames-jammu-and-kashmir-government-for-gurez-tragedy-12539465#publisher=newsstand",
+  "date": "2027-01-01T15:35:13+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "Man arrested over attempted rape of girl, 14",
+  "text": "A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.",
+  "url": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-01T15:33:11+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Cuba’s Castro makes first address since US attack",
+  "text": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.",
+  "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+  "date": "2027-01-01T15:30:23+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
+  "text": "Government Jobs 2027: The vacancies include positions for graduates, Class 10 pass candidates, and those with technical qualifications.",
+  "url": "https://www.ndtv.com/education/government-jobs-in-2027-over-25-000-vacancies-check-last-dates-to-apply-12539428#publisher=newsstand",
+  "date": "2027-01-01T15:23:55+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "New Year's Day parade brings colour to London",
+  "text": "Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.",
+  "url": "https://www.bbc.co.uk/news/articles/c3dxxkr5780ro?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-01T15:23:04+00:00"
+ },
+ {
+  "source": "BBC",
+  "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+  "text": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+  "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-01T15:21:46+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Vivek Ramaswamy offers prayers at Sree Krishna Temple in Guruvayur; performs Tulabharam ritual",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNkdoSTl0OFRpcllYR1dDMVVuUXR4UUpyUnNSY0pEMEtuU05SWGhyQ1dRZi0xb21SWUd1a0VNSllYZFRXS2RnaHdWMXNSUDFKdlZka3lWY1g4WlNyWV81SU9HN3NVdDZaOEdQdmdlY28xcXpYWDB5czdQbmJnMlZHTmRLSVhaRTZnNi05blhtT3E3QmJEMkV6LWYzTFd1NHh2UmttTVgxWFhsV3dqV3lWMm03aXNNMVVWV0lfY0ZVd3FQZjZRejFCWUNSOS1MRUwyOTY0UE9KZWgzZi1DMlIxcmVVVU1tdmlEVzNkMHNKeFNnTHM?oc=5",
+  "date": "2027-01-01T15:20:00+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses",
+  "text": "People up and down the state are facing days of heavy rain and snow.",
+  "url": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html",
+  "date": "2027-01-01T15:19:24+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Road Transport Ministry proposes lower third-party insurance premiums for vehicles with clean driving records",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNlB6RjRxcFUxSlBaRDFQUVFJVGRUTmROcUJVcjV6Zy0tUFg3VEdOVEp2RHpzaWQ2TFRadjJ1dUdYQUlTNUpTUnROMktHY19qMWJwRkF2TmRUUTF4RE5jM0dveURPOS1qX2lrUzRSSnE2dWk5bkNHNC1XOFRZZ0dxLVRaQ0JDRFFiT3QweEdTUk9OUmxVWGhoWG1yYU5SVmVrdXd6RWhKNFQzYlZjRXJUWWJUd1cwVng4ZUhQODhBenlMUEVQV192QXByemlROTRVdHpXUERwdUxQclhza3lLcDlyVVhRa3QzWE96R2NyWVhFdXJvcE1wWjI3X09yekJmRUhlLQ?oc=5",
+  "date": "2027-01-01T15:16:00+00:00"
+ },
+ {
+  "source": "Al Jazeera",
+  "title": "Tens of thousands rally in Istanbul in support of Palestine",
+  "text": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
+  "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+  "date": "2027-01-01T15:14:24+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "International Student Regrets Moving To China For Higher Education: 'It's A Nightmare'",
+  "text": "An International student in China said they 'genuinely regretted' coming to the country to pursue higher education.",
+  "url": "https://www.ndtv.com/offbeat/international-student-regrets-moving-to-china-for-higher-education-its-a-nightmare-12539394#publisher=newsstand",
+  "date": "2027-01-01T15:13:34+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Two men killed after car plunges into canal in Kottayam",
   "text": "",
   "url": "https://www.thehindu.com/news/national/kerala/two-men-killed-after-car-plunges-into-canal-in-kottayam/article71881001.ece",
   "date": "2027-01-01T15:13:26+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "PM Modi Responds To Bangladesh PM Tarique Rahman's New Year Greetings",
+  "text": "Earlier in the day, Bangladesh Prime Minister Tarique Rahman had extended New Year greetings to Prime Minister Modi.",
+  "url": "https://www.ndtv.com/india-news/pm-modi-responds-to-bangladesh-pm-tarique-rahmans-new-year-greetings-12539390#publisher=newsstand",
+  "date": "2027-01-01T15:12:18+00:00"
  },
  {
   "source": "The Hindu",
@@ -105,6 +1057,13 @@
   "date": "2027-01-01T14:54:33+00:00"
  },
  {
+  "source": "NDTV",
+  "title": "\"Please, Save Us\": MLA Of Avalanche-Hit Gurez In J&K Breaks Down, Makes An Appeal",
+  "text": "People in the tragedy-hit areas are not moving out even now as they are worried about their livestock, a main source of their livelihood, Nazir Gurezi",
+  "url": "https://www.ndtv.com/india-news/please-save-us-mla-of-avalanche-hit-gurez-in-j-k-breaks-down-makes-an-appeal-12539283#publisher=newsstand",
+  "date": "2027-01-01T14:54:25+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Coal India output rises 9% to 82.2 MT in December",
   "text": "Coal India has a production target of 815 MT for the ongoing fiscal.",
@@ -152,6 +1111,20 @@
   "text": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
   "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
   "date": "2027-01-01T14:47:35+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "NDTV Exclusive: Customer Data Of Indian Banks Sold For $2",
+  "text": "The investigation also revealed how artificial intelligence is now being used by hackers who are able to develop malicious software, spyware and fraud",
+  "url": "https://www.ndtv.com/india-news/ndtv-exclusive-customer-data-of-indian-banks-sold-for-2-12539271#publisher=newsstand",
+  "date": "2027-01-01T14:47:22+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "As More Snowfall Expected, Why Avalanche Threat In Himalayas Is Far From Over",
+  "text": "What worries weather experts is the massive accumulation of snow on mountain slopes following last week's heavy snowfall. Another spell of snowfall ov",
+  "url": "https://www.ndtv.com/india-news/as-more-snowfall-expected-why-avalanche-threat-in-himalayas-is-far-from-over-12539239#publisher=newsstand",
+  "date": "2027-01-01T14:47:16+00:00"
  },
  {
   "source": "The Hindu",
@@ -238,6 +1211,13 @@
   "date": "2027-01-01T14:34:26+00:00"
  },
  {
+  "source": "NDTV",
+  "title": "Woman Reveals Downside Of Living In Burj Khalifa During New Year's Eve: 'Everybody Is Looking At Us'",
+  "text": "A Burj Khalifa resident reveals the reality of living inside the building during the New Year's fireworks show.",
+  "url": "https://www.ndtv.com/offbeat/woman-reveals-downside-of-living-in-burj-khalifa-during-new-years-eve-everybody-is-looking-at-us-12539225#publisher=newsstand",
+  "date": "2027-01-01T14:33:23+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Textile industry gets relief with extension of Customs Duty exemption for cotton",
   "text": "",
@@ -285,6 +1265,13 @@
   "text": "",
   "url": "https://www.thehindu.com/news/national/karnataka/man-under-the-influence-of-alcohol-trampled-to-death-in-mathigodu-elephant-camp/article71880364.ece",
   "date": "2027-01-01T14:28:12+00:00"
+ },
+ {
+  "source": "NDTV",
+  "title": "Canada To Issue Fewer Study Permits In 2027, What Indian Students Should Know",
+  "text": "In 2027, the IRCC will accept a maximum of 309,670 study permit applications from students who require a provincial and territorial attestation letter",
+  "url": "https://www.ndtv.com/education/canada-to-issue-1-23-fewer-study-permits-in-2027-what-indian-students-should-know-12539186#publisher=newsstand",
+  "date": "2027-01-01T14:25:14+00:00"
  },
  {
   "source": "New York Times",
@@ -686,6 +1673,13 @@
   "date": "2027-01-01T13:15:44+00:00"
  },
  {
+  "source": "ANI",
+  "title": "Sports Ministry calls meeting with all IPL franchises on January 13 in New Delhi",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU3dOVHNQSHY4Nmx5UTVNeDV0TURTWldacjl6R2NCWlFXYUQ0eEpMa1g1eVlqR2FXNHBSbUN5TWFNbFI4aS1mQlN1a1FiMXpoVWZONGVpR1Fjbm5XOHdKbFF4cUxrT1V5ZXk2U1pESHBjS3BQNDJ3R1ViZ0VTOEQ1a096eERqTDNhVlI2SHEwYm5GZEEyYU5oODdSYWtZdDFNVml4dmRjcC1KNl9rbmxyNXoxWmV6WjB6UGVJLWN0UUFCWHNGQ1Vka3ZMWkZwWHpFeGNnNg?oc=5",
+  "date": "2027-01-01T13:15:00+00:00"
+ },
+ {
   "source": "Reuters",
   "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
   "text": "",
@@ -812,11 +1806,25 @@
   "date": "2027-01-01T12:34:49+00:00"
  },
  {
+  "source": "ANI",
+  "title": "Anupriya Patel accuses Rahul Gandhi of negative politics, says NDA will form govt in UP for third time",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ0lvSkM0STlmaS1pSlU0RU45Q24yZ1NFcDB5cGdSVUVIU09JTENndUVwcUZVY2FuMi1UWlJ6OGc5RFprV1ZZRUNMLUx4b2l3a0liNlV1UXRPRHVPQzFDbXJidDhpczRUM04yaVlBNWV0aWVPTjFueGNaNEdobUJTTFVLWmlvOWt5amQ4S3dYS2g0bVJITWItS3IyaGJEejkwcm1VWlBLUXIyeC1sSkQ1cGRZQ04zcTk5TUxiOWE1QVU4ME10SjdSbzFZbklXR0hnel9VaE9LU1lYdGhmeUYtSkZTQThHN3B2RVJZWW83Uk4wWU9qT0d5eUhn?oc=5",
+  "date": "2027-01-01T12:29:00+00:00"
+ },
+ {
   "source": "BBC",
   "title": "Teen dies after car carrying seven people crashes",
   "text": "Police make five arrests in connection with the crash in the early hours of New Year's Day.",
   "url": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
   "date": "2027-01-01T12:26:53+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "“Those who united to defeat BJP will now fight among themselves”: ASP chief Chandrashekhar Azad on SP-Congress alliance",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQN1BreE4xeVVVT1Y3MEtHaHdXRzZoelFqUlo0R3NKR29CSGtqN3RDZ3huN0FheXNITG1lVjBBenV5TVNpTmltXzdBNG9Bdnk3bFdlN0M3Sndzc1pwZUstXzZXS3VTU0hFLVhLSjBEMXY0Q0dxMFNlMGJDMk11c01tVkw0MmQ1cFIxQnFxOVNsT0tORnBOUDI5eTR3eEVvcjhwQml4SVpab2xOdGdvYkFFSnlTdnFUZkJObjR4WGNUdEZ2NHB4NzZILW5yVG1yOVZTQXZlU1lLU1NUcUIybnFZVFJDQnMxZkp3aFZCYjk1cDJxdG9wNEQwUjFSa2Y3UVhUTWplQ1B0azJ2YzBsdksxSVlUZw?oc=5",
+  "date": "2027-01-01T12:26:00+00:00"
  },
  {
   "source": "Reuters",
@@ -840,6 +1848,13 @@
   "date": "2027-01-01T12:16:53+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "India cuts windfall tax on diesel exports to zero",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPblMwYXI3d1FkRHV0NmhGMnZnMldoVGdxZTYtOHZ6bmF3MkNQM2V2Y2V0ak1FdHNhTTR0akxrdTdQb01mbXllT3BvWmkycXdrUEZXRmZEbWMwOEx1d2YwUnh4N2dQb2VUZ0JkSDV0Umd1YjduRHpnRGlJeW9DRVNqMDRpaXpSY0l3bnA0Y2JfX1Q3b3ExR3c?oc=5",
+  "date": "2027-01-01T12:07:20+00:00"
+ },
+ {
   "source": "ANI",
   "title": "SEBI removes additional disclosure framework for FPIs, eases compliance requirements",
   "text": "",
@@ -859,6 +1874,13 @@
   "text": "Another significant change is planned for the Passenger Reservation System (PRS), which has been in use for nearly four decades. It will be upgraded t",
   "url": "https://www.ndtv.com/india-news/2-new-amrit-bharat-trains-every-month-railways-big-expansion-plan-12538572#publisher=newsstand",
   "date": "2027-01-01T12:06:09+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Odisha: 70 police platoons, 586 CCTVs deployed as lakhs visit Puri Jagannath Temple on New Year",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNmZ0TV9waWlUQmJSaGpqX2g0T0NZRmNWaWtwNTZHY0VCcjkyZ0E5QTkwMHZ5dnRDNGNyOVRzbzlsd1Jyc2dONHVFOS16TlU0R21sNm9yQnQxbjFtaTQ3T3BlY3p2Q01LRmRwaXVvaEhNYjJJR2V1a1V0T1dRdXB1T2hGaUNXLTluSXZhV1VEaU42UXVfLVRUank1TlNPRlcxRk5JZlhzMmFYNFJoSXhMUU9kMENva0hpRHdBWkI5eGlUNWIxSXd5MUtmWG4wNjNCamlscGNZMExpZkVUMlNNQ0ZQUEJQdldsMEVnUVNzaw?oc=5",
+  "date": "2027-01-01T12:06:00+00:00"
  },
  {
   "source": "NDTV",
@@ -896,6 +1918,13 @@
   "date": "2027-01-01T11:58:42+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "Binance Wallet suspends crypto relay services after security incident",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1A3Z243Z19fU0Q3N0sxd0FCZ1NsZHVLcEkzOE54c2RDWFRGNEhDbDZ1bHFZZkl6bUtjM19MRmZZNFpDVm1ycm1YbFQxVU5SXzRZVFo4WV9kaFczclh6VEU4R1E4UFFBRFN5OFltN3ZPLUkwODcyQ3YtZkRkaU5xekJycnRFRTAxbWpyR0RiQ2dhMFY4N0Q1SGRkNy1xNlNtcU9WTjJtWmdDbEF6ZWdQNHBEUzVlQ2V3T2lDXzN4OA?oc=5",
+  "date": "2027-01-01T11:54:25+00:00"
+ },
+ {
   "source": "Al Jazeera",
   "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
   "text": "Search and rescue teams continue looking for 13 missing residents, official says.",
@@ -922,6 +1951,13 @@
   "text": "",
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
   "date": "2027-01-01T11:43:52+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "RBI appoints Reeny Ajith as Executive Director, to oversee international and financial markets operations",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaW1YLTUyVEl3QXduaTRkR19sa3FWQmUwVHBpUGFncUVtRE1MR3IzMWtiOGVXTHVKcVp2em9ZdFQyX2wybUZ0bFczWGxSdGtxcDdUTGhRQWpuakxud0dpRURLQXlyMW8wZlVUZWVEcHNIbFRLbWExbXQ5Z0hTeUs3U2N2N0p2eExfdE0zRVR5SFZjemc0dlR6YUVDNVlCNnBGVEVTaFpPY2VCTFZweXJhV3JRWkQ1M25OS1JMc3RnUlk3N2oxeWpxblloT0c0bTlFbTZIQ1Y1RGVCV3diY3N6VWZHbVNmX2JvY1dvZQ?oc=5",
+  "date": "2027-01-01T11:42:00+00:00"
  },
  {
   "source": "ANI",
@@ -966,6 +2002,13 @@
   "date": "2027-01-01T11:32:13+00:00"
  },
  {
+  "source": "Reuters",
+  "title": "India RBI receives $166.88 billion under concessional forex swap schemes",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0VBbGJUREVNbjM1NXlYbGtGSnV3VFpLTzhWc2ZtZHY3QUdLMjQ5LVpQUkRJb1JkMk9ZanNObWlOZ3FORDRHQ3ZNZnNGZ3EtX3lxWFdyN2N4MTBrYTdfUDVHREZNUlFqUlFmXzQzTTVpS3lPRkx0WWV0eFlzU082aWtNcDNhQzgwS21sTTVWWWUtM2QwUmozNmtnMW9pdEExSldCSndPQXA3SHZ3bFpWWDN4Y01mdW1EUGc?oc=5",
+  "date": "2027-01-01T11:29:11+00:00"
+ },
+ {
   "source": "NDTV",
   "title": "India To Get Its Own Mobile Phone Brand In 2027, 5 Firms Begin Chip Production, Says Ashwini Vaishnaw",
   "text": "The government is looking to strengthen the domestic semiconductor ecosystem by encouraging investments not just in chip manufacturing but also in the",
@@ -999,6 +2042,13 @@
   "text": "In his New Year's address to the nation, Ukrainian President Volodymyr Zelenskyy spoke of “treachery and injustice,” saying Ukraine had been “blinded ",
   "url": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece",
   "date": "2027-01-01T11:14:25+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "Survivors of Swiss New Year bar fire struggle to heal",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmpzdy1TeVFsaFY3MjlzQ1kxWVFsYXVWMFJIUERjSWJPN1NBY3JqNUVaaWl0ZlVhbFZRbndrbXJkZ0htanpFYWVNLWpLajhuZ0xkRFZGUnVOM1VWQUNSY0J1d1BnZTQzTmZPSm1aX0dCMTk1Qm55M2RIbXE1T3loOHFfaXJXbjNCMkJTRGZBTnRPMFUwOHh1OFY3LXl0cmc?oc=5",
+  "date": "2027-01-01T11:10:35+00:00"
  },
  {
   "source": "New York Times",
@@ -1069,6 +2119,13 @@
   "text": "Cuba has stressed that the US should respect Havana's sovereignty and international law.",
   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
   "date": "2027-01-01T10:37:01+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Bandipora MLA Nizamuddin Bhat raises Gurez relief, rehabilitation issues with CM Abdullah",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMU9OUkhsMmJaYTlmRzVoZ3V1VG8xXzRPUmFVdXJMT2tJeHd3cWdKQ21Cc0xUQkhPcy1FM3RzbVk1UVdid2M3WEQtNHNPa181RHFUUXpkZktHbUcwVHcwd1U2WGU0c09XbGhudUlUWmNodm8xZy1hcGtvSHhrazFMZmNiSXV0bkQ0SGZkTGNJMlZRSEdwQ3Q4dFdzT3BJaEVXWmhnRmxJejBGSDZyN3BweHpKeWhzQWR0ZjlJT3pOZ1hDMTJrRER5VW5RaDg4YlRtX0dlV1dDcEdSM1JvMFVwcHM0c2c0ZTJ6?oc=5",
+  "date": "2027-01-01T10:35:00+00:00"
  },
  {
   "source": "NDTV",
@@ -1160,6 +2217,13 @@
   "text": "Support for capital punishment is falling. And we’re putting more people to death.",
   "url": "https://www.nytimes.com/2027/01/01/magazine/death-row-governors-capital-punishment.html",
   "date": "2027-01-01T10:00:31+00:00"
+ },
+ {
+  "source": "New York Times",
+  "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+  "text": "The alarming consequences of offloading our cognitive tasks to machines.",
+  "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+  "date": "2027-01-01T10:00:25+00:00"
  },
  {
   "source": "New York Times",
@@ -1314,6 +2378,13 @@
   "text": "",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
   "date": "2027-01-01T08:40:18+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "Centre giving only 12 per cent of drought relief sought: DK Shivakumar",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTmViWDQ3Z2NkMWk1eXlXZ2ZoYXdORG1wWVlVbTZyUERVODctUXpzQ3FjVHlwNm5hNGFZbVk2ZV81XzZKejcxZ05wOXF6RTV0TDlCX0ZEQmtKQzZ5SmpQM2MySGpSeFpBUFBaNXNWWTZ1RC1WWEZtSXprdWc4OG43dnRvSk45emlWWlRHOE1KZ0tIVXpFQS05bHo3RTlrVU9YZlF5eTgwRVJzaFVCRFp6SFotdDZSOXhXV1pLcHpGSDZDSGlScUJNMVByLXdKdw?oc=5",
+  "date": "2027-01-01T08:36:00+00:00"
  },
  {
   "source": "ANI",
@@ -1820,6 +2891,13 @@
   "date": "2027-01-01T05:26:20+00:00"
  },
  {
+  "source": "ANI",
+  "title": "Australia's Smith puts retirement rumours to rest, eyes India tour to retain BGT",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWGphRzNrdFp0eExkdHR4eXpVcGdDYnp0OWkybTZSVldfYUZGTGlXMkFUamVNYjdmMnllZkNnU0hsN3B5Wk5ES1JNQXpEcldNVzVudGVqeVgxVnhPQ2ZPSXZxUjJIbjNQWkJsNnBLczd3cHdZTnpyQS0wOU11cmR0WGl4c243TmJTdm5ZUTkxZlFtaVVMSXo2bGdYcUdlczVjdzBmU1VXTFZQbE45bWYxSHE2Q3NtTjljdUhtSFJ1Q3VxQjBOX21xVmlEYXNRSFFLMHc?oc=5",
+  "date": "2027-01-01T05:24:00+00:00"
+ },
+ {
   "source": "The Hindu",
   "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
   "text": "Duties on passenger cars and car parts from Canada will increase to 35% from 25%, the White House said in a fact sheet",
@@ -2014,6 +3092,13 @@
   "text": "",
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR1E4ek5VZTE5bi1mc3dmRE9ONnYtdlFucWRSSXFXY3pKZVNxWU5QZ2VRQVNkV0VyUkxFTTNFRWIzOWk1ZVpMXzEtaVV0Y3FOaTU0YXRYTm5tdk9EU1ppX3BCTjM1VjFqSjVnMmdmcklidGVUMlJtQmZwOTlKMGxVOUVmYUNPVXg5bHgzanZVcWxDT24xZThUQkl4Sng5WElRblJtbWc4TGQwZXhmdkpTRTBSRW5sdFRRRmp5WnREbXhhUFY2RFFxTXJyWVJVM2ZQSG5BY1JtTHhoUQ?oc=5",
   "date": "2027-01-01T04:34:00+00:00"
+ },
+ {
+  "source": "ANI",
+  "title": "A capital christened: It has been a century since a British monarch named New Delhi",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUDY0aGJOM1JqNHZvZUJwREdkTDRjeVRhYXBSVDgwbVdrQ1R5bGZoRHIxQ2FrMmdXeVZGYTAyZlpNaUE5VEZWZWhZLXR1a3FHOGRsX1NzcThSbjBMY3FmeTNJamtUQVYtbE16YkNHd09WN01sVklZVXUwSFI3TVBQMUZzSGhxV2JzWVlReU9yaXVia1pkMVItZ3J0a05qWDJEWlFET3BCY2dHOXhSUzlEWGh2R0J0VER4Y1JDSmd0R2ZsamNfMVNCeXZWSzVUY2dTc190YVdwLWptU1Q2LWZtOQ?oc=5",
+  "date": "2027-01-01T04:33:00+00:00"
  },
  {
   "source": "The Hindu",
@@ -2413,6 +3498,13 @@
   "text": "",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNajIzd3VQbUN4cmt6alJrTEphM2o1VUxUYVRxeExLaHFZWGw0TDZJR2trNkFMMjhDRzdoeVNrZC0yWGJYbDdCbURkQTZRMjlZdG4xaWtFeUt0Z3hPdGJvSThnalFfR1I3UFdERWZVOUx1b3E5aS1GZTN3MW1WSThDNl9ZM1E5ZkJjakdOM2w4Nk85WE1V?oc=5",
   "date": "2027-01-01T02:18:06+00:00"
+ },
+ {
+  "source": "Reuters",
+  "title": "China court declares Evergrande's main property unit bankrupt",
+  "text": "",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUxoZHVSUE9yb1g1M0F6dm5vdmZ1RW55cXRWZ0xMenBCUm53cTFNZE9ONDN3SFg5bDdJbVY1YTVPLUkwWmxnT3BPWGg4XzY0OHp6amxlSEZXamZGbXI2Z1lVYjdZUlhoOWgyWkxYMVRVVjBqdnZleG53S1lMYXAzTHRCUVB0TDlIeUxxczNjcUJOSDExa2hYNDdKNWVhZTBKb3k0MXMtcU5pcVJCR1RramJHMA?oc=5",
+  "date": "2027-01-01T02:17:43+00:00"
  },
  {
   "source": "NDTV",
